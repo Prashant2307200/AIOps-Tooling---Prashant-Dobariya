@@ -1,0 +1,65 @@
+{
+  "signature": "Sankey/Grid",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000100015,
+      "container.type": "dashboard",
+      "visualization.name": "Conversation Details",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Sankey",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "source.ip",
+            "application",
+            "protocol",
+            "destination.ip"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "source.ip",
+        "application",
+        "protocol",
+        "destination.ip"
+      ]
+    }
+  ]
+}

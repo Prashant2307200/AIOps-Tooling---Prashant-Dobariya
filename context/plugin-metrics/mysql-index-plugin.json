@@ -1,0 +1,92 @@
+{
+  "mysql.index": [
+    {
+      "metric": "MySQL Used Index Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "mysql.used.index.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Index Read Rows Rate",
+      "instance.metric": "yes",
+      "metric.name": "mysql.index.read.rows",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Index Fetches Rate",
+      "instance.metric": "yes",
+      "metric.name": "mysql.index.fetches",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Index Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.index.name",
+      "metric.type": "String"
+    }
+  ],
+  "mysql.unused.index": [
+    {
+      "metric": "MySQL Unused Index",
+      "instance.metric": "yes",
+      "metric.name": "mysql.unused.index",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Unused Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.unused.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Unused Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.unused.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Unused Index Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "mysql.unused.index.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "mysql.missing.index": [
+    {
+      "metric": "MySQL Missing Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.missing.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Missing Index Table Schema Name",
+      "instance.metric": "yes",
+      "metric.name": "mysql.missing.index.table.schema.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Missing Index Column Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.column.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Missing Index",
+      "instance.metric": "yes",
+      "metric.name": "mysql.missing.index",
+      "metric.type": "String"
+    }
+  ]
+}

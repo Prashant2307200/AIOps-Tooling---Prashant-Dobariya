@@ -1,0 +1,220 @@
+{
+  "sap.hana.log.replay.queue": [
+    {
+      "metric": "Sap Hana Log Replay Queue",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sap.hana.log.replay.volume",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.volume",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Log Replay Queue Host",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Log Replay Queue Record Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue.record.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Log Replay Queue Records",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue.records",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Log Replay Queue Latency Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue.latency.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Log Replay Queue Wait Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Log Replay Queue Record Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.log.replay.queue.record.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "sap.hana.replication": [
+    {
+      "metric": "Sap Hana Replication Site Name",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.replication.site.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Replication Secondary Host",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.replication.secondary.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Replication Secondary Site Name",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.replication.secondary.site.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Replication Status",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.replication.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Replication",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.replication",
+      "metric.type": "String"
+    }
+  ],
+  "sap.hana.backup.catalog": [
+    {
+      "metric": "Sap Hana Backup Catalog",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog Source Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.source.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog Service Type Name",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.service.type.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog Start Time",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.start.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog End Time",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.end.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog Entry Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.entry.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog State",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Catalog Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.backup.catalog.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "sap.hana.backup": [
+    {
+      "metric": "Sap Hana Latest Backup Id",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.latest.backup.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Latest Backup Start Time",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.latest.backup.start.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Latest Backup End Time",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.latest.backup.end.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Latest Backup Entry Type",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.latest.backup.entry.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Latest Backup Destination Type",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.latest.backup.destination.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Latest Backup Bytes",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.latest.backup.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Backup Max Recovery File Age Sec",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.max.recovery.file.age.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Backup Log Replay Step Bytes",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.log.replay.step.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Backup Max Recovery Backint Channels",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.max.recovery.backint.channels",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Backup Backint Executable Link",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.backint.executable.link",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Backint Executable",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.backint.executable",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Backint Data Path",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.backint.data.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Data File Path",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.data.file.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Backup Log File Path",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.backup.log.file.path",
+      "metric.type": "String"
+    }
+  ]
+}

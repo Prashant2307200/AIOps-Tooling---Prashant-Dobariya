@@ -1,0 +1,294 @@
+{
+  "signature": "Grid/Virtual Volume Set Details",
+  "count": 2,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000003905,
+      "visualization.name": "Virtual Volume Set Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Virtual Volume Set Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.3par.virtual.volume.set~id",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.virtual.volume.set~uuid",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.virtual.volume.set~members",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.virtual.volume.set~vvol.storage.container.enabled",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.virtual.volume.set~qos.enabled",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Host Set Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "hpe.3par.virtual.volume.set",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.3par.virtual.volume.set~id.last",
+              "title": "ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "hpe.3par.virtual.volume.set~uuid.last",
+              "title": "UUID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.3par.virtual.volume.set~members.last",
+              "title": "Members",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "view_more_drawer"
+            },
+            {
+              "name": "hpe.3par.virtual.volume.set~vvol.storage.container.enabled.last",
+              "title": "Container Enabled",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "hpe.3par.virtual.volume.set~qos.enabled.last",
+              "title": "QoS Enabled",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002833,
+      "visualization.name": "Virtual Volume Set Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Virtual Volume Set Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.primera.virtual.volume.set~id",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.virtual.volume.set~uuid",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.virtual.volume.set~members",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.virtual.volume.set~vvol.storage.container.enabled",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.virtual.volume.set~qos.enabled",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Host Set Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "hpe.primera.virtual.volume.set",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.primera.virtual.volume.set~id.last",
+              "title": "ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "hpe.primera.virtual.volume.set~uuid.last",
+              "title": "UUID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.primera.virtual.volume.set~members.last",
+              "title": "Members",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "view_more_drawer"
+            },
+            {
+              "name": "hpe.primera.virtual.volume.set~vvol.storage.container.enabled.last",
+              "title": "Container Enabled",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "hpe.primera.virtual.volume.set~qos.enabled.last",
+              "title": "QoS Enabled",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "oracle": [
+    {
+      "metric": "Oracle Created Time",
+      "instance.metric": "no",
+      "metric.name": "oracle.created.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Mode",
+      "instance.metric": "no",
+      "metric.name": "oracle.log.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Open Mode",
+      "instance.metric": "no",
+      "metric.name": "oracle.open.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Database Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Used Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Capacity Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Allocated Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Occupied Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.occupied.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Free Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Avg Executions",
+      "instance.metric": "no",
+      "metric.name": "oracle.avg.executions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Consistent Gets",
+      "instance.metric": "no",
+      "metric.name": "oracle.consistent.gets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Buffer Busy Waits",
+      "instance.metric": "no",
+      "metric.name": "oracle.buffer.busy.waits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Free Buffer Waits",
+      "instance.metric": "no",
+      "metric.name": "oracle.free.buffer.waits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Write Complete Waits",
+      "instance.metric": "no",
+      "metric.name": "oracle.write.complete.waits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Block Gets",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.block.gets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Physical Reads",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.physical.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Physical Writes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.physical.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Block Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.block.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Enqueue Timeouts",
+      "instance.metric": "no",
+      "metric.name": "oracle.enqueue.timeouts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Enqueue Waits",
+      "instance.metric": "no",
+      "metric.name": "oracle.enqueue.waits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Logins",
+      "instance.metric": "no",
+      "metric.name": "oracle.logins",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Enqueue Deadlocks",
+      "instance.metric": "no",
+      "metric.name": "oracle.enqueue.deadlocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Enqueue Requests",
+      "instance.metric": "no",
+      "metric.name": "oracle.enqueue.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Enqueue Conversations",
+      "instance.metric": "no",
+      "metric.name": "oracle.enqueue.conversations",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Enqueue Releases",
+      "instance.metric": "no",
+      "metric.name": "oracle.enqueue.releases",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Table Scans",
+      "instance.metric": "no",
+      "metric.name": "oracle.table.scans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Index Scans",
+      "instance.metric": "no",
+      "metric.name": "oracle.index.scans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Cursor Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.cursor.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Cursor Miss Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.cursor.miss.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Cursor Cache Size",
+      "instance.metric": "no",
+      "metric.name": "oracle.cursor.cache.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Waiting Sessions",
+      "instance.metric": "no",
+      "metric.name": "oracle.waiting.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Blocking Sessions",
+      "instance.metric": "no",
+      "metric.name": "oracle.blocking.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Idle Sessions",
+      "instance.metric": "no",
+      "metric.name": "oracle.idle.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Sessions",
+      "instance.metric": "no",
+      "metric.name": "oracle.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Version",
+      "instance.metric": "no",
+      "metric.name": "oracle.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Started Time Seconds",
+      "instance.metric": "no",
+      "metric.name": "oracle.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Started Time",
+      "instance.metric": "no",
+      "metric.name": "oracle.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Active Sessions",
+      "instance.metric": "no",
+      "metric.name": "oracle.active.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Allocated Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Processes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Max Processes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.max.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Max Allocated Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.max.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Freeable Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.reclaimable.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Freed To OS",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.freed.os.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle PGA Used Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.pga.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Fixed SGA Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.fixed.sga.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Redo Buffers",
+      "instance.metric": "no",
+      "metric.name": "oracle.redo.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Streams Pool Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.streams.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Buffer Cache Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.buffer.cache.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Shared Pool Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.shared.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Shared IO Pool Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.shared.io.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Large Pool Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.large.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Java Pool Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.java.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Buffer Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.buffer.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data Dictionary Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.data.dictionary.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data Dictionary Cache Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.data.dictionary.cache.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Parse Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.parse.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SQL Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.sql.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Library Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.library.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Library Cache Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.library.cache.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SQL Area Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.sql.area.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SGA Memory Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.sga.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SGA Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.sga.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SGA Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.sga.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SGA Used Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.sga.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle User Commits",
+      "instance.metric": "no",
+      "metric.name": "oracle.user.commits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle User Rollbacks",
+      "instance.metric": "no",
+      "metric.name": "oracle.user.rollbacks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle User Calls",
+      "instance.metric": "no",
+      "metric.name": "oracle.user.calls",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Opened Cursors",
+      "instance.metric": "no",
+      "metric.name": "oracle.opened.cursors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Memory Sorts",
+      "instance.metric": "no",
+      "metric.name": "oracle.memory.sorts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Disk Sorts",
+      "instance.metric": "no",
+      "metric.name": "oracle.disk.sorts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rows Sorts",
+      "instance.metric": "no",
+      "metric.name": "oracle.rows.sorts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Role",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.role",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Control File Type",
+      "instance.metric": "no",
+      "metric.name": "oracle.control.file.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Switch Over Status",
+      "instance.metric": "no",
+      "metric.name": "oracle.switch.over.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Protection Mode",
+      "instance.metric": "no",
+      "metric.name": "oracle.protection.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Force Logging",
+      "instance.metric": "no",
+      "metric.name": "oracle.force.logging",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Guard Status",
+      "instance.metric": "no",
+      "metric.name": "oracle.guard.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Open Reset Logs Time",
+      "instance.metric": "no",
+      "metric.name": "oracle.open.reset.logs.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Database CPU Time Ratio",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.cpu.time.ratio",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle SQL Net Transferred Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.sql.net.transferred.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Database Current SCN",
+      "instance.metric": "no",
+      "metric.name": "oracle.database.current.scn",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Maximum Allocated Datafiles",
+      "instance.metric": "no",
+      "metric.name": "oracle.maximum.allocated.datafiles",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Used Datafiles",
+      "instance.metric": "no",
+      "metric.name": "oracle.used.datafiles",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Available Datafiles",
+      "instance.metric": "no",
+      "metric.name": "oracle.available.datafiles",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Datafiles Used Percentage",
+      "instance.metric": "no",
+      "metric.name": "oracle.datafiles.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Datafiles Available Percentage",
+      "instance.metric": "no",
+      "metric.name": "oracle.datafiles.available.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Average Response Time Ms",
+      "instance.metric": "no",
+      "metric.name": "oracle.average.response.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Correlated metric",
+      "instance.metric": "no",
+      "metric.name": "correlation.metrics",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.log.destination": [
+    {
+      "metric": "Oracle Log Destination Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Log Destination",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Destination Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Destination Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Destination Protection Mode",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.protection.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Destination Recovery Mode",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.recovery.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Destination Affirm",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.affirm",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Log Destination Sequence",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.sequence",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Log Destination Timeout Seconds",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.timeout.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Log Destination Fail Sequence",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.fail.sequence",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Log Destination Archived Sequence",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.archived.sequence",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Log Destination Applied Sequence",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.applied.sequence",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Log Destination Delay Seconds",
+      "instance.metric": "yes",
+      "metric.name": "oracle.log.destination.delay.seconds",
+      "metric.type": "Count"
+    }
+  ],
+  "oracle.database.link": [
+    {
+      "metric": "Oracle Database Link",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.link",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Database Link Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.link.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Database Link Owner",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.link.owner",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Database Link User",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.link.user",
+      "metric.type": "String",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Oracle Database Link Connection String",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.link.connection.url",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Database Link Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.link.creation.time",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.database.invalid.object": [
+    {
+      "metric": "Oracle Invalid Object",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.object",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Invalid Object Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.object.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Invalid Object Owner",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.object.owner",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Invalid Object Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.object.status",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.process": [
+    {
+      "metric": "Oracle Process",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Process PID",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.pid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Process SPID",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.spid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Process Program",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.program",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Process PGA Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.pga.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Process PGA Allocated Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.pga.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Process PGA Freeable Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.pga.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Process PGA Max Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.process.pga.max.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "oracle.resource": [
+    {
+      "metric": "Oracle Resource Current Utilization",
+      "instance.metric": "yes",
+      "metric.name": "oracle.resource.current.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Resource Max Utilization",
+      "instance.metric": "yes",
+      "metric.name": "oracle.resource.max.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Resource Limit",
+      "instance.metric": "yes",
+      "metric.name": "oracle.resource.limit",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Resource Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.resource.used.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Oracle Resource",
+      "instance.metric": "yes",
+      "metric.name": "oracle.resource",
+      "metric.type": "String"
+    }
+  ]
+}

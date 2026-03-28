@@ -1,0 +1,84 @@
+{
+  "apache": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Apache Version",
+      "instance.metric": "no",
+      "metric.name": "apache.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Apache Accesses",
+      "instance.metric": "no",
+      "metric.name": "apache.accesses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Traffic Volume Bytes",
+      "instance.metric": "no",
+      "metric.name": "apache.traffic.volume.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "apache.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Traffic Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "apache.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Traffic Bytes Per Request",
+      "instance.metric": "no",
+      "metric.name": "apache.traffic.bytes.per.request",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Active Requests",
+      "instance.metric": "no",
+      "metric.name": "apache.active.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Busy Workers",
+      "instance.metric": "no",
+      "metric.name": "apache.busy.workers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Apache Idle Workers",
+      "instance.metric": "no",
+      "metric.name": "apache.idle.workers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "apache.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "apache.started.time.seconds",
+      "metric.type": "Count"
+    }
+  ],
+  "apache.linux": [
+    {
+      "metric": "Apache Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "apache.cpu.percent",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000000629,
+    "visualization.name": "Teams Channel",
+    "visualization.description": "Teams Channel",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "teams.channels",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "teams.channels"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "color.data.point": "teams.channels",
+          "icon": {
+            "name": "users",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Teams Channel",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "teams.channels.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000630,
+    "visualization.name": "Calls",
+    "visualization.description": "Teams Calls",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "teams.calls",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "teams.calls"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "color.data.point": "teams.calls",
+          "icon": {
+            "name": "call",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Calls",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "teams.calls.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000632,
+    "visualization.name": "Meetings",
+    "visualization.description": "Teams Meetings",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "teams.meetings",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "teams.meetings"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "color.data.point": "teams.meetings",
+          "icon": {
+            "name": "meeting",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Meetings",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "teams.meetings.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000631,
+    "visualization.name": "Messages",
+    "visualization.description": "Chat Messages",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "teams.chat.messages",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "teams.chat.messages"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "color.data.point": "teams.chat.messages",
+          "icon": {
+            "name": "messages",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Chat Messages",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "teams.chat.messages.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000633,
+    "visualization.name": "Team Users",
+    "visualization.description": "Teams Team Users",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "teams.windows.users",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "teams.android.users",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "teams.windows.users"
+          },
+          {
+            "type": "metric",
+            "data.point": "teams.android.users"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "color.data.point": "teams.android.users",
+          "icon": {
+            "name": "users",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Team Users",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Windows",
+              "value": "teams.windows.users.last"
+            },
+            {
+              "label": "Android",
+              "value": "teams.android.users.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000634,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Monitor Availability",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      },
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": []
+  },
+  {
+    "_type": "0",
+    "id": 10000000000635,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "monitor.uptime.percent.avg"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000636,
+    "visualization.name": "Response Time",
+    "visualization.description": "Teams Response Time",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cloud.latency.ms",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cloud.latency.ms"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "color.data.point": "cloud.latency.ms",
+          "icon": {
+            "name": "stopwatch",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Response Time",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "cloud.latency.ms.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000637,
+    "visualization.name": "Response Time",
+    "visualization.description": "Teams Response Time Chart",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Area",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cloud.latency.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  }
+]

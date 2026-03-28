@@ -1,0 +1,1479 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000001957,
+    "visualization.name": "Connection",
+    "visualization.description": "ApacheMQ Connection",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Connection",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Total",
+              "value": ""
+            },
+            {
+              "label": "Current",
+              "value": ""
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "active-connections"
+          },
+          "color.data.point": ""
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001958,
+    "visualization.name": "Queues",
+    "visualization.description": "ApacheMQ Queues",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Queues",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": [
+            {
+              "label": "Dispatch Count",
+              "value": ""
+            }
+          ]
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Enqueue",
+              "value": ""
+            },
+            {
+              "label": "Dequeue",
+              "value": ""
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "queue"
+          },
+          "color.data.point": ""
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001959,
+    "visualization.name": "Messages",
+    "visualization.description": "ApacheMQ Messages",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Messages",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": [
+            {
+              "label": "Total Messages",
+              "value": ""
+            }
+          ]
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Expired",
+              "value": ""
+            },
+            {
+              "label": "Pending",
+              "value": ""
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "messages"
+          },
+          "color.data.point": ""
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001960,
+    "visualization.name": "Topics",
+    "visualization.description": "MariaDB Connection",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [],
+        "correlated.data.points": []
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Topics",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": []
+        },
+        "style": {
+          "icon": {
+            "name": "comments"
+          },
+          "color.data.point": ""
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001961,
+    "visualization.name": "Producers",
+    "visualization.description": "ApacheMQ Producers",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": []
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Producers",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": []
+        },
+        "style": {
+          "icon": {
+            "name": "users"
+          },
+          "color.data.point": ""
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001962,
+    "visualization.name": "Consumers",
+    "visualization.description": "ApacheMQ Consumers",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": []
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Consumers",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": []
+        },
+        "style": {
+          "icon": {
+            "name": "users"
+          },
+          "color.data.point": ""
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001963,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Application Availability",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "system.process~uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+      
+        ]
+      },
+      {
+        "visualization.result.by":[
+           "monitor"
+        ],
+        "type":"availability",
+        "filters":{
+           "data.filter":{
+              
+           },
+           "result.filter":{
+              
+           }
+        },
+        "data.points":[
+          {
+            "data.point": "system.process~uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+     }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": [
+
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000001964,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Application Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "system.process~uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "system.process~uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "system.process~uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "system.process~unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "system.process~uptime.percent.avg"
+        }
+      }
+    }
+  },
+  {
+    "id": 10000000001965,
+    "_type": "0",
+    "visualization.name": "Connection Details",
+    "visualization.description": "ApacheMQ Connection Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000001966,
+    "_type": "0",
+    "visualization.name": "Message Details",
+    "visualization.description": "ApacheMQ Message Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000001967,
+    "_type": "0",
+    "visualization.name": "Broke Usage (%)",
+    "visualization.description": "ApacheMQ Broke Usage ",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000001968,
+    "_type": "0",
+    "visualization.name": "Heap Memory Usage",
+    "visualization.description": "ApacheMQ Heap Memory Usage",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000001969,
+    "_type": "0",
+    "visualization.name": "Enqueue Details",
+    "visualization.description": "ApacheMQ Enqueue Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": []
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000001970,
+    "_type": "0",
+    "visualization.name": "Dequeue Details",
+    "visualization.description": "ApacheMQ Dequeue Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": []
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000001971,
+    "_type": "0",
+    "visualization.name": "Dispatch Details",
+    "visualization.description": "ApacheMQ Dispatch Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": []
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001972,
+    "visualization.name": "Queue Details",
+    "visualization.description": "ApacheMQ Queue Details",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "",
+            "title": "Name",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Queue Size",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Avg Blocked Time",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Avg Enqueue Time",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Avg Message Size",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Queue Memory Used",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Total Blocked Time",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Expired Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Max Message Size",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "In Flight Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001973,
+    "visualization.name": "Topic Details",
+    "visualization.description": "ApacheMQ Topic Details",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "",
+            "title": "Name",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Enqueue Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Dequeue Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Consumer Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Producer",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Average Message Size(ms)",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "In Flight Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Dispatch Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Average Blocked Time(ms)",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Blocked Sends(ms)",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000001974,
+    "visualization.name": "Subscriber Details",
+    "visualization.description": "ApacheMQ Subscriber Details",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "",
+            "title": "Name",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Enqueue Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Dequeue Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Pending Queue Size",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Dispatched Queue Size",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "",
+            "title": "Dispatch Count",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ]
+      }
+    }
+  }
+]

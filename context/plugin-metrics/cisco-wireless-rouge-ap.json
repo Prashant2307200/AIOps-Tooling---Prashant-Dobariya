@@ -1,0 +1,134 @@
+{
+  "cisco.wireless.rogue": [
+    {
+      "instance.metric": "no",
+      "metric": "wireless rogue access points",
+      "metric.name": "cisco.wireless.rogue.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless rogue clients",
+      "metric.name": "cisco.wireless.rogue.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "State Metrics",
+      "metric.name": "state.metrics",
+      "metric.type": "Count"
+    }
+  ],
+  "cisco.wireless.rogue.access.point": [
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue access point name",
+      "metric.name": "cisco.wireless.rogue.access.point.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue access point channel",
+      "metric.name": "cisco.wireless.rogue.access.point.channel",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue access point last detected",
+      "metric.name": "cisco.wireless.rogue.access.point.last.detected",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue access point class type",
+      "metric.name": "cisco.wireless.rogue.access.point.class.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue access point type",
+      "metric.name": "cisco.wireless.rogue.access.point.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue access point state",
+      "metric.name": "cisco.wireless.rogue.access.point.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue access point mac address",
+      "metric.name": "cisco.wireless.rogue.access.point.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue access point clients",
+      "metric.name": "cisco.wireless.rogue.access.point.clients",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue access point",
+      "metric.name": "cisco.wireless.rogue.access.point",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.wireless.rogue.client": [
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue client ssid",
+      "metric.name": "cisco.wireless.rogue.client.ssid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless rogue client",
+      "metric.name": "cisco.wireless.rogue.client",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client ap mac address",
+      "metric.name": "cisco.wireless.rogue.client.access.point.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client state",
+      "metric.name": "cisco.wireless.rogue.client.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client last detected",
+      "metric.name": "cisco.wireless.rogue.client.last.detected",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client ap interface",
+      "metric.name": "cisco.wireless.rogue.client.access.point.interface",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client channels",
+      "metric.name": "cisco.wireless.rogue.client.channels",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client slot id",
+      "metric.name": "cisco.wireless.rogue.client.slot.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco rogue client radio type",
+      "metric.name": "cisco.wireless.rough.radio.type",
+      "metric.type": "String"
+    }
+  ]
+}

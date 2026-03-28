@@ -1,0 +1,961 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000002981,
+    "visualization.name": "Cisco SD WAN Controller Status",
+    "visualization.description": "Cisco SD WAN Controller Status",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.sync.status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.reachability.status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.health.status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.sync.status"
+          },
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.reachability.status"
+          },
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.health.status"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Status",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": [
+            {
+              "label": "Config Sync",
+              "value": "cisco.vsmart.sync.status.last"
+            }
+          ]
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Reachability",
+              "value": "cisco.vsmart.reachability.status.last"
+            },
+            {
+              "label": "Health",
+              "value": "cisco.vsmart.health.status.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "chart-line"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002982,
+    "visualization.name": "Cisco SD WAN Controller CPU Count",
+    "visualization.description": "Cisco SD WAN Controller CPU Count",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.cpus",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.cpus"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "icon": {
+            "name": "cpu",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "CPU Count",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "cisco.vsmart.cpus.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002983,
+    "visualization.name": "Cisco SD WAN Controller Control Connections",
+    "visualization.description": "Cisco SD WAN Controller Control Connections",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.control.connections",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.control.connections"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "icon": {
+            "name": "disk",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "Control Connections",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "cisco.vsmart.control.connections.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002984,
+    "visualization.name": "Cisco SD WAN Controller TLOC",
+    "visualization.description": "Cisco SD WAN Controller TLOC",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.up.tlocs",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.down.tlocs",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.up.tlocs"
+          },
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.down.tlocs"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "icon": {
+            "name": "sites",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "TLOC",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Up",
+              "value": "cisco.vsmart.up.tlocs.last"
+            },
+            {
+              "label": "Down",
+              "value": "cisco.vsmart.down.tlocs.last"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002985,
+    "visualization.name": "Cisco SD WAN Controller CPU Load",
+    "visualization.description": "Cisco SD WAN Controller CPU Load",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.cpu.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.cpu.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "type": "number",
+          "font.size": "small",
+          "icon": {
+            "name": "cpu",
+            "placement": "prefix"
+          }
+        },
+        "header": {
+          "title": "CPU Load",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "title": "",
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "cisco.vsmart.cpu.percent.last",
+              "type": "gauge"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002986,
+    "visualization.name": "Cisco SD WAN Controller Memory Utilization",
+    "visualization.description": "Cisco SD WAN Controller Memory Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.memory.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "cisco.vsmart.memory.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Memory Utilization",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "cisco.vsmart.memory.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          }
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002987,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Monitor Availability",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      },
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": []
+  },
+  {
+    "_type": "0",
+    "id": 10000000002988,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "monitor.uptime.percent.avg"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002989,
+    "visualization.name": "CPU vs Memory Utilization",
+    "visualization.description": "Cisco SD WAN Controller CPU vs Memory Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.cpu.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.memory.used.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000002990,
+    "visualization.name": "Control Connection",
+    "visualization.description": "Control Connection",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "cisco.vsmart.control.connection~peer.type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.control.connection~peer",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.control.connection~peer.protocol",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.control.connection~private.port",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.control.connection~public.port",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "cisco.vsmart.control.connection~last.updated.time",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection",
+            "title": "Control Connection",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection~peer.type.last",
+            "title": "Peer Type",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection~peer.last",
+            "title": "Peer System IP",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection~peer.protocol.last",
+            "title": "Peer Protocol",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection~private.port.last",
+            "title": "Private Port",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection~public.port.last",
+            "title": "Public Port",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "cisco.vsmart.control.connection~last.updated.time.last",
+            "title": "Last Updated",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ]
+      }
+    }
+  }
+]

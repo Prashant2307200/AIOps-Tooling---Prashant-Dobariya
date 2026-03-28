@@ -1,0 +1,221 @@
+{
+  "azure.function": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tag",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Last Modified Time",
+      "metric.name": "azure.function.last.modified.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Site Name",
+      "metric.name": "azure.function.site.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availablity Status",
+      "metric.name": "azure.function.availability.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "BytesReceived",
+      "metric.name": "azure.function.received.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BytesSent",
+      "metric.name": "azure.function.sent.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "AppConnections",
+      "metric.name": "azure.function.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "CurrentAssemblies",
+      "metric.name": "azure.function.current.assemblies",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "FunctionExecutionUnits",
+      "metric.name": "azure.function.execution.units",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "FunctionExecutionCount",
+      "metric.name": "azure.function.executions",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Gen0Collections",
+      "metric.name": "azure.function.gen.0.collections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Gen1Collections",
+      "metric.name": "azure.function.gen.1.collections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Gen2Collections",
+      "metric.name": "azure.function.gen.2.collections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Handles",
+      "metric.name": "azure.function.handles",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Http5xx",
+      "metric.name": "azure.function.5xx.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IoOtherBytesPerSecond",
+      "metric.name": "azure.function.other.bytes.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IoWriteBytesPerSecond",
+      "metric.name": "azure.function.write.bytes.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IoReadBytesPerSecond",
+      "metric.name": "azure.function.read.bytes.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IoReadOperationsPerSecond",
+      "metric.name": "azure.function.read.ops.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IoWriteOperationsPerSecond",
+      "metric.name": "azure.function.write.ops.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IoOtherOperationsPerSecond",
+      "metric.name": "azure.function.other.ops.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "MemoryWorkingSet",
+      "metric.name": "azure.function.memory.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "PrivateBytes",
+      "metric.name": "azure.function.private.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "RequestsInApplicationQueue",
+      "metric.name": "azure.function.request.queued.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Threads",
+      "metric.name": "azure.function.threads",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TotalAppDomains",
+      "metric.name": "azure.function.app.domains",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TotalAppDomainsUnloaded",
+      "metric.name": "azure.function.unloaded.app.domains",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

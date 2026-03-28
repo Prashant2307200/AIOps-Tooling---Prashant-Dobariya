@@ -1,0 +1,254 @@
+{
+  "hpe.msa.pool": [
+    {
+      "metric": "Pool",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Pool Allocated Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.allocated.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Pool Total Available Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.available.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Pool Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Pool Deallocated Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.deallocated.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Pool Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Pool Unmapped Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.unmapped.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Pool Associated Disk Groups ",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pool.associated.disk.groups",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.msa.disk.group": [
+    {
+      "metric": "Disk Group",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Group Blocks",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Disks",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.disks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Health",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.health",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Group IO Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Group Raid Type",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Group Raw Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.raw.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Reads",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Group Writes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.group.writes",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.msa.disk": [
+    {
+      "metric": "Disk",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Architecture",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.architecture",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Block Size",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.block.size",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk IO Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk L E D Status",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.led.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Location",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.location",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Model",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Reads",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Slots",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.slots",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Disk Status",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Vendor",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.vendor",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Disk Writes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.writes",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.msa.disks": [
+    {
+      "metric": "Disks",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disks",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.msa.disk.groups": [
+    {
+      "metric": "Disk Groups",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.disk.groups",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.msa.pools": [
+    {
+      "metric": "Pools",
+      "instance.metric": "yes",
+      "metric.name": "hpe.msa.pools",
+      "metric.type": "Count"
+    }
+  ]
+}

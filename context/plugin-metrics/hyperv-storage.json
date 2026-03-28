@@ -1,0 +1,202 @@
+{
+  "hyperv.virtual.ide.controller": [
+    {
+      "metric": "Hyperv Virtual Ide Controller",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.ide.controller",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Virtual Ide Controller Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.ide.controller.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Ide Controller Write Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.ide.controller.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Ide Controller Read Sectors Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.ide.controller.read.sectors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Ide Controller Write Sectors Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.ide.controller.write.sectors.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "hyperv.virtual.storage.device": [
+    {
+      "metric": "Hyperv Virtual Storage Device",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Read Ops Rate",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.read.ops.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Write Ops Rate",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.write.ops.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Write Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Flushes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.flushes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Errors",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Storage Device Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.storage.device.queue.length",
+      "metric.type": "Count"
+    }
+  ],
+  "hyperv.disk.volume": [
+    {
+      "metric": "Hyperv Disk Volume",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Disk Volume Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Volume Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Volume Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Volume Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Volume Free Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Volume File System",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.volume.file.system",
+      "metric.type": "String"
+    }
+  ],
+  "hyperv.disk": [
+    {
+      "metric": "Hyperv Disk",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Disk Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Write Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Write Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Read Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Read Time Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.read.time.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Write Time Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.write.time.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Disk Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv disk ops per sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv disk time percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.time.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv disk Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.disk.free.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ibm.flashsystem.host": [
+    {
+      "metric": "IBM FlashSystem Host",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "IBM FlashSystem Host Name",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.host.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "IBM FlashSystem Host Ports",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.host.ports",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "IBM FlashSystem Host IO Groups",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.host.iogroups",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "IBM FlashSystem Host Status",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.host.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "IBM FlashSystem Host Protocol",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.host.protocol",
+      "metric.type": "String"
+    }
+  ],
+  "ibm.flashsystem.io.group": [
+    {
+      "metric": "IBM FlashSystem IO Group",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.io.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "IBM FlashSystem IO Group Name",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.io.group.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "IBM FlashSystem IO Group Nodes",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.io.group.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "IBM FlashSystem IO Group VDisks",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.io.group.vdisks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "IBM FlashSystem IO Group Hosts",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.io.group.hosts",
+      "metric.type": "Count"
+    }
+  ],
+  "ibm.flashsystem.tier": [
+    {
+      "metric": "IBM FlashSystem Tier",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.tier",
+      "metric.type": "String"
+    },
+    {
+      "metric": "IBM FlashSystem Tier Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.tier.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "IBM FlashSystem Tier Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "ibm.flashsystem.tier.free.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

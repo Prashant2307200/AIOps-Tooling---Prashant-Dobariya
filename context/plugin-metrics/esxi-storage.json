@@ -1,0 +1,241 @@
+{
+  "esxi.storage.adapter": [
+    {
+      "metric": "Esxi Storage Adapter Write Latency Ms",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Read Latency Ms",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Issued Commands Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.issued.commands.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Read Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Write Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Write Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Status",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.status",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter WWN",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.wwn",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter Model",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.model",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter Queue Depth Utilization",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.queue.depth.utilization",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter Command Retries",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.command.retries",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter Command Failures",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.command.failures",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter Firmware",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.firmware",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Adapter Type",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Storage Adapter Driver",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.driver",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Storage Adapter Targets",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.targets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter LUNs",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.luns",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Adapter Paths",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.adapter.paths",
+      "metric.type": "Count"
+    }
+  ],
+  "esxi.storage.path": [
+    {
+      "metric": "Esxi Storage Path Read Latency Ms",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path Write Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path Issued Commands Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.issued.commands.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path Read Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path Write Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path Write Latency Ms",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage Path",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Storage Path State",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.state",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Path Selection Policy",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.selection.policy",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Storage Path Availability",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.path.availability",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "esxi.storage.device": [
+    {
+      "metric": "Esxi Storage device name",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.device.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Storage device status",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.device.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Storage device capacity bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.device.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Storage device type",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.device.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Storage device queue depth",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.device.queue.depth",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Esxi Storage device vendor",
+      "instance.metric": "yes",
+      "metric.name": "esxi.storage.device.vendor",
+      "metric.type": "String"
+    }
+  ]
+}

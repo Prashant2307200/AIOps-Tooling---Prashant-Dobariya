@@ -1,0 +1,40 @@
+{
+  "nsxt.node.process": [
+    {
+      "metric": "NSX-T Node Process ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.process",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Process Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.process.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Node Process Parent PID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.process.ppid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Process Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.process.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Process Resident Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.process.resident.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Process Start Time",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.process.start.time",
+      "metric.type": "String"
+    }
+  ]
+}

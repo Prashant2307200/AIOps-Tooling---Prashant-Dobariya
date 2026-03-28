@@ -1,0 +1,581 @@
+{
+  "signature": "TopN/Pie",
+  "count": 11,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004772,
+      "visualization.name": "Top Disk By Current Speed",
+      "visualization.description": "Top Disk By Current Speed",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "dell.emc.vnx.processor.disk"
+          ],
+          "data.points": [
+            {
+              "data.point": "dell.emc.vnx.processor.disk~speed.bytes.per.sec",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "dell.emc.vnx.processor.disk~speed.bytes.per.sec.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "dell.emc.vnx.processor.disk"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004773,
+      "visualization.name": "Top Disk By Read Ops",
+      "visualization.description": "Top Disk By Read Ops",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "dell.emc.vnx.processor.disk"
+          ],
+          "data.points": [
+            {
+              "data.point": "dell.emc.vnx.processor.disk~read.operations",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "dell.emc.vnx.processor.disk~read.operations.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "dell.emc.vnx.processor.disk"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004774,
+      "visualization.name": "Top Disk By Write Ops",
+      "visualization.description": "Top Disk By Write Ops",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "dell.emc.vnx.processor.disk"
+          ],
+          "data.points": [
+            {
+              "data.point": "dell.emc.vnx.processor.disk~write.operations",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "dell.emc.vnx.processor.disk~write.operations.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "dell.emc.vnx.processor.disk"
+      ]
+    },
+    {
+      "id": 10000000100017,
+      "container.type": "dashboard",
+      "visualization.name": "Top Sources by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "source.ip"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "source.ip"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100019,
+      "container.type": "dashboard",
+      "visualization.name": "Top Destinations by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "destination.ip"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "destination.ip"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100024,
+      "container.type": "dashboard",
+      "visualization.name": "Top Application by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "application"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "application"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100026,
+      "container.type": "dashboard",
+      "visualization.name": "Top Protocols by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "protocol"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "protocol"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100030,
+      "container.type": "dashboard",
+      "visualization.name": "Top Domain by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "source.domain"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "source.domain"
+      ]
+    },
+    {
+      "id": 10000000100037,
+      "container.type": "dashboard",
+      "visualization.name": "Top Users by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "user"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "user"
+      ]
+    },
+    {
+      "id": 10000000100009,
+      "container.type": "Template",
+      "visualization.name": "Logs by Severity",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "log",
+          "category": "log",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "event.severity"
+          ],
+          "data.points": [
+            {
+              "data.point": "message",
+              "aggregator": "count",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "message.count"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "event.severity"
+      ]
+    },
+    {
+      "id": 10000000100010,
+      "container.type": "Template",
+      "visualization.name": "Logs by Event Category",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Pie",
+      "visualization.data.sources": [
+        {
+          "type": "log",
+          "category": "log",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "event.category"
+          ],
+          "data.points": [
+            {
+              "data.point": "message",
+              "aggregator": "count",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "message.count"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "event.category"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "harmonic": [
+    {
+      "metric": "Harmonic File Systems",
+      "instance.metric": "no",
+      "metric.name": "harmonic.filesystems",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Read Access File Systems",
+      "instance.metric": "no",
+      "metric.name": "harmonic.read.access.filesystems",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Read Write Access File Systems",
+      "instance.metric": "no",
+      "metric.name": "harmonic.read.write.access.filesystems",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Temperature Sensors",
+      "instance.metric": "no",
+      "metric.name": "harmonic.temperature.sensors",
+      "metric.type": "Count"
+    }
+  ],
+  "harmonic.filesystem": [
+    {
+      "metric": "Harmonic File System",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.filesystem",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic File System Mount Point",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.filesystem.mount.point",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic File System Access",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.filesystem.access",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic File System Bootable",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.filesystem.bootable",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic File System Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.filesystem.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "harmonic.temperature.sensor": [
+    {
+      "metric": "Harmonic Temperature Sensor",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.temperature.sensor",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Temperature Sensor Device",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.temperature.sensor.device",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic Temperature Sensor Celsius",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.temperature.sensor.celsius",
+      "metric.type": "Count"
+    }
+  ]
+}

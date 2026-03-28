@@ -1,0 +1,28 @@
+{
+  "ntp": [
+    {
+      "metric": "Status",
+      "instance.metric": "no",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Service Check Status",
+      "instance.metric": "no",
+      "metric.name": "service.check.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Service Check Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "service.check.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ntp Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "ntp.latency.ms",
+      "metric.type": "Count"
+    }
+  ]
+}

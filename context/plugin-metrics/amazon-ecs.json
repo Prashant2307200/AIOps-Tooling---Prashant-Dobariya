@@ -1,0 +1,366 @@
+{
+  "aws.ecs": [
+    {
+      "metric": "Aws Ecs",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Active Services",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.active.services",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Cluster",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Cluster Arn",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.arn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Cluster Region",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.region",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Cluster State",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Containers",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.containers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Pending Tasks",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.pending.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Region",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.region",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Running Tasks",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.running.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Stopped Tasks",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.stopped.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Tasks",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws State",
+      "instance.metric": "no",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Status",
+      "instance.metric": "no",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "aws.ecs.container": [
+    {
+      "metric": "Aws Ecs Container",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.container",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Container Name",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.container.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Container State",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.container.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Container Task",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.container.task",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Container Task Arn",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.container.task.arn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Container Task Service",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.container.task.service",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "aws.ecs.service": [
+    {
+      "metric": "Aws Ecs Service",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Service Arn",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service.arn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Service Created Time",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service.created.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Service Pending Tasks",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service.pending.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Service Running Tasks",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service.running.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Service State",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Service Tasks",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.service.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "aws.ecs.task": [
+    {
+      "metric": "Aws Ecs Task Containers",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.containers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task Arn",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.arn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task Created Time",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.created.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task Ephemeral Storage Bytes",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.ephemeral.storage.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Family",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.family",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task Group",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task Launch Type",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.launch.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task Service",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.service",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Aws Ecs Task State",
+      "instance.metric": "yes",
+      "metric.name": "aws.ecs.task.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "Aws Ecs Cluster Cpu Reserved Vcpu",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.cpu.reserved.vcpu",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Cluster Memory Reserved Bytes",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.memory.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Storage Read Bytes",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.storage.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Container Storage Read Bytes",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.container.storage.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Cluster Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Storage Write Bytes",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.storage.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Container Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.container.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Container Storage Write Bytes",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.container.storage.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Container Network Transmitted Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.container.network.transmitted.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Service Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.service.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Ephemeral Storage Used Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.ephemeral.storage.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Container Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.container.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Cluster Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.cluster.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Service Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.service.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Network Received Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.network.received.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Task Network Transmitted Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.task.network.transmitted.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Aws Ecs Container Network Received Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "aws.ecs.container.network.received.bytes.per.sec",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "aws.cloudfront": [
+    {
+      "instance.metric": "no",
+      "metric": "Http Version",
+      "metric.name": "aws.cloudfront.http.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "IPV6 Enabled",
+      "metric.name": "aws.cloudfront.ipv6.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Last Modified Time",
+      "metric.name": "aws.cloudfront.last.modified.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Domain Name",
+      "metric.name": "aws.cloudfront.domain.name",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Requests",
+      "metric.name": "aws.cloudfront.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "4xxErrorRate",
+      "metric.name": "aws.cloudfront.4xx.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "401ErrorRate",
+      "metric.name": "aws.cloudfront.401.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "403ErrorRate",
+      "metric.name": "aws.cloudfront.403.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "404ErrorRate",
+      "metric.name": "aws.cloudfront.404.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "5xxErrorRate",
+      "metric.name": "aws.cloudfront.5xx.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "502ErrorRate",
+      "metric.name": "aws.cloudfront.502.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "503ErrorRate",
+      "metric.name": "aws.cloudfront.503.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "504ErrorRate",
+      "metric.name": "aws.cloudfront.504.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BytesDownloaded",
+      "metric.name": "aws.cloudfront.downloaded.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BytesUploaded",
+      "metric.name": "aws.cloudfront.uploaded.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "CacheHitRate",
+      "metric.name": "aws.cloudfront.cache.hit.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OriginLatency",
+      "metric.name": "aws.cloudfront.origin.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no",
+      "is.random": "yes"
+    },
+    {
+      "metric": "TotalErrorRate",
+      "metric.name": "aws.cloudfront.error.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    }
+  ]
+}

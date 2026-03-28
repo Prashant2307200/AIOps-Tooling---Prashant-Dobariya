@@ -1,0 +1,42 @@
+{
+  "signature": "Chart/VerticalBar",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000000648,
+      "visualization.name": "Query Details",
+      "visualization.description": "Oracle Query Details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "oracle.query.elapsed.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    }
+  ]
+}

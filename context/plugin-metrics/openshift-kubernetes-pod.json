@@ -1,0 +1,110 @@
+{
+  "kubernetes.pod": [
+    {
+      "metric": " Kubernetes Pod",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Pod Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Pod Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Pod Containers",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.containers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Pod Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Pod IP Address",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.ip.address",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Type",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.type",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Application",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.application",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Restarts",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.restarts",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Pod Persistent Volume",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.persistent.volume",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Node Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.node.name",
+      "metric.type": "String",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Pod CPU Limit Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.cpu.limit.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod CPU Request Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.cpu.request.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Memory Limit Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.memory.limit.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Pod Memory Request Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.pod.memory.request.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

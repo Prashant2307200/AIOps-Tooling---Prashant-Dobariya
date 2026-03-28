@@ -1,0 +1,131 @@
+{
+  "signature": "Grid/Virtual Storage Machine Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004665,
+      "visualization.name": "Virtual Storage Machine Info",
+      "visualization.type": "Virtual Storage Machine Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "Virtual Storage Machine Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.virtual.storage",
+              "show": "yes",
+              "title": "Id",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.virtual.storage~model.last",
+              "show": "yes",
+              "title": "Model",
+              "disable": "no",
+              "position": 4,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.virtual.storage~serial.number.last",
+              "show": "yes",
+              "title": "Serial No",
+              "disable": "no",
+              "position": 6,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.virtual.storage~resource.group.ids.last",
+              "show": "yes",
+              "title": "Resource Group ID",
+              "disable": "no",
+              "position": 7,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.virtual.storage~type.id.last",
+              "show": "yes",
+              "title": "Type ID",
+              "disable": "no",
+              "position": 8,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.virtual.storage~type.id",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.virtual.storage~resource.group.ids",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.virtual.storage~model",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.virtual.storage~serial.number",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "signature": "Grid/CLPR Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004672,
+      "visualization.name": "CLPR Info",
+      "visualization.type": "CLPR Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "CLPR Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.clpr",
+              "show": "no",
+              "title": "Id",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~name.last",
+              "show": "yes",
+              "title": "Name",
+              "disable": "no",
+              "position": 3,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~cache.memory.capacity.bytes.last",
+              "show": "yes",
+              "title": "Cache Size",
+              "disable": "no",
+              "position": 4,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~cache.memory.used.bytes.last",
+              "show": "yes",
+              "title": "Used Cache",
+              "disable": "no",
+              "position": 5,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~write.pending.bytes.last",
+              "show": "yes",
+              "title": "Pending Write Data",
+              "disable": "no",
+              "position": 6,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~side.files.capacity.bytes.last",
+              "show": "yes",
+              "title": "Side File Size",
+              "disable": "no",
+              "position": 7,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~cache.utilized.percent.last",
+              "show": "yes",
+              "title": "Cache Usage",
+              "disable": "no",
+              "position": 8,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~write.pending.percent.last",
+              "show": "yes",
+              "title": "Pending Write Data",
+              "disable": "no",
+              "position": 9,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.clpr~side.files.utilized.percent.last",
+              "show": "yes",
+              "title": "Side File Usage",
+              "disable": "no",
+              "position": 10,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~name",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~cache.memory.capacity.bytes",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~cache.memory.used.bytes",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~write.pending.bytes",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~side.files.capacity.bytes",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~cache.utilized.percent",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~write.pending.percent",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.clpr~side.files.utilized.percent",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

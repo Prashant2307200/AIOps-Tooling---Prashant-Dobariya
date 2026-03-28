@@ -1,0 +1,28 @@
+{
+  "cisco.meraki.subnet" : [
+    {
+      "metric" : "Subnet",
+      "metric.name" : "cisco.meraki.subnet",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "Subnet Vlan Id",
+      "metric.name" : "cisco.meraki.subnet.vlan.id",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "Subnet Used",
+      "metric.name" : "cisco.meraki.subnet.used",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "Subnet Free",
+      "metric.name" : "cisco.meraki.subnet.free",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    }
+  ]
+}

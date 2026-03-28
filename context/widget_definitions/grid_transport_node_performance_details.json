@@ -1,0 +1,270 @@
+{
+  "signature": "Grid/Transport Node Performance Details",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004073,
+      "visualization.name": "Transport Node Performance Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Transport Node Performance Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "nsxt.transport.node~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~ip.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~connected.router",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~disk.capacity.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~cpu.cores",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~disk.used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~memory.capacity.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~memory.used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~cache.memory.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.transport.node~swap.memory.used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Transport Node Performance Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "nsxt.transport.node",
+              "title": "ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 2
+            },
+            {
+              "name": "nsxt.transport.node~name.last",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "nsxt.transport.node~status.last",
+              "title": "STATUS",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "type": "status",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "nsxt.transport.node~ip.address.last",
+              "title": "IP",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "nsxt.transport.node~type.last",
+              "title": "TYPE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "nsxt.transport.node~connected.router.last",
+              "title": "LOGICAL ROUTERS",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "port",
+              "position": 6
+            },
+            {
+              "name": "nsxt.transport.node~disk.capacity.bytes.last",
+              "title": "TOTAL DISK SPACE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7
+            },
+            {
+              "name": "nsxt.transport.node~cpu.cores.last",
+              "title": "CPU Cores",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "nsxt.transport.node~disk.used.bytes.last",
+              "title": "DISK USAGE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "nsxt.transport.node~memory.capacity.bytes.last",
+              "title": "TOTAL MEMORY",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 10
+            },
+            {
+              "name": "nsxt.transport.node~memory.used.bytes.last",
+              "title": "USED MEMORY",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 11
+            },
+            {
+              "name": "nsxt.transport.node~cache.memory.bytes.last",
+              "title": "MEMORY CACHE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 12
+            },
+            {
+              "name": "nsxt.transport.node~swap.memory.used.bytes.last",
+              "title": "SWAP USAGE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 13
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

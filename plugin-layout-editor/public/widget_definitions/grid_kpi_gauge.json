@@ -1,0 +1,1893 @@
+{
+  "signature": "Grid/KPI Gauge",
+  "count": 1151,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000000001,
+      "visualization.name": "LDAP New Connection",
+      "visualization.description": "ActiveDirectory LDAP New Connection",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ad.ldap.new.connections.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.new.connections.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "ad.ldap.new.connections.per.sec",
+            "icon": {
+              "name": "sitemap",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "LDAP New Connection",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "ad.ldap.new.connections.per.sec.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000002,
+      "visualization.name": "LDAP Searches",
+      "visualization.description": "ActiveDirectory LDAP Searches",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ad.ldap.searches.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.searches.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "ad.ldap.searches.per.sec",
+            "icon": {
+              "name": "network-search",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "LDAP Searches",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "ad.ldap.searches.per.sec.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000003,
+      "visualization.name": "LDAP",
+      "visualization.description": "ActiveDirectory LDAP",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ad.ldap.bind.time.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.ldap.client.sessions",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.ldap.active.threads",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.searches.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.new.connections.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.atq.ldap.threads"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.successful.binds.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.bind.time.ms"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.client.sessions"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ldap.active.threads"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "ad.ldap.bind.time.ms",
+            "icon": {
+              "name": "users",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "LDAP",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": [
+              {
+                "label": "Bind Time",
+                "value": "ad.ldap.bind.time.ms.last"
+              }
+            ]
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Client",
+                "value": "ad.ldap.client.sessions.last"
+              },
+              {
+                "label": "Active",
+                "value": "ad.ldap.active.threads.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000004,
+      "visualization.name": "Directory Services",
+      "visualization.description": "ActiveDirectory Directory Services",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ad.ds.directory.searches.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.ds.directory.reads.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.ds.directory.writes.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "ad.ds.directory.searches.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ds.directory.reads.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ds.directory.writes.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "ad.ds.directory.searches.per.sec",
+            "icon": {
+              "name": "folder-network",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Directory Services",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": [
+              {
+                "label": "Searches",
+                "value": "ad.ds.directory.searches.per.sec.last"
+              }
+            ]
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Reads",
+                "value": "ad.ds.directory.reads.per.sec.last"
+              },
+              {
+                "label": "Writes",
+                "value": "ad.ds.directory.writes.per.sec.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000005,
+      "visualization.name": "Replication",
+      "visualization.description": "ActiveDirectory Replication",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ad.dra.sync.requests",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.dra.inbound.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.dra.outbound.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "ad.dra.pending.replication.synchronizations"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.dra.inbound.dns.values.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.dra.outbound.dns.values.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.dra.inbound.objects.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.ldra.outbound.objects.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.dra.sync.requests"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.dra.inbound.bits.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.dra.outbound.bits.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "ad.dra.sync.requests",
+            "icon": {
+              "name": "repeat",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Replication",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": [
+              {
+                "label": "Sync Requests",
+                "value": "ad.dra.sync.requests.last"
+              }
+            ]
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Inbound",
+                "value": "ad.dra.inbound.bits.per.sec.last"
+              },
+              {
+                "label": "Outbound",
+                "value": "ad.dra.outbound.bits.per.sec.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000006,
+      "visualization.name": "Database",
+      "visualization.description": "ActiveDirectory Database",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ad.database.reads.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.database.cache.hit.ratio.percent",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ad.database.reads.average.latency.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "ad.database.reads.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.database.cache.hit.ratio.percent"
+            },
+            {
+              "type": "metric",
+              "data.point": "ad.database.reads.average.latency.ms"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "ad.database.read.per.second",
+            "icon": {
+              "name": "database",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Database",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": [
+              {
+                "label": "Cache Hit Ratio",
+                "value": "ad.database.cache.hit.ratio.percent.last"
+              }
+            ]
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Reads",
+                "value": "ad.database.reads.per.sec.last"
+              },
+              {
+                "label": "Latency",
+                "value": "ad.database.reads.average.latency.ms.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000051,
+      "visualization.name": "Requests",
+      "visualization.description": "Cloudfront Requests",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.requests",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.cloudfront.requests"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.cloudfront.requests",
+            "icon": {
+              "name": "requests",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Requests",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.cloudfront.requests.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000052,
+      "visualization.name": "Latency",
+      "visualization.description": "Cloudfront Latency",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.origin.latency.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.cloudfront.origin.latency.ms"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.cloudfront.origin.latency.ms",
+            "icon": {
+              "name": "backup",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Latency",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.cloudfront.origin.latency.ms.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000053,
+      "visualization.name": "Total Error Rate",
+      "visualization.description": "Cloudfront Total Error Rate",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.error.ratio.percent",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.cloudfront.error.ratio.percent"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.cloudfront.error.ratio.percent",
+            "icon": {
+              "name": "errors",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Total Error Rate",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.cloudfront.error.ratio.percent.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000054,
+      "visualization.name": "Cache Hit Ratio",
+      "visualization.description": "Cloudfront Cache Hit Ratio",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.cache.hit.ratio.percent",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.cloudfront.cache.hit.ratio.percent"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.cloudfront.cache.hit.ratio.percent",
+            "icon": {
+              "name": "cache",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Cache Hit Ratio",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.cloudfront.cache.hit.ratio.percent.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000055,
+      "visualization.name": "Bytes Uploaded",
+      "visualization.description": "Cloudfront Bytes Uploaded",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.uploaded.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.cloudfront.uploaded.bytes"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.cloudfront.uploaded.bytes",
+            "icon": {
+              "name": "cloud-upload",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Bytes Uploaded",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.cloudfront.uploaded.bytes.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000056,
+      "visualization.name": "Bytes Downloaded",
+      "visualization.description": "Cloudfront Bytes Downloaded",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.downloaded.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.cloudfront.downloaded.bytes"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.cloudfront.downloaded.bytes",
+            "icon": {
+              "name": "cloud-download",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Bytes Downloaded",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.cloudfront.downloaded.bytes.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000065,
+      "visualization.name": "CPU",
+      "visualization.description": "DocumentDB CPU",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.cpu.percent",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.cpu.percent"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.documentdb.cpu.percent",
+            "icon": {
+              "name": "cpu",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "CPU",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.documentdb.cpu.percent.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000066,
+      "visualization.name": "Buffer Cache Hit Ratio",
+      "visualization.description": "DocumentDB Buffer Cache Hit Ratio",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.buffer.cache.hit.ratio.percent",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.buffer.cache.hit.ratio.percent"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.documentdb.buffer.cache.hit.ratio.percent",
+            "icon": {
+              "name": "cache",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Buffer Cache Hit Ratio",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.documentdb.buffer.cache.hit.ratio.percent.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000067,
+      "visualization.name": "Free Local Storage",
+      "visualization.description": "DocumentDB Free Local Storage",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.local.storage.free.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.local.storage.free.bytes"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.documentdb.local.storage.free.bytes",
+            "icon": {
+              "name": "disk",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Free Local Storage",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.documentdb.local.storage.free.bytes.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000068,
+      "visualization.name": "Connection",
+      "visualization.description": "DocumentDB Connection",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.database.connections",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.documentdb.database.max.connections",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.database.connections"
+            },
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.database.max.connections"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.documentdb.database.max.connections",
+            "icon": {
+              "name": "active-connections",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Connection",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Total",
+                "value": "aws.documentdb.database.connections.last"
+              },
+              {
+                "label": "Max",
+                "value": "aws.documentdb.database.max.connections.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000069,
+      "visualization.name": "Latency",
+      "visualization.description": "DocumentDB Latency",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.read.latency.seconds",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.documentdb.write.latency.seconds",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.read.latency.seconds"
+            },
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.write.latency.seconds"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.documentdb.read.latency.seconds",
+            "icon": {
+              "name": "backup",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Latency",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Read",
+                "value": "aws.documentdb.read.latency.seconds.last"
+              },
+              {
+                "label": "Write",
+                "value": "aws.documentdb.write.latency.seconds.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000070,
+      "visualization.name": "Throughput",
+      "visualization.description": "DocumentDB Throughput",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.disk.read.bytes.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.documentdb.disk.write.bytes.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.disk.read.bytes.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "aws.documentdb.disk.write.bytes.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.documentdb.disk.write.bytes.per.sec",
+            "icon": {
+              "name": "tacho-meter",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Throughput",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Read",
+                "value": "aws.documentdb.disk.read.bytes.per.sec.last"
+              },
+              {
+                "label": "Write",
+                "value": "aws.documentdb.disk.write.bytes.per.sec.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000089,
+      "visualization.name": "Table Size",
+      "visualization.description": "DynamoDB Table Size",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.table.size.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.table.size.bytes"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.dynamodb.table.size.bytes",
+            "icon": {
+              "name": "table",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Table Size",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.dynamodb.table.size.bytes.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000090,
+      "visualization.name": "Throttled Requests",
+      "visualization.description": "DynamoDB Throttled Requests",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.throttled.requests",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.throttled.requests"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.dynamodb.throttled.requests",
+            "icon": {
+              "name": "requests",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Throttled Requests",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.dynamodb.throttled.requests.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000091,
+      "visualization.name": "Avg Latency",
+      "visualization.description": "DynamoDB Avg Latency",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.query.request.latency.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.dynamodb.put.request.latency.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.dynamodb.scan.request.latency.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.query.request.latency.ms"
+            },
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.put.request.latency.ms"
+            },
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.scan.request.latency.ms"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.dynamodb.query.request.latency.ms",
+            "icon": {
+              "name": "backup",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Avg Latency",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": [
+              {
+                "label": "Request Latency",
+                "value": "aws.dynamodb.query.request.latency.ms.last"
+              }
+            ]
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Put",
+                "value": "aws.dynamodb.put.request.latency.ms.last"
+              },
+              {
+                "label": "Scan",
+                "value": "aws.dynamodb.scan.request.latency.ms.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000092,
+      "visualization.name": "Provisioned",
+      "visualization.description": "DynamoDB Provisioned",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.provisioned.reads.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.dynamodb.provisioned.writes.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.provisioned.reads.per.sec"
+            },
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.provisioned.writes.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.dynamodb.provisioned.writes.per.sec",
+            "icon": {
+              "name": "provision",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Provisioned",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Read",
+                "value": "aws.dynamodb.provisioned.reads.per.sec.last"
+              },
+              {
+                "label": "Write",
+                "value": "aws.dynamodb.provisioned.writes.per.sec.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000093,
+      "visualization.name": "User Errors",
+      "visualization.description": "DynamoDB User Errors",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.user.errors",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.user.errors"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.dynamodb.user.errors",
+            "icon": {
+              "name": "user-error",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "User Errors",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.dynamodb.user.errors.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000094,
+      "visualization.name": "Query System Error",
+      "visualization.description": "DynamoDB System Error",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.query.system.errors",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.dynamodb.query.system.errors"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.dynamodb.query.system.errors",
+            "icon": {
+              "name": "error-connections",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Query System Error",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.dynamodb.query.system.errors.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000103,
+      "visualization.name": "Size",
+      "visualization.description": "EBS Size",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.ebs.volume.size.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "aws.ebs.volume.size.bytes"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "small",
+            "color.data.point": "aws.ebs.volume.size.bytes",
+            "icon": {
+              "name": "disk",
+              "placement": "prefix"
+            }
+          },
+          "header": {
+            "title": "Size",
+            "style": {
+              "font.size": "medium"
+            },
+            "data.points": []
+          },
+          "footer": {
+            "title": "",
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "aws.ebs.volume.size.bytes.last"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

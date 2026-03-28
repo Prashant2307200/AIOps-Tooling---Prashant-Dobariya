@@ -1,0 +1,119 @@
+{
+  "interface": [
+    {
+      "instance.metric": "yes",
+      "metric": "Interface",
+      "metric.name": "interface"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Sent Discard Packets",
+      "metric.name": "interface.sent.discard.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface In Packets",
+      "metric.name": "interface.in.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Packets",
+      "metric.name": "interface.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Error Packets",
+      "metric.name": "interface.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Sent Error Packets",
+      "metric.name": "interface.sent.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Received Discard Packets",
+      "metric.name": "interface.received.discard.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Received Octets",
+      "metric.name": "interface.received.octets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface BitType",
+      "metric.name": "interface.bit.type",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "consts.Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Out Packets",
+      "metric.name": "interface.out.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Operational Status",
+      "metric.name": "interface.operational.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Admin Status",
+      "metric.name": "interface.admin.status",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Sent Octets",
+      "metric.name": "interface.sent.octets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Last Change",
+      "metric.name": "interface.last.change",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Received Error Packets",
+      "metric.name": "interface.received.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Discard Packets",
+      "metric.name": "interface.discard.packets",
+      "metric.type": "Count"
+    }
+  ],
+  "snmp.interface": [
+    {
+      "instance.metric": "no",
+      "metric": "Uptime",
+      "metric.name": "started.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Uptime Seconds",
+      "metric.name": "started.time.seconds",
+      "metric.type": "String"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "kubernetes.namespace": [
+    {
+      "metric": " Kubernetes Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Namespace Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Namespace Pods",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.pods",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Namespace Running Pods",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.running.pods",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Namespace Succeeded Pods",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.succeeded.pods",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Namespace Pending Pods",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.pending.pods",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Namespace Failed Pods",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.failed.pods",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Namespace Unknown Pods",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.unknown.pods",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": " Kubernetes Namespace Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.namespace.creation.time",
+      "metric.type": "String"
+    }
+  ],
+  "kubernetes.component": [
+    {
+      "metric": " Kubernetes Component",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.component",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Component Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.component.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Component Message",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.component.message",
+      "metric.type": "String"
+    }
+  ],
+  "kubernetes.job": [
+    {
+      "metric": " Kubernetes Job",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Job Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Job Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Job Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Job Started Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Job Completion Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job.completion.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Job Duration",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.job.duration",
+      "metric.type": "Count"
+    }
+  ]
+}

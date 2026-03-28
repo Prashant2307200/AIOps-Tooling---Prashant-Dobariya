@@ -1,0 +1,498 @@
+{
+  "signature": "Grid/Volume Details",
+  "count": 2,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000003923,
+      "visualization.name": "Volume Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Volume Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.3par.volume~id",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~deduplication.state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~copy.type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~provision.type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~creation.time",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~wwn",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~size.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~reserved.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.volume~cpgs",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Volume Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "hpe.3par.volume",
+              "title": "Volume Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "hpe.3par.volume~id.last",
+              "title": "Volume ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.3par.volume~state.last",
+              "title": "State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.3par.volume~deduplication.state.last",
+              "title": "Deduplication State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "hpe.3par.volume~copy.type.last",
+              "title": "Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "hpe.3par.volume~provision.type.last",
+              "title": "Provision Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6
+            },
+            {
+              "name": "hpe.3par.volume~creation.time.last",
+              "title": "Creation Time",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7
+            },
+            {
+              "name": "hpe.3par.volume~wwn.last",
+              "title": "WWN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "hpe.3par.volume~size.bytes.last",
+              "title": "Total Size",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "hpe.3par.volume~reserved.bytes.last",
+              "title": "Reserved Size",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 10
+            },
+            {
+              "name": "hpe.3par.volume~used.bytes.last",
+              "title": "Used Size",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 11
+            },
+            {
+              "name": "hpe.3par.volume~cpgs.last",
+              "title": "Associated CPG",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 12,
+              "type": "view_more_drawer"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002837,
+      "visualization.name": "Volume Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Volume Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.primera.volume~id",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~deduplication.state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~copy.type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~provision.type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~creation.time",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~wwn",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~size.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~reserved.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.volume~cpgs",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Volume Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "hpe.primera.volume",
+              "title": "Volume Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "hpe.primera.volume~id.last",
+              "title": "Volume ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.primera.volume~state.last",
+              "title": "State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.primera.volume~deduplication.state.last",
+              "title": "Deduplication State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "hpe.primera.volume~copy.type.last",
+              "title": "Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "hpe.primera.volume~provision.type.last",
+              "title": "Provision Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6
+            },
+            {
+              "name": "hpe.primera.volume~creation.time.last",
+              "title": "Creation Time",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7
+            },
+            {
+              "name": "hpe.primera.volume~wwn.last",
+              "title": "WWN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "hpe.primera.volume~size.bytes.last",
+              "title": "Total Size",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "hpe.primera.volume~reserved.bytes.last",
+              "title": "Reserved Size",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 10
+            },
+            {
+              "name": "hpe.primera.volume~used.bytes.last",
+              "title": "Used Size",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 11
+            },
+            {
+              "name": "hpe.primera.volume~cpgs.last",
+              "title": "Associated CPG",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 12,
+              "type": "view_more_drawer"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

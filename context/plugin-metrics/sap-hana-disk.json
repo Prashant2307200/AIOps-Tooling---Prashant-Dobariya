@@ -1,0 +1,159 @@
+{
+  "sap.hana.disk": [
+    {
+      "metric": "Sap Hana Disk",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Disk Path",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Disk Host",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Disk Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Disk Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Disk Data Volume Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.data.volume.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sap Hana Disk Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sap Hana Disk Free Percent",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.disk.free.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "sap.hana.volume": [
+    {
+      "metric": "Sap Hana Volume Host",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Volume Io Read Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Failed Reads",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.failed.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Reads",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Read Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.read.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Writes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Blocked Write Requests",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.blocked.write.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Id",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Volume Io Failed Writes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.failed.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume Io Appends",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.appends",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Volume",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Volume Io Write Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.volume.io.write.time.ms",
+      "metric.type": "Count"
+    }
+  ]
+}

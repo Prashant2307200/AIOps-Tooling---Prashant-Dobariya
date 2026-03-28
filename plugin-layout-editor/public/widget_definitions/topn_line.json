@@ -1,0 +1,315 @@
+{
+  "signature": "TopN/Line",
+  "count": 6,
+  "examples": [
+    {
+      "id": 10000000000139,
+      "visualization.name": "Average Latency",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Line",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.elasticbeanstalk.application.p99.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p10.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p50.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p85.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p75.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p90.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p95.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.p999.latency.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "yes",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.elasticbeanstalk.application.p75.latency.seconds.avg"
+          }
+        }
+      },
+      "granularity": {
+        "value": "1",
+        "unit": "h"
+      }
+    },
+    {
+      "id": 10000000004312,
+      "_type": "0",
+      "visualization.name": "CPU Utilization",
+      "visualization.description": "CPU Utilization",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Line",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ibm.flashsystem.node.canister~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "ibm.flashsystem.node.canister~cpu.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000004315,
+      "_type": "0",
+      "visualization.name": "Top Pools by Used Capacity",
+      "visualization.description": "Top Pools by Used Capacity",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Line",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ibm.flashsystem.mdisk.group~capacity.used.bytes",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "ibm.flashsystem.mdisk.group~capacity.used.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000004316,
+      "_type": "0",
+      "visualization.name": "Top Pools by Real Capacity",
+      "visualization.description": "Top Pools by Real Capacity",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Line",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ibm.flashsystem.mdisk.group~capacity.real.bytes",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "ibm.flashsystem.mdisk.group~capacity.real.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000004319,
+      "_type": "0",
+      "visualization.name": "Top VDisks by Capacity",
+      "visualization.description": "Top VDisks by Capacity",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Line",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ibm.flashsystem.volume~capacity.bytes",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "ibm.flashsystem.volume~capacity.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000004320,
+      "_type": "0",
+      "visualization.name": "Top VDisk Copies by Capacity",
+      "visualization.description": "Top VDisk Copies by Capacity",
+      "visualization.timeline.preference": "no",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Line",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ibm.flashsystem.vdisk.copy~capacity.bytes",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "ibm.flashsystem.vdisk.copy~capacity.bytes.avg"
+          }
+        }
+      }
+    }
+  ]
+}

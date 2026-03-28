@@ -1,0 +1,286 @@
+{
+  "aws.ec2": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Private DNS Name",
+      "metric.name": "aws.ec2.private.dns.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Private IP Address",
+      "metric.name": "aws.ec2.private.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Root Device Name",
+      "metric.name": "aws.ec2.root.device.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Image Id",
+      "metric.name": "aws.ec2.image.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Launch Time Sec",
+      "metric.name": "aws.ec2.launch.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "State",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Ami Launch Index",
+      "metric.name": "aws.ec2.ami.launch.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Root Device Type",
+      "metric.name": "aws.ec2.root.device.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Monitoring",
+      "metric.name": "aws.ec2.monitoring",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Virtualization",
+      "metric.name": "aws.ec2.virtualization",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Region",
+      "metric.name": "aws.ec2.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Launch Time",
+      "metric.name": "aws.ec2.launch.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Public DNS name",
+      "metric.name": "aws.ec2.public.dns.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "EC2",
+      "metric.name": "aws.ec2",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Ec2 Type",
+      "metric.name": "aws.ec2.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Architecture",
+      "metric.name": "aws.ec2.architecture",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Public Ip Address",
+      "metric.name": "aws.ec2.public.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ID",
+      "metric.name": "aws.ec2.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU",
+      "metric.name": "aws.ec2.cpu",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Key Pair Name",
+      "metric.name": "aws.ec2.key.pair.name",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "aws ec2 disk io bytes persec",
+      "metric.name": "aws.ec2.disk.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws ec2 disk io ops per sec",
+      "metric.name": "aws.ec2.disk.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Packets",
+      "metric.name": "aws.ec2.network.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Bytes Per Sec",
+      "metric.name": "aws.ec2.network.bytes.per.sec",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUUtilization",
+      "metric.name": "aws.ec2.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUCreditUsage",
+      "metric.name": "aws.ec2.cpu.credit.usage",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUSurplusCreditBalance",
+      "metric.name": "aws.ec2.cpu.surplus.credit.balance",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUSurplusCreditsCharged",
+      "metric.name": "aws.ec2.cpu.surplus.credit.charged",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUCreditBalance",
+      "metric.name": "aws.ec2.cpu.credit.balance",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "StatusCheckFailed",
+      "metric.name": "aws.ec2.status.check.failed",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "StatusCheckFailed_Instance",
+      "metric.name": "aws.ec2.status.check.failed.instance",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "StatusCheckFailed_System",
+      "metric.name": "aws.ec2.status.check.failed.system",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DiskReadOps",
+      "metric.name": "aws.ec2.disk.io.read.ops.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DiskWriteOps",
+      "metric.name": "aws.ec2.disk.io.write.ops.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DiskReadBytes",
+      "metric.name": "aws.ec2.disk.io.read.bytes.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DiskWriteBytes",
+      "metric.name": "aws.ec2.disk.io.write.bytes.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NetworkIn",
+      "metric.name": "aws.ec2.network.in.bytes.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NetworkOut",
+      "metric.name": "aws.ec2.network.out.bytes.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NetworkPacketsIn",
+      "metric.name": "aws.ec2.network.in.packets",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NetworkPacketsOut",
+      "metric.name": "aws.ec2.network.out.packets",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "signature": "Grid/Service Set Summary",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000020031,
+      "visualization.name": "Service Set Summary",
+      "visualization.category": "Grid",
+      "visualization.type": "Service Set Summary",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.storeonce.service.set~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~health.status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~capacity.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~free.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~dedupe.ratio.percent",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.service.set~serial.number",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Service Set Summary",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "hpe.storeonce.service.set",
+              "title": "ssid",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.storeonce.service.set~name.last",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.storeonce.service.set~health.status.last",
+              "title": "Health",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status"
+            },
+            {
+              "name": "hpe.storeonce.service.set~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "hpe.storeonce.service.set~capacity.bytes.last",
+              "title": "Total capacity",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 6,
+              "type": "port"
+            },
+            {
+              "name": "hpe.storeonce.service.set~used.bytes.last",
+              "title": "Used capacity",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 7,
+              "type": "port"
+            },
+            {
+              "name": "hpe.storeonce.service.set~free.bytes.last",
+              "title": "FREE CAPACITY",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "hpe.storeonce.service.set~dedupe.ratio.percent.last",
+              "title": "DEPUDE RATIO",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "hpe.storeonce.service.set~serial.number.last",
+              "title": "Serial Number",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 10,
+              "style": {}
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

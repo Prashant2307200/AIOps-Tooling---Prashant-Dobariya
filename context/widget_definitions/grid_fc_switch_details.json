@@ -1,0 +1,260 @@
+{
+  "signature": "Grid/FC Switch Details",
+  "count": 2,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000003929,
+      "visualization.name": "FC Switch Details",
+      "visualization.category": "Grid",
+      "visualization.type": "FC Switch Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.3par.port.fcswitch~logical.name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.port.fcswitch~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.port.fcswitch~type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.3par.port.fcswitch~vendor",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "FC Switch Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "hpe.3par.port.fcswitch",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "hpe.3par.port.fcswitch~logical.name.last",
+              "title": "Logical Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.3par.port.fcswitch~ports.last",
+              "title": "Ports",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.3par.port.fcswitch~type.last",
+              "title": "Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "hpe.3par.port.fcswitch~vendor.last",
+              "title": "Vendor",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            }
+          ]
+        }
+      },
+      "visualization.empty.view": "no"
+    },
+    {
+      "_type": "0",
+      "id": 10000000002841,
+      "visualization.name": "FC Switch Details",
+      "visualization.category": "Grid",
+      "visualization.type": "FC Switch Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.primera.port.fcswitch~logical.name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.port.fcswitch~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.port.fcswitch~type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.primera.port.fcswitch~vendor",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "FC Switch Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "hpe.primera.port.fcswitch",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "hpe.primera.port.fcswitch~logical.name.last",
+              "title": "Logical Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.primera.port.fcswitch~ports.last",
+              "title": "Ports",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.primera.port.fcswitch~type.last",
+              "title": "Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "hpe.primera.port.fcswitch~vendor.last",
+              "title": "Vendor",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            }
+          ]
+        }
+      },
+      "visualization.empty.view": "no"
+    }
+  ]
+}

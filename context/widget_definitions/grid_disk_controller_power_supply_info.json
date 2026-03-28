@@ -1,0 +1,81 @@
+{
+  "signature": "Grid/Disk controller Power Supply Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004681,
+      "visualization.name": "Disk controller Power Supply Info",
+      "visualization.type": "Disk controller Power Supply Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "Disk controller Power Supply Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.dkcps",
+              "show": "yes",
+              "title": "Location",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.dkcps~status.last",
+              "show": "yes",
+              "title": "Status",
+              "disable": "no",
+              "position": 3,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.dkcps~status",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

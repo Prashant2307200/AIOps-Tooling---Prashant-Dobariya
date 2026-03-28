@@ -1,0 +1,89 @@
+{
+  "mariadb.index" : [
+    {
+      "metric" : "MariaDB Used Index Size Bytes",
+      "instance.metric" : "yes",
+      "metric.name" : "mariadb.used.index.size.bytes",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "MariaDB Index Fetches Rate",
+      "instance.metric" : "yes",
+      "metric.name" : "mariadb.index.fetches",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "MariaDB Index Read Rows Rate",
+      "instance.metric" : "yes",
+      "metric.name" : "mariadb.index.read.rows",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "MariaDB Index Database Name",
+      "instance.metric" : "yes",
+      "metric.name" : "mariadb.index.database.name",
+      "metric.type" : "String"
+    },
+    {
+      "metric": "MariaDB Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MariaDB Index Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.index.name",
+      "metric.type": "String"
+    }
+
+  ],
+  "mariadb.unused.index": [
+    {
+      "metric": "MariaDB Unused Index",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.unused.index",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MariaDB Unused Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.unused.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MariaDB Unused Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.unused.index.table.name",
+      "metric.type": "String"
+    }
+  ],
+  "mariadb.missing.index" : [
+    {
+      "metric": "MariaDB Missing Index",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.missing.index",
+      "metric.type": "String"
+
+    },
+    {
+      "metric": "MariaDB Missing Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.missing.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MariaDB Missing Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.missing.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MariaDB Missing Index Column Name",
+      "instance.metric": "yes",
+      "metric.name": "mariadb.missing.index.column.name",
+      "metric.type": "String"
+    }
+  ]
+
+}

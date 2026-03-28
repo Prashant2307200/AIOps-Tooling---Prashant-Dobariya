@@ -1,0 +1,422 @@
+{
+  "hpe.3par.volume": [
+    {
+      "metric": "HPE 3PAR Volume",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume ID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume State",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Provision Type",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.provision.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Copy Type",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.copy.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Read Only",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.readonly",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Host Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.host.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume WWN",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.wwn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume NGUID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.nguid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume UUID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.uuid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume CPGs",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.cpgs",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume User Space Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.user.space.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume User Space Raw Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.user.space.raw.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume User Space Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.user.space.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume User Space Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.user.space.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Admin Space Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.admin.space.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Admin Space Raw Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.admin.space.raw.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Admin Space Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.admin.space.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Admin Space Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.admin.space.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Snapshot Space Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.snapshot.space.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Snapshot Space Raw Reserved Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.snapshot.space.raw.reserved.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Snapshot Space Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.snapshot.space.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Snapshot Space Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.snapshot.space.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Snapshot Space Allocation Warning Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.snapshot.space.allocation.warning.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Snapshot Space Allocation Limit Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.snapshot.space.allocation.limit.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume User Space Allocation Warning Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.user.space.allocation.warning.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume User Space Allocation Limit Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.user.space.allocation.limit.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Read Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Write Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Read Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Write Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Read Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Write Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Read Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume IO Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.io.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Busy Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.busy.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Volume Deduplication State",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.deduplication.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Compression State",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.compression.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Volume Compaction Ratio",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.volume.compaction.ratio",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.3par.virtual.volume.set": [
+    {
+      "metric": "HPE 3PAR Virtual Volume Set",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.virtual.volume.set",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Virtual Volume Set ID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.virtual.volume.set.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Virtual Volume Set UUID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.virtual.volume.set.uuid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Virtual Volume Set Members",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.virtual.volume.set.members",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Virtual Volume Set VVol Enabled",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.virtual.volume.set.vvol.storage.container.enabled",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Virtual Volume Set QoS Enabled",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.virtual.volume.set.qos.enabled",
+      "metric.type": "String"
+    }
+  ],
+  "hpe.3par.lun": [
+    {
+      "metric": "HPE 3PAR LUN",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Read Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Write Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Read Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Write Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Read Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Write Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Read Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN IO Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.io.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR LUN Busy Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.lun.busy.percent",
+      "metric.type": "Count"
+    }
+  ]
+}

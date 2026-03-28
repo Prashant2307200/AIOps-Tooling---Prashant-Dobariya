@@ -1,0 +1,98 @@
+{
+  "harmonic": [
+    {
+      "metric": "Harmonic Capacity Bytes",
+      "instance.metric": "no",
+      "metric.name": "harmonic.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Disks",
+      "instance.metric": "no",
+      "metric.name": "harmonic.disks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Fixed Disks",
+      "instance.metric": "no",
+      "metric.name": "harmonic.fixed.disks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Removable Disks",
+      "instance.metric": "no",
+      "metric.name": "harmonic.removable.disks",
+      "metric.type": "Count"
+    }
+  ],
+  "harmonic.disk": [
+    {
+      "metric": "Harmonic Disk",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.disk",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Disk Description",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.disk.description",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic Disk Access",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.disk.access",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic Disk Removable",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.disk.removable",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Harmonic Disk Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.disk.capacity.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "harmonic.partition.disk": [
+    {
+      "metric": "Harmonic Partition Disk",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.partition.disk",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Partition Disk IO Read Ops Rate",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.partition.disk.io.read.ops.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Partition Disk IO Write Ops Rate",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.partition.disk.io.write.ops.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Partition Disk IO Read Bytes Rate",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.partition.disk.io.read.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Harmonic Partition Disk IO Written Bytes Rate",
+      "instance.metric": "yes",
+      "metric.name": "harmonic.partition.disk.io.write.bytes.rate",
+      "metric.type": "Count"
+    }
+  ]
+}

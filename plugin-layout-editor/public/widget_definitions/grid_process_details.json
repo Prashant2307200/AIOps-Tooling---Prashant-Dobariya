@@ -1,0 +1,148 @@
+{
+  "signature": "Grid/Process Details",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004093,
+      "visualization.name": "Process Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Process Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "nsxt.node.process~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.node.process~ppid",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.node.process~memory.used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.node.process~resident.memory.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.node.process~start.time",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Process Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "nsxt.node.process",
+              "title": "PID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "nsxt.node.process~name.last",
+              "title": "NAME",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "nsxt.node.process~ppid.last",
+              "title": "PPID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "nsxt.node.process~memory.used.bytes.last",
+              "title": "MEMORY USED",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "nsxt.node.process~resident.memory.bytes.last",
+              "title": "RESIDENT MEMORY",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "nsxt.node.process~start.time.last",
+              "title": "START TIME",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

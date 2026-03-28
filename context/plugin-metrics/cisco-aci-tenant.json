@@ -1,0 +1,69 @@
+{
+  "cisco.aci.tenant": [
+    {
+      "metric": "Cisco ACI Tenant",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Tenant Status",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Tenant Alias",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.alias",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Tenant Description",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.description",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Tenant Application Profiles",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.application.profiles",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Cisco ACI Tenant Endpoint Groups",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.endpoint.groups",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Cisco ACI Tenant Bridge Domains",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.bridge.domains",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Cisco ACI Tenant VRFs",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.vrfs",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Cisco ACI Tenant Health Score",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.health.score",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Cisco ACI Tenant DN",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.tenant.dn",
+      "metric.type": "Count"
+    }
+  ]
+}

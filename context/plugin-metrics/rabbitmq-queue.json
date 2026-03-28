@@ -1,0 +1,34 @@
+{
+  "rabbitmq.queue": [
+    {
+      "metric": "Rabbitmq Queue",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.queue",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Queue Publishes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.queue.publishes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Queue Gets Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.queue.gets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Queue Acks Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.queue.acks.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Queue Redelivers Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.queue.redelivers.per.sec",
+      "metric.type": "Count"
+    }
+  ]
+}

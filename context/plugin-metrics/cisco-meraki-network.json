@@ -1,0 +1,52 @@
+{
+  "cisco.meraki.network" : [
+    {
+      "metric": "Network",
+      "metric.name" : "cisco.meraki.network",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Devices",
+      "metric.name" : "cisco.meraki.network.devices",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Offline Devices",
+      "metric.name" : "cisco.meraki.network.offline.devices",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Online Devices",
+      "metric.name" : "cisco.meraki.network.online.devices",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Dormant Devices",
+      "metric.name" : "cisco.meraki.network.dormant.devices",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Alert Devices",
+      "metric.name" : "cisco.meraki.network.alert.devices",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Clients",
+      "metric.name" : "cisco.meraki.network.clients",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric": "Network Clients Heavy Usage",
+      "metric.name": "cisco.meraki.network.heavy.usage.clients",
+      "metric.type" : "Count",
+      "instance.metric" : "yes"
+    }
+  ]
+}

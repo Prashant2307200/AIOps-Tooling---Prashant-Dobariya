@@ -1,0 +1,146 @@
+{
+  "cisco.vmanage": [
+    {
+      "instance.metric": "no",
+      "metric": "Managers",
+      "metric.name": "cisco.vmanage.managers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Controllers",
+      "metric.name": "cisco.vmanage.controllers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Validators",
+      "metric.name": "cisco.vmanage.validators",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "WAN Edges",
+      "metric.name": "cisco.vmanage.wan.edges",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tunnels",
+      "metric.name": "cisco.vmanage.tunnels",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Up TLOCs",
+      "metric.name": "cisco.vmanage.up.tlocs",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Down TLOCs",
+      "metric.name": "cisco.vmanage.down.tlocs",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Health Status",
+      "metric.name": "cisco.vmanage.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Reachability Status",
+      "metric.name": "cisco.vmanage.reachability.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sync Status",
+      "metric.name": "cisco.vmanage.sync.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUs",
+      "metric.name": "cisco.vmanage.cpus",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Percent",
+      "metric.name": "cisco.vmanage.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Used Percent",
+      "metric.name": "cisco.vmanage.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connections",
+      "metric.name": "cisco.vmanage.control.connections",
+      "metric.type": "Count"
+    }
+  ],
+  "control.connection": [
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection",
+      "metric.name": "cisco.vmanage.control.connection",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Peer",
+      "metric.name": "cisco.vmanage.control.connection.peer",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Peer Type",
+      "metric.name": "cisco.vmanage.control.connection.peer.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Peer Protocol",
+      "metric.name": "cisco.vmanage.control.connection.peer.protocol",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Private Port",
+      "metric.name": "cisco.vmanage.control.connection.private.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Public Port",
+      "metric.name": "cisco.vmanage.control.connection.public.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Last Updated Time",
+      "metric.name": "cisco.vmanage.control.connection.last.updated.time",
+      "metric.type": "String"
+    }
+  ],
+  "wan.edge.inventory": [
+    {
+      "instance.metric": "no",
+      "metric": "WAN Edge Inventory",
+      "metric.name": "cisco.vmanage.wan.edge",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "WAN Edge Inventory Devices",
+      "metric.name": "cisco.vmanage.wan.edge.devices",
+      "metric.type": "Count"
+    }
+  ]
+}

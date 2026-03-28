@@ -1,0 +1,89 @@
+{
+  "dell.emc.vnx.control.station": [
+    {
+      "metric": "VNX Control Station Filesystems",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.filesystems",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Control Station Mounted Filesystems",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.mounted.filesystems",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Control Station Unmounted Filesystems",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.unmounted.filesystems",
+      "metric.type": "Count"
+    }
+  ],
+  "dell.emc.vnx.control.station.filesystem": [
+    {
+      "metric": "VNX Filesystem Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Filesystem Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Filesystem Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Filesystem Disks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.disks",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Filesystem Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.free.bytes",
+      "metric.type": "Count"
+    },    {
+      "metric": "VNX Filesystem Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Filesystem In Use",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.inuse",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Filesystem Name",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Filesystem Type",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Filesystem Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Filesystem Volume Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.filesystem.volume.id",
+      "metric.type": "Count"
+    }
+  ]
+}

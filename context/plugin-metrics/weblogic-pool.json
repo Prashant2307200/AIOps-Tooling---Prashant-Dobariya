@@ -1,0 +1,84 @@
+{
+  "weblogic.memorypool": [
+    {
+      "metric": "Weblogic Memory Pool Name",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.memorypool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Weblogic Memory Pool Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.memorypool.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Memory Pool Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.memorypool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Memory Pool Committed Bytes",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.memorypool.committed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Memory Pool Type",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.memorypool.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Weblogic Memory Pool Initial Bytes",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.memorypool.initial.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "weblogic.threadpool": [
+    {
+      "metric": "Weblogic Thread Pool Pending Requests",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool.pending.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Thread Pool Hogging Threads",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool.hogging.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Thread Pool Stuck Threads",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool.stuck.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Thread Pool Threads",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Thread Pool Idle Threads",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool.idle.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic Thread Pool Name",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Weblogic Thread Pool Standby Threads",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.threadpool.standby.threads",
+      "metric.type": "Count"
+    }
+  ]
+}

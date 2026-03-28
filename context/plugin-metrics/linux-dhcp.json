@@ -1,0 +1,211 @@
+{
+  "linux.dhcp": [
+    {
+      "metric": "Dhcp Ip Addresses",
+      "instance.metric": "no",
+      "metric.name": "dhcp.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Active Ip Addresses",
+      "instance.metric": "no",
+      "metric.name": "dhcp.active.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Abandoned Ip Addresses",
+      "instance.metric": "no",
+      "metric.name": "dhcp.abandoned.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Transient Ip Addresses",
+      "instance.metric": "no",
+      "metric.name": "dhcp.transient.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Available Ip Addresses",
+      "instance.metric": "no",
+      "metric.name": "dhcp.available.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Scopes",
+      "instance.metric": "no",
+      "metric.name": "dhcp.scopes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Leased Ip Addresses",
+      "instance.metric": "no",
+      "metric.name": "dhcp.leased.ip.addresses",
+      "metric.type": "Count"
+    }
+  ],
+  "dhcp.scope": [
+    {
+      "metric": "Dhcp Scope",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Scope Subnet Mask",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.subnet.mask",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Scope Name",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Scope Free Percent",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Scope Utilization Percent",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.utilization.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Scope Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Scope Active Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.active.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Scope Available Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.scope.available.ip.addresses",
+      "metric.type": "Count"
+    }
+  ],
+  "dhcp.lease": [
+    {
+      "metric": "Dhcp Lease",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Lease Start Time",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.start.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Lease started.time",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Lease Uptime Seconds",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Lease End Time",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.end.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Lease Binding State",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.binding.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Lease Hardware Ethernet",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.hardware.ethernet",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Dhcp Lease Client Hostname",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.client.hostname",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Dhcp Lease Rewind Binding State",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.rewind.binding.state",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Dhcp Lease Next Binding State",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.lease.next.binding.state",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "dhcp.pool": [
+    {
+      "metric": "Dhcp Pool Utilization Percent",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.utilization.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool Free Percent",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool Network",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.network",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool Active Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.active.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool Abandoned Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.abandoned.ip.addresses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Dhcp Pool Transient Ip Addresses",
+      "instance.metric": "yes",
+      "metric.name": "dhcp.pool.transient.ip.addresses",
+      "metric.type": "Count"
+    }
+  ]
+}

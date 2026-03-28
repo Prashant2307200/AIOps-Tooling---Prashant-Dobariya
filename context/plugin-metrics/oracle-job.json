@@ -1,0 +1,121 @@
+{
+  "oracle.job": [
+    {
+      "metric": "Oracle Job",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Job Current Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.current.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Job Executions",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.executions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Job Fails",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.fails",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Job Retries",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.retries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Job Last Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.last.status",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Job Last Execution Time",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.last.execution.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Job Next Execution Time",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.next.execution.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Job Enable",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.enable",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Job Last Execution Duration Sec",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.last.execution.duration.seconds",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Job Elapsed Time",
+      "instance.metric": "yes",
+      "metric.name": "oracle.job.elapsed.time",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+
+  "oracle.backup.job": [
+    {
+      "metric": "Oracle Backup Job",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Backup Job Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Backup Job Session Key",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job.session.key",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Backup Job Last Backup Time",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job.last.backup.time",
+      "metric.type": "Datetime"
+    },
+    {
+      "metric": "Oracle Backup Job Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Backup Job Elapsed Time Seconds",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job.elapsed.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Backup Job Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.backup.job.size.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "oceanstor.storage.pool": [
+    {
+      "instance.metric": "yes",
+      "metric": "Pool ID",
+      "metric.name": "oceanstor.storage.pool",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Name",
+      "metric.name": "oceanstor.storage.pool.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Domain ID",
+      "metric.name": "oceanstor.storage.pool.disk.domain.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Domain Name",
+      "metric.name": "oceanstor.storage.pool.disk.domain.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Health Status",
+      "metric.name": "oceanstor.storage.pool.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Running Status",
+      "metric.name": "oceanstor.storage.pool.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Subscribed Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.subscribed.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Free Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Used (bytes)",
+      "metric.name": "oceanstor.storage.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Protection Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.protection.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Tier 0 Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.tier0.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Tier 1 Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.tier1.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Tier 2 Capacity (bytes)",
+      "metric.name": "oceanstor.storage.pool.tier2.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Full Threshold (%)",
+      "metric.name": "oceanstor.storage.pool.full.threshold.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Extent Size (MB)",
+      "metric.name": "oceanstor.storage.pool.extent.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SmartTier Feature Status",
+      "metric.name": "oceanstor.storage.pool.smart.tier.feature.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Relocation Status",
+      "metric.name": "oceanstor.storage.pool.relocation.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Relocation Trigger Mode",
+      "metric.name": "oceanstor.storage.pool.relocation.trigger.mode",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Relocation Paused",
+      "metric.name": "oceanstor.storage.pool.relocation.paused",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Estimated Move Up Data (bytes)",
+      "metric.name": "oceanstor.storage.pool.estimated.move.up.data.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Estimated Move Down Data (bytes)",
+      "metric.name": "oceanstor.storage.pool.estimated.move.down.data.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Estimated Relocation Duration (sec)",
+      "metric.name": "oceanstor.storage.pool.estimated.relocation.duration.seconds",
+      "metric.type": "Count"
+    }
+  ],
+  "oceanstor.storage.tier": [
+    {
+      "instance.metric": "yes",
+      "metric": "Tier ID",
+      "metric.name": "oceanstor.storage.tier",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Tier Name",
+      "metric.name": "oceanstor.storage.tier.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool ID",
+      "metric.name": "oceanstor.storage.tier.pool.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Health Status",
+      "metric.name": "oceanstor.storage.tier.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Running Status",
+      "metric.name": "oceanstor.storage.tier.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Capacity (bytes)",
+      "metric.name": "oceanstor.storage.tier.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Allocated Capacity (bytes)",
+      "metric.name": "oceanstor.storage.tier.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Free Capacity (bytes)",
+      "metric.name": "oceanstor.storage.tier.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "RAID Level",
+      "metric.name": "oceanstor.storage.tier.raid.level",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "RAID Disk Number",
+      "metric.name": "oceanstor.storage.tier.raid.disk.number",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Estimated Move Up Data (bytes)",
+      "metric.name": "oceanstor.storage.tier.estimated.move.up.data.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Estimated Move Down Data (bytes)",
+      "metric.name": "oceanstor.storage.tier.estimated.move.down.data.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

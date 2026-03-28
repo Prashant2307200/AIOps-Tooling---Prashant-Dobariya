@@ -1,0 +1,90 @@
+{
+  "mssql.processes": [
+    {
+      "metric": "state metrics",
+      "instance.metric": "no",
+      "metric.name": "state.metrics",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Waiting Processes",
+      "instance.metric": "no",
+      "metric.name": "mssql.waiting.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Suspended Processes",
+      "instance.metric": "no",
+      "metric.name": "mssql.suspended.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Running Processes",
+      "instance.metric": "no",
+      "metric.name": "mssql.running.processes",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.process": [
+    {
+      "metric": "MSSQL Process Wait Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Process",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Process Kernel Id",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.kernel.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Process Status",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Process Hostname",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.hostname",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Process Command",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.command",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Process Io Ops Rate",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.io.ops.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Process Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Process Host",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.host",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Process Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.process.name",
+      "metric.type": "String"
+    }
+  ]
+}

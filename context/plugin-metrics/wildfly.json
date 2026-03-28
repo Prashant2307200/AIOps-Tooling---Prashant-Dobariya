@@ -1,0 +1,315 @@
+{
+  "wildfly.7": [
+    {
+      "metric": "Wildfly Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "wildfly.overall.thread.pool.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "wildfly": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wildfly Version",
+      "instance.metric": "no",
+      "metric.name": "wildfly.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wildfly Installation Mode",
+      "instance.metric": "no",
+      "metric.name": "wildfly.installation.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wildfly Running Mode",
+      "instance.metric": "no",
+      "metric.name": "wildfly.running.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wildfly Server State",
+      "instance.metric": "no",
+      "metric.name": "wildfly.server.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wildfly Threads",
+      "instance.metric": "no",
+      "metric.name": "wildfly.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Loaded Classes",
+      "instance.metric": "no",
+      "metric.name": "wildfly.loaded.classes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Unloaded Classes",
+      "instance.metric": "no",
+      "metric.name": "wildfly.unloaded.classes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Compilation Time Ms",
+      "instance.metric": "no",
+      "metric.name": "wildfly.compilation.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Collections",
+      "instance.metric": "no",
+      "metric.name": "wildfly.collections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Collections Time Ms",
+      "instance.metric": "no",
+      "metric.name": "wildfly.collection.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Committed Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.committed.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Rolledback Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.rolledback.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Application Rolledback Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.application.rolledback.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Heuristic Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.heuristic.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Nested Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.nested.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Resource Rolledback Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.resource.rolledback.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Running Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.running.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Timedout Transactions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.timedout.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Heap Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "wildfly.heap.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Heap Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "wildfly.heap.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Non Heap Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "wildfly.non.heap.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Non Heap Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "wildfly.non.heap.memory.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Wildfly Rejected Sessions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.rejected.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Created Sessions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.created.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Expired Sessions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.expired.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Active Sessions",
+      "instance.metric": "no",
+      "metric.name": "wildfly.active.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Sent Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "wildfly.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Received Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "wildfly.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Errors",
+      "instance.metric": "no",
+      "metric.name": "wildfly.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "wildfly.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "wildfly.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "wildfly.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Request Rate",
+      "instance.metric": "no",
+      "metric.name": "wildfly.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly JDBC Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.overall.jdbc.pool.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "wildfly.jdbc.pool": [
+    {
+      "metric": "Wildfly JDBC Pool Available Connections",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool.available.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly JDBC Pool Created Connections",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool.created.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly JDBC Pool Destroyed Connections",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool.destroyed.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly JDBC Pool Connections",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly JDBC Pool Used Connections",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool.used.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly JDBC Pool Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Wildfly JDBC Pool Used Connections",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.jdbc.pool",
+      "metric.type": "String"
+    }
+  ],
+  "wildfly.thread.pool": [
+    {
+      "metric": "Wildfly Thread Pool",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.thread.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wildfly Thread Pool Threads",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.thread.pool.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Thread Pool Max Threads",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.thread.pool.max.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Thread Pool Busy Threads",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.thread.pool.busy.threads",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Wildfly Thread Pool Idle Threads",
+      "instance.metric": "yes",
+      "metric.name": "wildfly.thread.pool.idle.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wildfly Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "wildfly.thread.pool.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

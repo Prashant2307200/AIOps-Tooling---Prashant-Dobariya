@@ -1,0 +1,52 @@
+{
+  "rabbitmq.connection": [
+    {
+      "metric": "Rabbitmq Connection",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Connection Protocol",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.protocol",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Connection State",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Connection User",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Connection Sent Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.sent.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Connection Received Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.received.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Connection Sent Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.sent.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Connection Received Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.connection.received.bytes.per.sec",
+      "metric.type": "Count"
+    }
+  ]
+}

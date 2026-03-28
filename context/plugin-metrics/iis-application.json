@@ -1,0 +1,312 @@
+{
+  "iis.app": [
+    {
+      "metric": "Iis App",
+      "instance.metric": "yes",
+      "metric.name": "iis.app",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Iis App Pool",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Iis App Protocol",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.protocol",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Iis App Physical Path",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.physical.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Iis App SQL Sessions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.sql.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Anonymous Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.anonymous.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Anonymous Requests Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.anonymous.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Entries",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.entries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Hits",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Misses",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.misses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Items Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.items.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Api Entries",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.api.entries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Api Hits",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.api.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Api Misses",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.api.misses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Cache Api Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.cache.api.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Api Cache Items Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.api.cache.items.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Compilations",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.compilations",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Debugging Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.debugging.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Preprocess Errors",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.preprocess.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Compilation Errors",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.compilation.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Execution Errors",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.execution.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Errors",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Output Cache Misses",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.output.cache.misses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Output Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.output.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Output Cache Items Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.output.cache.items.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Sent Bytes",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.sent.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Active Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.active.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Failed Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.failed.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Succeeded Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.succeeded.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Timed Out Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.timed.out.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Abandoned Sessions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.abandoned.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Timed Out Sessions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.timed.out.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Sessions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Pending Transactions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pending.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Transactions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Transactions Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.transactions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Unhandled Execution Errors Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.unhandled.execution.errors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Errors Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.errors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Output Cache Entries",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.output.cache.entries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Output Cache Hits",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.output.cache.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Pipeline Instances",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pipeline.instances",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Received Bytes",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.received.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Bad Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.bad.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Unauthorized Requests",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.unauthorized.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Requests Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Active Sessions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.active.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Aborted Transactions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.aborted.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Committed Transactions",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.committed.transactions",
+      "metric.type": "Count"
+    }
+  ],
+  "iis.app.2": [
+    {
+      "metric": "iis app unhandled execution errors",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.unhandled.execution.errors",
+      "metric.type": "Count"
+    }
+  ]
+}

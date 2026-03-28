@@ -1,0 +1,269 @@
+{
+  "signature": "Gauge/MetroTile",
+  "count": 5,
+  "examples": [
+    {
+      "id": 10000000100003,
+      "visualization.name": "Error Logs",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "MetroTile",
+      "visualization.data.sources": [
+        {
+          "type": "log",
+          "category": "log",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "event.severity",
+                      "operator": "=",
+                      "value": "Error"
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "message",
+              "aggregator": "count",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "chart.legend": "no",
+            "chart.label": "no",
+            "type": "number",
+            "font.size": "small",
+            "text.align": "left",
+            "color.conditions": [
+              {
+                "color": "#f04e3e",
+                "value": 0
+              },
+              {
+                "color": "#f58518",
+                "value": 0
+              },
+              {
+                "color": "#f5bc18",
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "visualization.result.by": [],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100004,
+      "visualization.name": "Total Events",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "MetroTile",
+      "visualization.data.sources": [
+        {
+          "type": "log",
+          "category": "log",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "message",
+              "aggregator": "count",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "chart.legend": "no",
+            "chart.label": "no",
+            "type": "number",
+            "font.size": "small",
+            "text.align": "left",
+            "color.conditions": [
+              {
+                "color": "#f04e3e",
+                "value": 0
+              },
+              {
+                "color": "#f58518",
+                "value": 0
+              },
+              {
+                "color": "#f5bc18",
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "visualization.result.by": [],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100005,
+      "visualization.name": "Total Log Volume",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "MetroTile",
+      "visualization.data.sources": [
+        {
+          "type": "log",
+          "category": "log",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "log.volume.bytes",
+              "aggregator": "sum",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "chart.legend": "no",
+            "chart.label": "no",
+            "type": "number",
+            "font.size": "small",
+            "text.align": "left",
+            "color.conditions": [
+              {
+                "color": "#f04e3e",
+                "value": 0
+              },
+              {
+                "color": "#f58518",
+                "value": 0
+              },
+              {
+                "color": "#f5bc18",
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "visualization.result.by": [],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000665,
+      "visualization.name": "Datafile",
+      "visualization.description": "Oracle Datafile",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "MetroTile",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "oracle.data.files",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "large"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000666,
+      "visualization.name": "Tablespaces",
+      "visualization.description": "Oracle Tablespaces",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "MetroTile",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "oracle.table.spaces",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "type": "number",
+            "font.size": "large"
+          }
+        }
+      }
+    }
+  ]
+}

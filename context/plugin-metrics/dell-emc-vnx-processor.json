@@ -1,0 +1,156 @@
+{
+  "dell.emc.vnx.processor": [
+    {
+      "metric": "VNX Processor Cache Dirty Page Bytes",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.cache.dirty.page.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Cache Page Bytes",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.cache.page.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Cache Read Hit Ratio",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.cache.read.hit.ratio",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Cache Write Hit Ratio",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.cache.write.hit.ratio",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor CPU Percent",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Fast Cache Disk Name",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.fastcache.disk.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Fast Cache Disk Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.fastcache.disk.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Fast Cache SPA Dirty Pages Percent",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.fastcache.spa.dirty.pages.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Fast Cache SPA Flushed Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.fastcache.spa.flushed.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Fast Cache SPB Dirty Pages Percent",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.fastcache.spb.dirty.pages.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Fast Cache SPB Flushed Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.fastcache.spb.flushed.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Model",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Model Type",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.model.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Name",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Role",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.role",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Serial Number",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.serial.number",
+      "metric.type": "String"
+    }
+  ],
+  "dell.emc.vnx.processor.fc.port": [
+    {
+      "metric": "VNX Processor FC Port Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor FC Port Numeric Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor FC Port Link Status",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.link.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor FC Port SFP State",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.sfp.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor FC Port SP Name",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.sp.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor FC Port SP UID",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.sp.uid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor FC Port Status",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor FC Port Switch Present",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.fc.port.switch.present",
+      "metric.type": "String"
+    }
+  ]
+}

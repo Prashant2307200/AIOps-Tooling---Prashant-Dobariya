@@ -1,0 +1,22 @@
+{
+  "kubernetes": [
+    {
+      "metric": " Kubernetes Health Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.health.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Liveness Probe",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.liveness.probe",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Readiness Probe",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.readiness.probe",
+      "metric.type": "String"
+    }
+  ]
+}

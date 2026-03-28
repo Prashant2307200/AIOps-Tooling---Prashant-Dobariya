@@ -1,0 +1,546 @@
+{
+  "hitachi.storage.parity.group": [
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group 2-4",
+      "metric.name": "hitachi.storage.parity.group",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Capacity Bytes",
+      "metric.name": "hitachi.storage.parity.group.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group CLPR ID",
+      "metric.name": "hitachi.storage.parity.group.clpr.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Compression Enabled",
+      "metric.name": "hitachi.storage.parity.group.compression.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Drive Speed RPM",
+      "metric.name": "hitachi.storage.parity.group.drive.speed.rpm",
+      "is.random":"yes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Drive Type",
+      "metric.name": "hitachi.storage.parity.group.drive.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Drive Type Name",
+      "metric.name": "hitachi.storage.parity.group.drive.type.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Physical Capacity Bytes",
+      "metric.name": "hitachi.storage.parity.group.physical.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Physical Free Bytes",
+      "metric.name": "hitachi.storage.parity.group.physical.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group RAID Level",
+      "metric.name": "hitachi.storage.parity.group.raid.level",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group RAID Type",
+      "metric.name": "hitachi.storage.parity.group.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Type",
+      "metric.name": "hitachi.storage.parity.group.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Used Bytes Per Sec",
+      "metric.name": "hitachi.storage.parity.group.used.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Volume Free Bytes",
+      "metric.name": "hitachi.storage.parity.group.volume.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Volumes",
+      "metric.name": "hitachi.storage.parity.group.volumes",
+      "metric.type": "Count"
+    }
+  ],
+  "hitachi.storage.physical.volume": [
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume 99",
+      "metric.name": "hitachi.storage.physical.volume",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume ALUA Enabled",
+      "metric.name": "hitachi.storage.physical.volume.alua.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Attributes",
+      "metric.name": "hitachi.storage.physical.volume.attributes",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Capacity Blocks",
+      "metric.name": "hitachi.storage.physical.volume.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume CLPR ID",
+      "metric.name": "hitachi.storage.physical.volume.clpr.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Composing Pool ID",
+      "metric.name": "hitachi.storage.physical.volume.composing.pool.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Drive Capacity Blocks",
+      "metric.name": "hitachi.storage.physical.volume.drive.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Drive Format Capacity Bytes",
+      "metric.name": "hitachi.storage.physical.volume.drive.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Drive Type",
+      "metric.name": "hitachi.storage.physical.volume.drive.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Emulation Type",
+      "metric.name": "hitachi.storage.physical.volume.emulation.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Format Capacity Bytes",
+      "metric.name": "hitachi.storage.physical.volume.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Label",
+      "metric.name": "hitachi.storage.physical.volume.label",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume MP Blade ID",
+      "metric.name": "hitachi.storage.physical.volume.mp.blade.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Parity Group IDs",
+      "metric.name": "hitachi.storage.physical.volume.parity.group.ids",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Parity Groups",
+      "metric.name": "hitachi.storage.physical.volume.parity.groups",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume RAID Level",
+      "metric.name": "hitachi.storage.physical.volume.raid.level",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume RAID Type",
+      "metric.name": "hitachi.storage.physical.volume.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Resource Group ID",
+      "metric.name": "hitachi.storage.physical.volume.resource.group.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume SSID",
+      "metric.name": "hitachi.storage.physical.volume.ssid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Status",
+      "metric.name": "hitachi.storage.physical.volume.status",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.pool": [
+    {
+      "instance.metric": "yes",
+      "metric": "Pool 0",
+      "metric.name": "hitachi.storage.pool",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Blocking Mode",
+      "metric.name": "hitachi.storage.pool.blocking.mode",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Capacity Bytes",
+      "metric.name": "hitachi.storage.pool.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Compression Percent",
+      "metric.name": "hitachi.storage.pool.compression.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Data Reduction Accelerate Comp Capacity Blocks",
+      "metric.name": "hitachi.storage.pool.accelerated.compression.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Data Reduction Accelerate Comp Percent",
+      "metric.name": "hitachi.storage.pool.accelerated.compression.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Data Reduction Before Capacity Blocks",
+      "metric.name": "hitachi.storage.pool.data.reduction.before.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Data Reduction Capacity Blocks",
+      "metric.name": "hitachi.storage.pool.data.reduction.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Data Reduction Percent",
+      "metric.name": "hitachi.storage.pool.data.reduction.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Depletion Threshold",
+      "metric.name": "hitachi.storage.pool.depletion.threshold",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Duplication LDEV IDs",
+      "metric.name": "hitachi.storage.pool.duplication.ldev.ids",
+      "is.random": "yes",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Duplication Number",
+      "metric.name": "hitachi.storage.pool.duplications",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Duplication Percent",
+      "metric.name": "hitachi.storage.pool.duplication.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool First LDEV ID",
+      "metric.name": "hitachi.storage.pool.first.ldev.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool LDEVs",
+      "metric.name": "hitachi.storage.pool.ldevs",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Located Capacity Bytes",
+      "metric.name": "hitachi.storage.pool.located.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Located Volumes",
+      "metric.name": "hitachi.storage.pool.located.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Mainframe",
+      "metric.name": "hitachi.storage.pool.mainframe",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Name",
+      "metric.name": "hitachi.storage.pool.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Physical Capacity Bytes",
+      "metric.name": "hitachi.storage.pool.physical.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Physical Volume Free Bytes",
+      "metric.name": "hitachi.storage.pool.physical.volume.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Reserved Capacity Bytes",
+      "metric.name": "hitachi.storage.pool.reserved.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Reserved Volumes",
+      "metric.name": "hitachi.storage.pool.reserved.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Shrinking",
+      "metric.name": "hitachi.storage.pool.shrinking",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Snapshot Used Bytes",
+      "metric.name": "hitachi.storage.pool.snapshot.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Snapshots",
+      "metric.name": "hitachi.storage.pool.snapshots",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Status",
+      "metric.name": "hitachi.storage.pool.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Suspend Snapshot",
+      "metric.name": "hitachi.storage.pool.suspend.snapshot",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Type",
+      "metric.name": "hitachi.storage.pool.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Used Percent",
+      "metric.name": "hitachi.storage.pool.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Used Physical Percent",
+      "metric.name": "hitachi.storage.pool.physical.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Volume Free Bytes",
+      "metric.name": "hitachi.storage.pool.volume.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Volume Virtual Capacity Per Sec",
+      "metric.name": "hitachi.storage.pool.volume.virtual.capacity.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pool Warning Threshold",
+      "metric.name": "hitachi.storage.pool.warning.threshold",
+      "metric.type": "Count"
+    }
+  ],
+  "hitachi.storage.virtual.volume": [
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume 10004",
+      "metric.name": "hitachi.storage.virtual.volume",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume ALUA Enabled",
+      "metric.name": "hitachi.storage.virtual.volume.alua.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Attributes",
+      "metric.name": "hitachi.storage.virtual.volume.attributes",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Block Capacity Blocks",
+      "metric.name": "hitachi.storage.virtual.volume.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume CLPR ID",
+      "metric.name": "hitachi.storage.virtual.volume.clpr.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Composing Pool ID",
+      "metric.name": "hitachi.storage.virtual.volume.composing.pool.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Drive Capacity Blocks",
+      "metric.name": "hitachi.storage.virtual.volume.drive.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Drive Format Capacity Bytes",
+      "metric.name": "hitachi.storage.virtual.volume.drive.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Drive Type",
+      "metric.name": "hitachi.storage.virtual.volume.drive.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Emulation Type",
+      "metric.name": "hitachi.storage.virtual.volume.emulation.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Format Capacity Bytes",
+      "metric.name": "hitachi.storage.virtual.volume.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Label",
+      "metric.name": "hitachi.storage.virtual.volume.label",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume MP Blade ID",
+      "metric.name": "hitachi.storage.virtual.volume.mp.blade.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Parity Group IDs",
+      "metric.name": "hitachi.storage.virtual.volume.parity.group.ids",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Parity Groups",
+      "metric.name": "hitachi.storage.virtual.volume.parity.groups",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume RAID Level",
+      "metric.name": "hitachi.storage.virtual.volume.raid.level",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume RAID Type",
+      "metric.name": "hitachi.storage.virtual.volume.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Resource Group ID",
+      "metric.name": "hitachi.storage.virtual.volume.resource.group.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume SSID",
+      "metric.name": "hitachi.storage.virtual.volume.ssid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Volume Status",
+      "metric.name": "hitachi.storage.virtual.volume.status",
+      "metric.type": "String"
+    }
+  ]
+}

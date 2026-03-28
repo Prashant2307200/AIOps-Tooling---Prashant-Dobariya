@@ -1,0 +1,159 @@
+{
+  "signature": "Chart/Grid",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000100012,
+      "container.type": "Template",
+      "visualization.name": "Critical Log Event",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "log",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "event.severity",
+                      "operator": "in",
+                      "value": [
+                        "Critical",
+                        "Error",
+                        "Fatal",
+                        "Emergency",
+                        "Alert"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [],
+          "data.points": [
+            {
+              "data.point": "event.source",
+              "aggregator": "",
+              "entities": [],
+              "entity.type": "event.source"
+            },
+            {
+              "data.point": "event.category",
+              "aggregator": "",
+              "entities": [],
+              "entity.type": "event.source"
+            },
+            {
+              "data.point": "event.severity",
+              "aggregator": "",
+              "entities": [],
+              "entity.type": "event.source"
+            },
+            {
+              "data.point": "message",
+              "aggregator": "",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "timestamp",
+              "title": "Timestamp",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "event.source.value",
+              "title": "Event Source",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "message.value",
+              "title": "Message",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            },
+            {
+              "name": "event.category.value",
+              "title": "Event Category",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "style": {}
+            },
+            {
+              "name": "event.severity.value",
+              "title": "Event Severity",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            }
+          ]
+        }
+      },
+      "visualization.result.by": [],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      },
+      "join.type": "custom",
+      "join.result": "log.event",
+      "max.records": 500,
+      "secondery.category": "event.history"
+    }
+  ]
+}

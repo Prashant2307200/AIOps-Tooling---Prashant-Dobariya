@@ -1,0 +1,83 @@
+{
+  "windows.scheduler": [
+    {
+      "instance.metric": "no",
+      "metric": "Tasks",
+      "metric.name": "windows.scheduler.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Running Tasks",
+      "metric.name": "windows.scheduler.running.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Failed Tasks",
+      "metric.name": "windows.scheduler.failed.tasks",
+      "metric.type": "Count"
+    }
+  ],
+  "windows.scheduler.task": [
+    {
+      "instance.metric": "yes",
+      "metric": "Task Enabled",
+      "metric.name": "windows.scheduler.task.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task",
+      "metric.name": "windows.scheduler.task"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task Last Runtime",
+      "metric.name": "windows.scheduler.task.last.runtime",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task Next Runtime",
+      "metric.name": "windows.scheduler.task.next.runtime",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task State",
+      "metric.name": "windows.scheduler.task.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task Status Code",
+      "metric.name": "windows.scheduler.task.status.code",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task Result Code",
+      "metric.name": "windows.scheduler.task.result.code",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task State Code",
+      "metric.name": "windows.scheduler.task.state.code",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task Missed Runs",
+      "metric.name": "windows.scheduler.task.missed.runs",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Task Result",
+      "metric.name": "windows.scheduler.task.result",
+      "metric.type": "String"
+    }
+  ]
+}

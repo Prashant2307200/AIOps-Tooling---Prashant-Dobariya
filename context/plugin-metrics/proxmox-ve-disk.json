@@ -1,0 +1,204 @@
+{
+  "proxmox.ve.directory": [
+    {
+      "metric": "Proxmox Ve Directory",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Directory Device",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.directory.device",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Directory Options",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.directory.options",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Directory Type",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.directory.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Directory Unitfile",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.directory.unitfile",
+      "metric.type": "String"
+    }
+  ],
+  "proxmox.ve.disk": [
+    {
+      "metric": "Proxmox Ve Disk",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Disk Health",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.health",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Disk Model",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Disk Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Disk Size Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.size.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Disk Usage",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.usage",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Disk Vendor",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.disk.vendor",
+      "metric.type": "String"
+    }
+  ],
+  "proxmox.ve.lvm": [
+    {
+      "metric": "Proxmox Ve Lvm",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Assigned Lvs Percent",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.assigned.lvs.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Disk Partition",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.disk.partition",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Free Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.free.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Lv Count",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.lvs",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Size Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.size.octet",
+      "metric.type": "Count"
+    }
+  ],
+  "proxmox.ve.lvm.thin": [
+    {
+      "metric": "Proxmox Ve Lvm Thin",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.thin",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Thin Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.thin.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Thin Metadata Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.thin.metadata.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Thin Metadata Used Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.thin.metadata.used.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Thin Used Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.thin.used.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Lvm Thin Volume Group",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.lvm.thin.volume.group",
+      "metric.type": "String"
+    }
+  ],
+  "proxmox.ve.zfs": [
+    {
+      "metric": "Proxmox Ve Zfs",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Zfs Allocated Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs.allocated.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Zfs Deduplication",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs.deduplication",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Zfs Fragmentation",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs.fragmentation",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Zfs Free Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs.free.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Zfs Health",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs.health",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Zfs Size Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.zfs.size.octet",
+      "metric.type": "Count"
+    }
+  ]
+}

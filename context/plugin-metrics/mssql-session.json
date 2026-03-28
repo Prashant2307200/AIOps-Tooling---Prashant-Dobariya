@@ -1,0 +1,297 @@
+{
+  "mssql": [
+    {
+      "metric": "Correlation Metrics",
+      "instance.metric": "no",
+      "metric.name": "correlation.metrics",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Active Sessions",
+      "instance.metric": "no",
+      "metric.name": "mssql.active.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Idle Sessions",
+      "instance.metric": "no",
+      "metric.name": "mssql.idle.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Connected Sessions",
+      "instance.metric": "no",
+      "metric.name": "mssql.connected.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Sessions",
+      "instance.metric": "no",
+      "metric.name": "mssql.blocked.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Sessions",
+      "instance.metric": "no",
+      "metric.name": "mssql.blocked.session",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Session",
+      "instance.metric": "no",
+      "metric.name": "mssql.session",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Waiting Session",
+      "instance.metric": "no",
+      "metric.name": "mssql.waiting.session",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.session": [
+    {
+      "metric": "MSSQL Session Id",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Used Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.used.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Cpu Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.cpu.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Failed Logons",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.failed.logons",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Reads",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Writes",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Status",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.status",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Duration Sec",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.duration.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Duration",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.duration",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Login Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.login.time",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Login Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.login.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Application",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.application",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Remote Client",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.remote.client",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Session Domain",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.domain",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Session Domain User",
+      "instance.metric": "yes",
+      "metric.name": "mssql.session.domain.user",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "mssql.waiting.session": [
+    {
+      "metric": "MSSQL Waiting Session Id",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Waiting Session Remote Client",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.remote.client",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Waiting Session Domain User",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.domain.user",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Waiting Session Domain",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.domain",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Waiting Session Program Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.program.name",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Waiting Session Login Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.login.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Waiting Session Wait Duration Ms",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.wait.duration.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Waiting Session Wait Type",
+      "instance.metric": "yes",
+      "metric.name": "mssql.waiting.session.wait.type",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.blocked.session": [
+    {
+      "metric": "MSSQL Blocked Session Id",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocking Session",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocking.session",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Database",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.database",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Resource Type",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.resource.type",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Resource Mode",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.resource.mode",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Blocked Query",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.blocked.query",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Blocking Query",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.blocking.query",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Remote Client",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.remote.client",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Domain User",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.domain.user",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Blocked Session Domain",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.domain",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Blocked Session User",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.user",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocking Session Domain User",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocking.session.domain.user",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Blocking Session Domain",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocking.session.domain",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Blocking Session User",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocking.session.user",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Session Program Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.blocked.session.program.name",
+      "metric.type": "Count"
+    }
+  ]
+}

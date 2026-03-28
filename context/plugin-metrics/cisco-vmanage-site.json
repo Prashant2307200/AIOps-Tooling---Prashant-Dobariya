@@ -1,0 +1,43 @@
+{
+  "cisco.vmanage.site": [
+    {
+      "instance.metric": "no",
+      "metric": "Site",
+      "metric.name": "cisco.vmanage.site",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Site Devices",
+      "metric.name": "cisco.vmanage.site.devices",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Site Tunnels",
+      "metric.name": "cisco.vmanage.site.tunnels",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "cisco.vmanage.connection": [
+    {
+      "instance.metric": "no",
+      "metric": "Connection",
+      "metric.name": "cisco.vmanage.connection",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Connection Status",
+      "metric.name": "cisco.vmanage.connection.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Connection Connected Sites",
+      "metric.name": "cisco.vmanage.connection.connected.sites",
+      "metric.type": "Count"
+    }
+  ]
+}

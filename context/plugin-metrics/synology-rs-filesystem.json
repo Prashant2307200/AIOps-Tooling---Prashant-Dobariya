@@ -1,0 +1,98 @@
+{
+  "synology.rs": [
+    {
+      "metric": "Synology RS File Systems",
+      "instance.metric": "no",
+      "metric.name": "synology.rs.filesystems",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Synology RS Drives",
+      "instance.metric": "no",
+      "metric.name": "synology.rs.drives",
+      "metric.type": "Count"
+    }
+  ],
+  "synology.rs.filesystem": [
+    {
+      "metric": "Synology RS File System",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.filesystem",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Synology RS File System Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.filesystem.used.percent",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS File System Mount Point",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.filesystem.mount.point",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS File System Access",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.filesystem.access",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS File System Bootable",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.filesystem.bootable",
+      "metric.type": "String"
+    }
+  ],
+  "synology.rs.drive": [
+    {
+      "metric": "Synology RS Drive",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Synology RS Drive Model",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS Drive Type",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS Drive Status",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS Drive Temperature Celsius",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.temperature.celsius",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Synology RS Drive Role",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.role",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS Drive Name",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Synology RS Drive Health Status",
+      "instance.metric": "yes",
+      "metric.name": "synology.rs.drive.health.status",
+      "metric.type": "String"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "azure.loadbalancer": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tag",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SKU Name",
+      "metric.name": "azure.sku.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Etag",
+      "metric.name": "azure.etag",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "VipAvailability",
+      "metric.name": "azure.loadbalancer.availability",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AllocatedSnatPorts",
+      "metric.name": "azure.loadbalancer.snat.ports",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ByteCount",
+      "metric.name": "azure.loadbalancer.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DipAvailability",
+      "metric.name": "azure.loadbalancer.dip.availability",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "PacketCount",
+      "metric.name": "azure.loadbalancer.packets",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SnatConnectionCount",
+      "metric.name": "azure.loadbalancer.snat.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SYNCount",
+      "metric.name": "azure.loadbalancer.syn.packets",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "UsedSnatPorts",
+      "metric.name": "azure.loadbalancer.used.snat.ports",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

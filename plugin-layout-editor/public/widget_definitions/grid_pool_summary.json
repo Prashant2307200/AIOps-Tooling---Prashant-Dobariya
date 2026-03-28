@@ -1,0 +1,117 @@
+{
+  "signature": "Grid/Pool Summary",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000020030,
+      "visualization.name": "Pool Summary",
+      "visualization.category": "Grid",
+      "visualization.type": "Pool Summary",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "hpe.storeonce.pool~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.pool~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "hpe.storeonce.pool~capacity.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Pool Summary",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "hpe.storeonce.pool",
+              "title": "uuid",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "hpe.storeonce.pool~name.last",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "hpe.storeonce.pool~status.last",
+              "title": "STATUS",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status"
+            },
+            {
+              "name": "hpe.storeonce.pool~capacity.bytes.last",
+              "title": "TOTAL CAPACITY",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

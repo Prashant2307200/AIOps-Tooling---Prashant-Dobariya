@@ -1,0 +1,49 @@
+{
+  "aws.billing.service": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Billing",
+      "metric.name": "aws.billing.service",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "ServiceUsageAmount",
+      "metric.name": "aws.billing.service.usage.amount",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "UsedServiceUnits",
+      "metric.name": "aws.billing.service.used.units",
+      "metric.type": "Count"
+    }
+  ],
+  "aws.billing": [
+    {
+      "instance.metric": "no",
+      "metric": "aws billing service cost",
+      "metric.name": "aws.billing.service.cost",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws billing expenditure",
+      "metric.name": "aws.billing.expenditure",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws billing usage forecast",
+      "metric.name": "aws.billing.usage.forecast",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws billing Tax Amount",
+      "metric.name": "aws.billing.tax.amount",
+      "metric.type": "Count",
+      "env.metric.dev": "no"
+    }
+  ]
+}

@@ -1,0 +1,6579 @@
+{
+  "signature": "Grid/VLAN",
+  "count": 24,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000002497,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002040,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002529,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002057,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002428,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002231,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001235,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001274,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002376,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019978,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002360,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002513,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002074,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002545,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002091,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002562,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002108,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002578,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002125,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001248,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001261,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002877,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor.last",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002594,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002142,
+      "visualization.name": "VLAN Details",
+      "visualization.category": "Grid",
+      "visualization.type": "VLAN",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "vlan~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~port",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~ports",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "vlan~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "no",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "vlan",
+              "title": "VLAN",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {
+                "classes": [
+                  "font-bold"
+                ],
+                "width.percent": 5
+              }
+            },
+            {
+              "name": "vlan~name.last",
+              "title": "VLAN Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "icon": {
+                  "name": "topology",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~status.last",
+              "title": "Status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {
+                "icon": {
+                  "placement": "prefix",
+                  "conditions": [
+                    {
+                      "value": "Active",
+                      "operator": "=",
+                      "icon": "check-circle"
+                    },
+                    {
+                      "value": "Inactive",
+                      "operator": "=",
+                      "icon": "times-circle"
+                    }
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "vlan~ports.last",
+              "title": "Port Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "vlan~port.last",
+              "title": "Port",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5,
+              "type": "port",
+              "style": {
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "traffic",
+              "title": "Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7,
+              "computed": "yes",
+              "formula": {
+                "operation": "combine",
+                "columns": [
+                  "interface~in.traffic.bits.per.sec.last",
+                  "interface~out.traffic.bits.per.sec.last"
+                ]
+              },
+              "style": {
+                "icon": {
+                  "name": "traffic",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                },
+                "classes": [
+                  "font-bold"
+                ]
+              }
+            },
+            {
+              "name": "interface~in.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-right",
+                  "placement": "prefix",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.bits.per.sec.last",
+              "title": "Traffic",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 9,
+              "style": {
+                "icon": {
+                  "name": "long-arrow-left",
+                  "classes": [
+                    "text-neutral-light"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 10
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

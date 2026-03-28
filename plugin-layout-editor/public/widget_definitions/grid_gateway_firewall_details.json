@@ -1,0 +1,215 @@
+{
+  "signature": "Grid/Gateway Firewall Details",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004069,
+      "visualization.name": "Gateway Firewall Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Gateway Firewall Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "nsxt.gateway.firewall.rule~id",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~section.id",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~target.type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~target.name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~packets",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~sessions",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.gateway.firewall.rule~hits",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Gateway Firewall Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "nsxt.gateway.firewall.rule",
+              "title": "RULE NAME",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~name.last",
+              "title": "RULE NAME",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~id.last",
+              "title": "RULE ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~section.id.last",
+              "title": "SECTION ID",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~target.type.last",
+              "title": "TARGET TYPE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~target.name.last",
+              "title": "TARGET NAME",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~packets.last",
+              "title": "PACKET COUNT",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~sessions.last",
+              "title": "SESSION COUNT",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~bytes.last",
+              "title": "BYTE COUNT",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "nsxt.gateway.firewall.rule~hits.last",
+              "title": "HIT COUNT",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 10
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

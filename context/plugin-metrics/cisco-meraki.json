@@ -1,0 +1,53 @@
+{
+  "cisco.meraki" : [
+    {
+      "metric" : "Online Devices",
+      "metric.name" : "cisco.meraki.online.devices",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Offline Devices",
+      "metric.name" : "cisco.meraki.offline.devices",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Networks",
+      "metric.name" : "cisco.meraki.networks",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Clients",
+      "metric.name" : "cisco.meraki.clients",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Client Errors",
+      "metric.name" : "cisco.meraki.client.errors",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Server Errors",
+      "metric.name" : "cisco.meraki.server.errors",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Connected Uplinks",
+      "metric.name" : "cisco.meraki.connected.uplinks",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Disconnected Uplinks",
+      "metric.name" : "cisco.meraki.disconnected.uplinks",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "License Count",
+      "metric.name": "cisco.meraki.licenses",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    }
+  ]
+}

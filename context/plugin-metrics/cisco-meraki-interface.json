@@ -1,0 +1,54 @@
+{
+  "cisco.meraki.interface" : [
+    {
+      "metric" : "Interface",
+      "metric.name" : "cisco.meraki.interface",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric" : "Interface Status",
+      "metric.name" : "cisco.meraki.interface.status",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric" : "Interface IP Address",
+      "metric.name" : "cisco.meraki.interface.ip.address",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric" : "Interface Gateway",
+      "metric.name" : "cisco.meraki.interface.gateway",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric" : "Interface Public IP Address",
+      "metric.name" : "cisco.meraki.interface.public.ip.address",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric" : "Interface Network",
+      "metric.name" : "cisco.meraki.interface.network",
+      "metric.type" : "String",
+      "instance.metric" : "yes"
+    },
+    {
+      "metric" : "Interface Sent Bytes Per Sec",
+      "metric.name" : "cisco.meraki.interface.sent.bytes.per.sec",
+      "metric.type" : "Count",
+      "instance.metric" : "yes",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Interface Received Bytes Per Sec",
+      "metric.name" : "cisco.meraki.interface.received.bytes.per.sec",
+      "metric.type" : "Count",
+      "instance.metric" : "yes",
+      "is.random" : "yes"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "dell.emc.vnx.control.station": [
+    {
+      "metric": "VNX Control Station Active Data Movers",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.active.data.movers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Control Station Disabled Data Movers",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.disabled.data.movers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Control Station Faulted Data Movers",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.faulted.data.movers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Control Station NFS Exports",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.nfs.exports",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Control Station Location",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.location",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Control Station Name",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Control Station Status",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Control Station Version",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.control.station.version",
+      "metric.type": "String"
+    }
+  ],
+  "dell.emc.vnx.control.station.data.mover": [
+    {
+      "metric": "VNX Data Mover Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover ACL",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.acl",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover Buffer Cache Hit Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.buffer.cache.hit.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover CPU Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover Disk Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.disk.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover Disk Write Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.disk.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover DNLC Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.dnlc.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover In Traffic Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.in.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover Name",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Data Mover Out Traffic Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.out.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover Role",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.role",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Data Mover Slot",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.slot",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Data Mover State",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.data.mover.state",
+      "metric.type": "String"
+    }
+  ],
+  "dell.emc.vnx.control.station.nfs.export": [
+    {
+      "metric": "VNX NFS Export",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.nfs.export",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX NFS Export Mode Clients",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.nfs.export.mode.clients",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX NFS Export Mover",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.nfs.export.mover",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX NFS Export Path",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.control.station.nfs.export.path",
+      "metric.type": "String"
+    }
+  ]
+}

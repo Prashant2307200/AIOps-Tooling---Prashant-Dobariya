@@ -1,0 +1,65 @@
+{
+  "mongodb.collection": [
+    {
+      "metric": "MongoDB Collection Name",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MongoDB Collection Database",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.database",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MongoDB Collection Name",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MongoDB Collection Documents",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.documents",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Collection Data Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.data.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Collection Storage Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.storage.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Collection Index Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.index.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Collection Indexes",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.indexes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Collection Average Document Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.avg.document.size.bytes",
+      "is.random": "yes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Collection Total Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.collection.capacity.size.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

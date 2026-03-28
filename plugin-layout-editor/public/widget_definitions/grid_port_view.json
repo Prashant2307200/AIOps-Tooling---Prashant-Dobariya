@@ -1,0 +1,1806 @@
+{
+  "signature": "Grid/Port View",
+  "count": 48,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000002498,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002042,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002530,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002059,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001360,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019934,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019949,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001356,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002482,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001354,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002432,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002232,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001346,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001352,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002649,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002635,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004066,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002377,
+      "visualization.name": "Port Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~operational.status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002378,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002466,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002395,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019980,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002361,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002664,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001362,
+      "visualization.name": "Interface Switch PortView",
+      "visualization.category": "Grid",
+      "visualization.type": "Port View",
+      "join.type": "custom",
+      "join.result": "port.view",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "join.type": "custom",
+          "filters": {
+            "data.filter": {
+              "operator": "and",
+              "filter": "include",
+              "groups": [
+                {
+                  "filter": "include",
+                  "operator": "and",
+                  "conditions": [
+                    {
+                      "operand": "interface~type^last",
+                      "operator": "in",
+                      "value": [
+                        "ethernetCsmacd (6)",
+                        "gigabitEthernet (117)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~index",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "mysql.replication.plugin": [
+    {
+      "metric": "Replication Primary Host",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.primary.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Replication Primary User",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.primary.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Replication Primary Port",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.primary.port",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Replication IO Status",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.io.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Replication SQL Status",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.sql.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Replication Queue Size Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.queue.size.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Replication Latency (ms)",
+      "instance.metric": "no",
+      "metric.name": "mysql.replication.latency.ms",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

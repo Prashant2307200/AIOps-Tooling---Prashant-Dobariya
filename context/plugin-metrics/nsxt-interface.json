@@ -1,0 +1,82 @@
+{
+  "nsxt.node.network.interface": [
+    {
+      "metric": "NSX-T Node Network Interface Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Admin Status",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.admin.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Link Status",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.link.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Node Network Interface MTU",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.mtu.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface MAC Address",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Received Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.in.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Received Packets",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.in.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Received Errors",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.in.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Received Dropped",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.in.dropped.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Transmitted Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.out.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Transmitted Packets",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.out.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Transmitted Errors",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.out.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Node Network Interface Transmitted Dropped",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.node.network.interface.out.dropped.packets",
+      "metric.type": "Count"
+    }
+  ]
+}

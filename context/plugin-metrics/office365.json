@@ -1,0 +1,127 @@
+{
+  "office365": [
+    {
+      "metric": "Office365 Active Users",
+      "instance.metric": "no",
+      "metric.name": "office365.active.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Unassigned Licenses",
+      "instance.metric": "no",
+      "metric.name": "office365.unassigned.licenses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Users",
+      "instance.metric": "no",
+      "metric.name": "office365.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 User",
+      "instance.metric": "no",
+      "metric.name": "office365.user",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Unlicensed Users",
+      "instance.metric": "no",
+      "metric.name": "office365.unlicensed.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Consumed Units",
+      "instance.metric": "no",
+      "metric.name": "office365.consumed.units",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Suspended Units",
+      "instance.metric": "no",
+      "metric.name": "office365.suspended.units",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Warning Units",
+      "instance.metric": "no",
+      "metric.name": "office365.warning.units",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Office365 Licenses",
+      "instance.metric": "no",
+      "metric.name": "office365.licenses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "tenant Name",
+      "instance.metric": "no",
+      "metric.name": "tenant.name",
+      "metric.type": "String"
+    }
+  ],
+  "office365.user": [
+    {
+      "metric": "Office365 User Name",
+      "instance.metric": "yes",
+      "metric.name": "office365.user.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Office365 User",
+      "instance.metric": "yes",
+      "metric.name": "office365.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Office365 User Email",
+      "instance.metric": "yes",
+      "metric.name": "office365.user.email",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Office365 Exchange Subscription",
+      "instance.metric": "yes",
+      "metric.name": "office365.exchange.subscription",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Office365 Sharepoint Subscription",
+      "instance.metric": "yes",
+      "metric.name": "office365.sharepoint.subscription",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Office365 Onedrive Subscription",
+      "instance.metric": "yes",
+      "metric.name": "office365.onedrive.subscription",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Office365 Teams Subscription",
+      "instance.metric": "yes",
+      "metric.name": "office365.teams.subscription",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Office365 User Job Title",
+      "instance.metric": "yes",
+      "metric.name": "office365.user.job.title",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Office365 Mobile Number",
+      "instance.metric": "yes",
+      "metric.name": "office365.mobile.number",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ]
+}

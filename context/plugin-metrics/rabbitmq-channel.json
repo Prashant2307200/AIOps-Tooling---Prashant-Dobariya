@@ -1,0 +1,68 @@
+{
+  "rabbitmq.channel": [
+    {
+      "metric": "Rabbitmq Channel",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Channel Uncommitted Acks",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.uncommitted.acks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Channel Prefetches",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.prefetches",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Channel Unacknowledged Messages",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.unacknowledged.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Channel Unconfirmed Messages",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.unconfirmed.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Channel Uncommitted Messages",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.uncommitted.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Channel Get Delivers Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.get.delivers.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Channel Noack Delivers Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.noack.delivers.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Channel Publishes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.publishes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Channel Confirms Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.channel.confirms.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

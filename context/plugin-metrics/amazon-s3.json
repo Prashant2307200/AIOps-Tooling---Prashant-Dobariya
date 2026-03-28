@@ -1,0 +1,179 @@
+{
+  "aws.s3.bucket": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket Objects",
+      "metric.name": "aws.s3.bucket.objects",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket",
+      "metric.name": "aws.s3.bucket",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket Region",
+      "metric.name": "aws.s3.bucket.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket Creation Time",
+      "metric.name": "aws.s3.bucket.creation.time",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket Creation Time Seconds",
+      "metric.name": "aws.s3.bucket.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket Virtual Folders",
+      "metric.name": "aws.s3.bucket.virtual.folders",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Bucket Bytes",
+      "metric.name": "aws.s3.bucket.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AWS Location",
+      "metric.name": "aws.location",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "AllRequests",
+      "metric.name": "aws.s3.bucket.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "4xxErrors",
+      "metric.name": "aws.s3.bucket.http.4xx.errors",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "5xxErrors",
+      "metric.name": "aws.s3.bucket.http.5xx.errors",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TotalRequestLatency",
+      "metric.name": "aws.s3.bucket.request.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BytesUploaded",
+      "metric.name": "aws.s3.bucket.uploaded.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BytesDownloaded",
+      "metric.name": "aws.s3.bucket.downloaded.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "PostRequests",
+      "metric.name": "aws.s3.bucket.http.post.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "HeadRequests",
+      "metric.name": "aws.s3.bucket.http.head.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DeleteRequests",
+      "metric.name": "aws.s3.bucket.http.delete.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "PutRequests",
+      "metric.name": "aws.s3.bucket.http.put.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GetRequests",
+      "metric.name": "aws.s3.bucket.http.get.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ListRequests",
+      "metric.name": "aws.s3.bucket.list.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FirstByteLatency",
+      "metric.name": "aws.s3.bucket.first.byte.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "SelectRequests",
+      "metric.name": "aws.s3.bucket.http.select.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "SelectBytesScanned",
+      "metric.name": "aws.s3.bucket.http.select.request.scanned.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "SelectBytesReturned",
+      "metric.name": "aws.s3.bucket.http.select.request.returned.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    }
+  ]
+}

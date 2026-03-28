@@ -1,0 +1,195 @@
+{
+  "azure.cosmos.db": [
+    {
+      "instance.metric": "no",
+      "metric": "Resource Name",
+      "metric.name": "azure.cosmos.db.resource.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Read Location",
+      "metric.name": "azure.cosmos.db.read.locations",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Provisioning State",
+      "metric.name": "azure.provisioning.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Resource Group",
+      "metric.name": "azure.cosmos.db.resource.group",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Resource Id",
+      "metric.name": "azure.cosmos.db.resource.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Write Locations",
+      "metric.name": "azure.cosmos.db.write.locations",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Region Id",
+      "metric.name": "azure.cosmos.db.region.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Document Endpoint",
+      "metric.name": "azure.cosmos.db.document.endpoint",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tag",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "AvailableStorage",
+      "metric.name": "azure.cosmos.db.available.storage.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NormalizedRUConsumption",
+      "metric.name": "azure.cosmos.db.normalized.ru.consumption.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ReplicationLatency",
+      "metric.name": "azure.cosmos.db.replication.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DataUsage",
+      "metric.name": "azure.cosmos.db.data.usage.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "DocumentCount",
+      "metric.name": "azure.cosmos.db.documents",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DocumentQuota",
+      "metric.name": "azure.cosmos.db.document.quota.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "IndexUsage",
+      "metric.name": "azure.cosmos.db.index.usage.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "MetadataRequests",
+      "metric.name": "azure.cosmos.db.metadata.requests",
+      "metric.statistic": "Count",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ProvisionedThroughput",
+      "metric.name": "azure.cosmos.db.provisioned.throughput",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TotalRequestUnits",
+      "metric.name": "azure.cosmos.db.request.units",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TotalRequests",
+      "metric.name": "azure.cosmos.db.requests",
+      "metric.statistic": "Count",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ServiceAvailability",
+      "metric.name": "azure.cosmos.db.service.availability.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ServerSideLatencyDirect",
+      "metric.name": "azure.cosmos.db.server.side.direct.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Millisecond",
+      "is.random": "yes"
+    },
+    {
+      "metric": "IntegratedCacheQueryExpirationCount",
+      "metric.name": "azure.cosmos.db.integrated.cache.query.expires",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "UpdateDiagnosticsSettings",
+      "metric.name": "azure.cosmos.db.account.diagnostics.setting.update.requests",
+      "metric.statistic": "Count",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "UpdateAccountNetworkSettings",
+      "metric.name": "azure.cosmos.db.account.network.setting.update.requests",
+      "metric.statistic": "Count",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

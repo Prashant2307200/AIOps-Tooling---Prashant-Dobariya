@@ -1,0 +1,104 @@
+{
+  "aruba.wireless.rogue.access.point": [
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "aruba.wireless.rogue.access.point.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Channel",
+      "metric.name": "aruba.wireless.rogue.access.point.channel",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Ssid",
+      "metric.name": "aruba.wireless.rogue.access.point.ssid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Point",
+      "metric.name": "aruba.wireless.rogue.access.point",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Class Type",
+      "metric.name": "aruba.wireless.rogue.access.point.class.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Type",
+      "metric.name": "aruba.wireless.rogue.access.point.interface.type",
+      "metric.type": "String"
+    }
+  ],
+  "aruba.wireless.rogue.client": [
+    {
+      "instance.metric": "yes",
+      "metric": "Class Type",
+      "metric.name": "aruba.wireless.rogue.client.class.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Ssid",
+      "metric.name": "aruba.wireless.rogue.client.ssid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Client",
+      "metric.name": "aruba.wireless.rogue.client",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Ap Bssid",
+      "metric.name": "aruba.wireless.rogue.client.ap.bssid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Channel",
+      "metric.name": "aruba.wireless.rogue.client.channel",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Type",
+      "metric.name": "aruba.wireless.rogue.client.interface.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "aruba.wireless.rogue.client.status",
+      "metric.type": "String"
+    }
+  ],
+  "aruba.wireless.rogue": [
+    {
+      "instance.metric": "no",
+      "metric": "Rogue Access Points",
+      "metric.name": "aruba.wireless.rogue.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Rogue Clients",
+      "metric.name": "aruba.wireless.rogue.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "State Metrics",
+      "metric.name": "state.metrics",
+      "metric.type": "Count"
+    }
+  ]
+}

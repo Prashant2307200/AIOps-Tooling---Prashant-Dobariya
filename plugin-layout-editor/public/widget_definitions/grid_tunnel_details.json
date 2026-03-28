@@ -1,0 +1,201 @@
+{
+  "signature": "Grid/Tunnel Details",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004075,
+      "visualization.name": "Tunnel Details",
+      "visualization.category": "Grid",
+      "visualization.type": "Tunnel Details",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "nsxt.tunnel~status",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~transport.node.ip.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~local.ip.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~remote.ip.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~remote.node.ip.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~bfd.state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~egress.interface",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "nsxt.tunnel~encap",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Tunnel Details",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "nsxt.tunnel",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "no"
+            },
+            {
+              "name": "nsxt.tunnel~status.last",
+              "title": "STATUS",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "type": "status",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "nsxt.tunnel~transport.node.ip.address.last",
+              "title": "TRANSPORT NODE ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "nsxt.tunnel~local.ip.address.last",
+              "title": "LOCAL IP",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "nsxt.tunnel~remote.ip.address.last",
+              "title": "REMOTE IP",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "nsxt.tunnel~remote.node.ip.address.last",
+              "title": "REMOTE NODE IP",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6
+            },
+            {
+              "name": "nsxt.tunnel~bfd.state.last",
+              "title": "BFD STATE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "type": "status",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7
+            },
+            {
+              "name": "nsxt.tunnel~egress.interface.last",
+              "title": "EGRESS INTERFACE",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "nsxt.tunnel~encap.last",
+              "title": "ENCAP",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

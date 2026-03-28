@@ -1,0 +1,77 @@
+{  "ibm.tape.library.media": [
+  {
+    "instance.metric": "yes",
+    "metric": "Media",
+    "metric.name": "ibm.tape.library.media",
+    "metric.type": "Count"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Media Tag",
+    "metric.name": "ibm.tape.library.media.tag",
+    "metric.type": "String"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Location Type",
+    "metric.name": "ibm.tape.library.media.location.type",
+    "metric.type": "String"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Presence Status",
+    "metric.name": "ibm.tape.library.media.presence.status",
+    "metric.type": "String"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Capacity Bytes",
+    "metric.name": "ibm.tape.library.media.capacity.bytes",
+    "metric.type": "Count"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Description",
+    "metric.name": "ibm.tape.library.media.description",
+    "metric.type": "String"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Clearance Status",
+    "metric.name": "ibm.tape.library.media.clearance.status",
+    "metric.type": "String"
+  },
+  {
+    "instance.metric": "yes",
+    "metric": "Label",
+    "metric.name": "ibm.tape.library.media.label",
+    "metric.type": "String"
+  }
+],
+  "ibm.tape.library": [
+    {
+      "instance.metric": "no",
+      "metric": "Started Time Seconds",
+      "metric.name": "ibm.tape.library.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Installed Drivers",
+      "metric.name": "ibm.tape.library.installed.drivers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Storage Elements",
+      "metric.name": "ibm.tape.library.storage.elements",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Data Elements",
+      "metric.name": "ibm.tape.library.data.elements",
+      "metric.type": "Count"
+    }
+  ]
+}

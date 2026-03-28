@@ -1,0 +1,78 @@
+{
+  "postgresql.unused.index": [
+    {
+      "metric": "Postgresql Unused Index",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.unused.index",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Unused Index Schema Name",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.unused.index.schema.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Unused Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.unused.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Unused Index Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.unused.index.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "postgresql.index": [
+    {
+      "metric": "Postgresql Index",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Index Scans",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.scans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Index Schema Name",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.schema.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Index Read Tuples",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.read.tuples",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Index Fetched Tuples",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.fetched.tuples",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Index Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Index Rows",
+      "instance.metric": "yes",
+      "metric.name": "postgresql.index.rows",
+      "metric.type": "Count"
+    }
+  ]
+}

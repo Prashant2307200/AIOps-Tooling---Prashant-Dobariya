@@ -1,0 +1,317 @@
+{
+  "nutanix": [
+    {
+      "instance.metric": "no",
+      "metric": "Host VMs",
+      "metric.name": "nutanix.vms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Memory Capacity Bytes",
+      "metric.name": "nutanix.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Capacity Hz",
+      "metric.name": "nutanix.cpu.capacity.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Frequency Hz",
+      "metric.name": "nutanix.cpu.frequency.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Sockets",
+      "metric.name": "nutanix.cpu.sockets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Threads",
+      "metric.name": "nutanix.cpu.threads",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Cores",
+      "metric.name": "nutanix.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor Name",
+      "metric.name": "nutanix.hypervisor.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Model",
+      "metric.name": "nutanix.cpu.model",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host",
+      "metric.name": "nutanix.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host State",
+      "metric.name": "nutanix.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host IPMI Address",
+      "metric.name": "nutanix.ipmi.address",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Oplog Disk Percent",
+      "metric.name": "nutanix.oplog.disk.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Oplog Disk Size Bytes",
+      "metric.name": "nutanix.oplog.disk.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Service VM External IP",
+      "metric.name": "nutanix.service.vm.external.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Cluster UUID",
+      "metric.name": "nutanix.cluster.uuid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Serial Number",
+      "metric.name": "nutanix.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Type",
+      "metric.name": "nutanix.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Tier SSD Free Bytes",
+      "metric.name": "nutanix.storage.tier.ssd.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Tier SSD Used Bytes",
+      "metric.name": "nutanix.storage.tier.ssd.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Tier SSD Capacity Bytes",
+      "metric.name": "nutanix.storage.tier.ssd.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Tier DAS SATA Free Bytes",
+      "metric.name": "nutanix.storage.tier.das.sata.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Tier DAS SATA Used Bytes",
+      "metric.name": "nutanix.storage.tier.das.sata.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Tier DAS SATA Capacity Bytes",
+      "metric.name": "nutanix.storage.tier.das.sata.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Free Bytes",
+      "metric.name": "nutanix.storage.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Used Bytes",
+      "metric.name": "nutanix.storage.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Storage Capacity Bytes",
+      "metric.name": "nutanix.storage.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Write IOPS",
+      "metric.name": "nutanix.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Read IOPS",
+      "metric.name": "nutanix.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host IOPS",
+      "metric.name": "nutanix.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host IO Latency",
+      "metric.name": "nutanix.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller Write IO OPS",
+      "metric.name": "nutanix.controller.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller Read IOO PS",
+      "metric.name": "nutanix.controller.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller IO OPS",
+      "metric.name": "nutanix.controller.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller IO Latency",
+      "metric.name": "nutanix.controller.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.controller.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller Write IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.controller.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Controller Read IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.controller.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor Write IO OPS",
+      "metric.name": "nutanix.hypervisor.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor Read IO OPS",
+      "metric.name": "nutanix.hypervisor.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor IO OPS",
+      "metric.name": "nutanix.hypervisor.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor IO Latency",
+      "metric.name": "nutanix.hypervisor.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.hypervisor.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host CPU Percent",
+      "metric.name": "nutanix.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Memory used Percent",
+      "metric.name": "nutanix.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Read IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Write IO Bandwidth bytes per sec",
+      "metric.name": "nutanix.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor State",
+      "metric.name": "nutanix.hypervisor.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Acropolis Connection State",
+      "metric.name": "nutanix.acropolis.connection.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Hypervisor Type",
+      "metric.name": "nutanix.hypervisor.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Host Cluster Name",
+      "metric.name": "nutanix.cluster",
+      "metric.type": "String"
+    }
+  ]
+}

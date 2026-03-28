@@ -1,0 +1,90 @@
+{
+  "proxmox.ve.storage": [
+    {
+      "metric": "Proxmox Ve Storage",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Enabled",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.enabled",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Storage Active",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.active",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Storage Capacity Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.capacity.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Storage Content",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.content",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Free Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.free.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Storage Shared Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.shared.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Storage Type",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Used Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.used.octet",
+      "metric.type": "Count"
+    }
+  ],
+  "proxmox.ve.storage.volume": [
+    {
+      "metric": "Proxmox Ve Storage Volume",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.volume",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Volume Content",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.volume.content",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Volume Created Time",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.volume.created.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Volume Format",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.volume.format",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Storage Volume Size Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.storage.volume.size.octet",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "ha.proxy.session": [
+    {
+      "metric": "Ha Proxy Session Source",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.source",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Session Age Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.age.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Session Protocol",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.protocol",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Session Srv",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.srv",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Ha Proxy Session Frontend",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.frontend",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Session Backend",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.backend",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Ha Proxy Session Response Read Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.response.read.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Session Response Write Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.response.write.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Session Request Read Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.request.read.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Session Request Write Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.session.request.write.time.seconds",
+      "metric.type": "Count"
+    }
+  ]
+}

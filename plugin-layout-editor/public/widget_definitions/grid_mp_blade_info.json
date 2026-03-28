@@ -1,0 +1,131 @@
+{
+  "signature": "Grid/MP Blade Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004666,
+      "visualization.name": "MP Blade Info",
+      "visualization.type": "MP Blade Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "MP Blade Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.mp",
+              "show": "yes",
+              "title": "Id",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.mp~location.id.last",
+              "show": "yes",
+              "title": "Location ID",
+              "disable": "no",
+              "position": 3,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.mp~unit.id.last",
+              "show": "yes",
+              "title": "Unit ID",
+              "disable": "no",
+              "position": 4,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.mp~ctl.last",
+              "show": "yes",
+              "title": "Controller",
+              "disable": "no",
+              "position": 5,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.mp~cbx.last",
+              "show": "yes",
+              "title": "CBX",
+              "disable": "no",
+              "position": 6,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.mp~location.id",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.mp~unit.id",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.mp~ctl",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.mp~cbx",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

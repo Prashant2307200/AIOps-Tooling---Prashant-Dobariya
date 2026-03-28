@@ -1,0 +1,372 @@
+{
+  "mysql.5.0.95": [
+    {
+      "metric": "MySQL Query Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mysql.query.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Query Cache Hits",
+      "instance.metric": "no",
+      "metric.name": "mysql.query.cache.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Query Cache Inserts",
+      "instance.metric": "no",
+      "metric.name": "mysql.query.cache.inserts",
+      "metric.type": "Count"
+    }
+  ],
+  "mysql": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Installation Directory",
+      "instance.metric": "no",
+      "metric.name": "mysql.installation.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Data Directory",
+      "instance.metric": "no",
+      "metric.name": "mysql.data.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "mysql.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "mysql.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Version",
+      "instance.metric": "no",
+      "metric.name": "mysql.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Aborted Clients",
+      "instance.metric": "no",
+      "metric.name": "mysql.aborted.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Aborted Connections",
+      "instance.metric": "no",
+      "metric.name": "mysql.aborted.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Received Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Sent Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Connections",
+      "instance.metric": "no",
+      "metric.name": "mysql.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Questions",
+      "instance.metric": "no",
+      "metric.name": "mysql.questions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Opened Connections",
+      "instance.metric": "no",
+      "metric.name": "mysql.opened.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Delayed Errors",
+      "instance.metric": "no",
+      "metric.name": "mysql.delayed.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Delayed Writes",
+      "instance.metric": "no",
+      "metric.name": "mysql.delayed.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Flushes Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.flushes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Used Blocks",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.used.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Read Requests Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.read.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Writes Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.writes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Write Requests Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.write.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Not Flushed Delayed Rows",
+      "instance.metric": "no",
+      "metric.name": "mysql.not.flushed.delayed.rows",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Deleted Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.deleted.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Inserted Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.inserted.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Next Row Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.next.row.reads.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Read Keys Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.read.keys.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Updated Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.updated.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Delayed Insert Threads",
+      "instance.metric": "no",
+      "metric.name": "mysql.delayed.insert.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Slow Launch Threads",
+      "instance.metric": "no",
+      "metric.name": "mysql.slow.launch.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Cached Threads",
+      "instance.metric": "no",
+      "metric.name": "mysql.cached.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Connected Threads",
+      "instance.metric": "no",
+      "metric.name": "mysql.connected.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Created Threads",
+      "instance.metric": "no",
+      "metric.name": "mysql.created.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Running Threads",
+      "instance.metric": "no",
+      "metric.name": "mysql.running.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Thread Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mysql.thread.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Open Tables",
+      "instance.metric": "no",
+      "metric.name": "mysql.open.tables",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Open Files",
+      "instance.metric": "no",
+      "metric.name": "mysql.open.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Open Streams",
+      "instance.metric": "no",
+      "metric.name": "mysql.open.streams",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Select Full Joins Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.select.full.joins.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Select Ranges Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.select.ranges.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Select Range Checks Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.select.range.checks.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Select Scans Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.select.scans.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Slave Opened Temp Tables",
+      "instance.metric": "no",
+      "metric.name": "mysql.slave.opened.temp.tables",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Slow Queries",
+      "instance.metric": "no",
+      "metric.name": "mysql.slow.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Sort Merge Passes Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.sort.merge.passes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Sort Ranges Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.sort.ranges.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Table Lock Waits",
+      "instance.metric": "no",
+      "metric.name": "mysql.table.lock.waits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Table Immediate Locks",
+      "instance.metric": "no",
+      "metric.name": "mysql.table.immediate.locks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Created Temp Disk Tables Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.created.temp.disk.tables.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Created Temp Files Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.created.temp.files.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Created Temp Tables Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.created.temp.tables.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Query Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "mysql.query.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Buffer Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.buffer.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Delete Multi Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.delete.multi.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Select Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.select.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Delete Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.delete.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Insert Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.insert.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Key Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.key.reads.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Update Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mysql.update.commands.rate",
+      "metric.type": "Count"
+    }
+  ]
+}

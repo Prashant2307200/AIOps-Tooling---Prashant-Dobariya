@@ -1,0 +1,80 @@
+{
+  "signature": "Grid/Enclosure Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004684,
+      "visualization.name": "Enclosure Info",
+      "visualization.type": "Enclosure Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "Enclosure Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.enclosure",
+              "show": "yes",
+              "title": "Location",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.enclosure~status.last",
+              "show": "yes",
+              "title": "Status",
+              "disable": "no",
+              "position": 3,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.enclosure~status",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

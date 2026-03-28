@@ -1,0 +1,305 @@
+{
+  "signature": "Grid/Volume",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000020009,
+      "visualization.name": "Volume Summary",
+      "visualization.category": "Grid",
+      "visualization.type": "Volume",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "netapp.ontap.cluster.volume~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~type",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~svm",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~aggregates",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~capacity.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~free.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~snapshots",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~style",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~avg.io.ops.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~avg.latency.ms",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~avg.throughput.bytes.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.volume~created.time",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Volume",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "netapp.ontap.cluster.volume",
+              "title": "uuid",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~name.last",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~state.last",
+              "title": "State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~type.last",
+              "title": "Type",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~svm.last",
+              "title": "SVM",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 6,
+              "style": {}
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~aggregates.last",
+              "title": "Aggregate ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "type": "view_more_drawer",
+              "position": 7
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~capacity.bytes.last",
+              "title": "Total Capacity",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 8
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~used.bytes.last",
+              "title": "Used Capacity",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 9
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~free.bytes.last",
+              "title": "Free Capacity",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 10
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~snapshots.last",
+              "title": "Snapshot count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 11
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~style.last",
+              "title": "Style",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 12
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~avg.io.ops.per.sec.last",
+              "title": "Avg IOPS",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 13
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~avg.latency.ms.last",
+              "title": "Avg Latency(ms)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 14
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~avg.throughput.bytes.per.sec.last",
+              "title": "Avg throughout(MBPS)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 15
+            },
+            {
+              "name": "netapp.ontap.cluster.volume~created.time.last",
+              "title": "Built at",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 16
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "cloud.metrics.application": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_2XX_Count",
+      "metric.name": "aws.elb.2xx.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TargetResponseTime",
+      "metric.name": "aws.elb.target.response.time.ms",
+      "metric.statistic": "Sum",
+      "metric.unit": "Milliseconds"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ProcessedBytes",
+      "metric.name": "aws.elb.processed.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RequestCount",
+      "metric.name": "aws.elb.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TargetConnectionErrorCount",
+      "metric.name": "aws.elb.target.connection.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RuleEvaluations",
+      "metric.name": "aws.elb.rule.evaluations",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ConsumedLCUs",
+      "metric.name": "aws.elb.consumed.lcus",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NewConnectionCount",
+      "metric.name": "aws.elb.new.connections",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ActiveConnectionCount",
+      "metric.name": "aws.elb.active.connections",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RejectedConnectionCount",
+      "metric.name": "aws.elb.rejected.connections",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ClientTLSNegotiationErrorCount",
+      "metric.name": "aws.elb.client.tls.negotiation.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TargetTLSNegotiationErrorCount",
+      "metric.name": "aws.elb.target.tls.negotiation.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_3XX_Count",
+      "metric.name": "aws.elb.3xx.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_4XX_Count",
+      "metric.name": "aws.elb.4xx.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_5XX_Count",
+      "metric.name": "aws.elb.5xx.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_500_Count",
+      "metric.name": "aws.elb.500.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_502_Count",
+      "metric.name": "aws.elb.502.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_503_Count",
+      "metric.name": "aws.elb.503.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HTTPCode_ELB_504_Count",
+      "metric.name": "aws.elb.504.responses",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "UnHealthyHostCount",
+      "metric.name": "aws.elb.unhealthy.hosts",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "HealthyHostCount",
+      "metric.name": "aws.elb.healthy.hosts",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    }
+  ],
+  "cloud.metrics.network": [
+    {
+      "metric": "UnHealthyHostCount",
+      "metric.name": "aws.elb.unhealthy.hosts",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "HealthyHostCount",
+      "metric.name": "aws.elb.healthy.hosts",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NewFlowCount_UDP",
+      "metric.name": "aws.elb.udp.new.flows",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ProcessedBytes_TCP",
+      "metric.name": "aws.elb.tcp.processed.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "NewFlowCount",
+      "metric.name": "aws.elb.new.flows",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ProcessedBytes",
+      "metric.name": "aws.elb.processed.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ActiveFlowCount",
+      "metric.name": "aws.elb.active.flows",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ActiveFlowCount_TCP",
+      "metric.name": "aws.elb.tcp.active.flows",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no",
+      "is.random": "yes"
+    },
+    {
+      "metric": "ActiveFlowCount_TLS",
+      "metric.name": "aws.elb.tls.active.flows",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ActiveFlowCount_UDP",
+      "metric.name": "aws.elb.udp.active.flows",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ClientTLSNegotiationErrorCount",
+      "metric.name": "aws.elb.client.tls.negotiation.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ConsumedLCUs",
+      "metric.name": "aws.elb.consumed.lcus",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ConsumedLCUs_TCP",
+      "metric.name": "aws.elb.tcp.consumed.lcus",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ConsumedLCUs_TLS",
+      "metric.name": "aws.elb.tls.consumed.lcus",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ConsumedLCUs_UDP",
+      "metric.name": "aws.elb.udp.consumed.lcus",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NewFlowCount_TCP",
+      "metric.name": "aws.elb.tcp.new.flows",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NewFlowCount_TLS",
+      "metric.name": "aws.elb.tls.new.flows",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ProcessedBytes_TLS",
+      "metric.name": "aws.elb.tls.processed.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ProcessedBytes_UDP",
+      "metric.name": "aws.elb.udp.processed.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TargetTLSNegotiationErrorCount",
+      "metric.name": "aws.elb.target.tls.negotiation.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TCP_Client_Reset_Count",
+      "metric.name": "aws.elb.tcp.client.resets",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TCP_ELB_Reset_Count",
+      "metric.name": "aws.elb.tcp.elb.resets",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TCP_Target_Reset_Count",
+      "metric.name": "aws.elb.tcp.target.elb.resets",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    }
+  ],
+  "aws.elb": [
+    {
+      "instance.metric": "no",
+      "metric": "aws elb instance created time",
+      "metric.name": "aws.elb.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb vpc id",
+      "metric.name": "aws.elb.vpc.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb load balancer name",
+      "metric.name": "aws.elb.load.balancer.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb instance created time sec",
+      "metric.name": "aws.elb.instance.creation.time.seconds",
+      "metric.type": "consts.MetricCount"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb scheme",
+      "metric.name": "aws.elb.scheme",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws state",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb hosted zone",
+      "metric.name": "aws.elb.hosted.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb dns name",
+      "metric.name": "aws.elb.dns.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb ipaddress type",
+      "metric.name": "aws.elb.ipaddress.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb region",
+      "metric.name": "aws.elb.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb arn",
+      "metric.name": "aws.elb.arn",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws elb type",
+      "metric.name": "aws.elb.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws availability zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SecurityGroups",
+      "metric.name": "aws.elb.security.groups",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ]
+}

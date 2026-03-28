@@ -1,0 +1,213 @@
+{
+  "docker.container": [
+    {
+      "metric": "Docker Container",
+      "instance.metric": "no",
+      "metric.name": "docker.container",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Name",
+      "instance.metric": "no",
+      "metric.name": "object.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container ID",
+      "instance.metric": "no",
+      "metric.name": "docker.container.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Image",
+      "instance.metric": "no",
+      "metric.name": "docker.container.image",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Image Size",
+      "instance.metric": "no",
+      "metric.name": "docker.container.image.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Image Tag",
+      "instance.metric": "no",
+      "metric.name": "docker.container.image.tag",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Image Id",
+      "instance.metric": "no",
+      "metric.name": "docker.container.image.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container State",
+      "instance.metric": "no",
+      "metric.name": "docker.container.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Status",
+      "instance.metric": "no",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Restarts",
+      "instance.metric": "no",
+      "metric.name": "docker.container.restarts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Network Mode",
+      "instance.metric": "no",
+      "metric.name": "docker.container.network.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Created Time",
+      "instance.metric": "no",
+      "metric.name": "docker.container.created.time",
+      "metric.type": "Timestamp"
+    },
+    {
+      "metric": "Docker Container IO Read Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.io.read.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container IO Write Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.io.write.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container CPU Percent",
+      "instance.metric": "no",
+      "metric.name": "docker.container.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container CPU User Percent",
+      "instance.metric": "no",
+      "metric.name": "docker.container.cpu.user.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container CPU System Percent",
+      "instance.metric": "no",
+      "metric.name": "docker.container.cpu.system.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Memory Percent",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Memory Available Bytes",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.available.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Memory Cache Bytes",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.cache.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Memory RSS Bytes",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.rss.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Memory RSS Percent",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.rss.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Memory Cache Percent",
+      "instance.metric": "no",
+      "metric.name": "docker.container.memory.cache.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Received Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Sent Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Received Packets Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.received.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Sent Packets Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.sent.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Incoming Packets Dropped Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.received.dropped.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Outgoing Packets Dropped Rate",
+      "instance.metric": "no",
+      "metric.name": "docker.container.sent.dropped.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Received Errors",
+      "instance.metric": "no",
+      "metric.name": "docker.container.received.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Sent Errors",
+      "instance.metric": "no",
+      "metric.name": "docker.container.sent.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Volumes",
+      "instance.metric": "no",
+      "metric.name": "docker.container.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Processes",
+      "instance.metric": "no",
+      "metric.name": "docker.container.processes",
+      "metric.type": "Count"
+    }
+  ]
+}

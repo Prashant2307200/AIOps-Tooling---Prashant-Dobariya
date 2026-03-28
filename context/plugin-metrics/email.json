@@ -1,0 +1,53 @@
+{
+  "email": [
+    {
+      "metric": "Status",
+      "instance.metric": "no",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Service Check Status",
+      "instance.metric": "no",
+      "metric.name": "service.check.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Service Check Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "service.check.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Email Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "email.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Email Connection Time Ms",
+      "instance.metric": "no",
+      "metric.name": "email.connection.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Email Hostname Valid",
+      "instance.metric": "no",
+      "metric.name": "email.hostname.valid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Email Reverse DNS Match",
+      "instance.metric": "no",
+      "metric.name": "email.reverse.dns.match",
+      "metric.type": "String",
+      "is_random": "yes"
+    },
+    {
+      "metric": "Email Banner Match",
+      "instance.metric": "no",
+      "metric.name": "email.banner.match",
+      "metric.type": "String"
+    }
+  ]
+}

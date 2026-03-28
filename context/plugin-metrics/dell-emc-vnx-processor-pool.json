@@ -1,0 +1,229 @@
+{
+  "dell.emc.vnx.processor": [
+    {
+      "metric": "VNX Processor LUNs",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.luns",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pools",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.pools",
+      "metric.type": "Count"
+    }
+  ],
+  "dell.emc.vnx.processor.lun": [
+    {
+      "metric": "VNX Processor LUN Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor LUN Current Owner",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.current.owner",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN Default Owner",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.default.owner",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN Is Private",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.is.private",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN Is Thin",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.is.thin",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN Name",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN Pool Name",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.pool.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN RAID Type",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN State",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor LUN Used Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.used.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor LUN Used Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.used.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor LUN User Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.user.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor LUN User Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.lun.user.capacity.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "dell.emc.vnx.processor.pool": [
+    {
+      "metric": "VNX Processor Pool Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool Disks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.disks",
+      "metric.type": "String"
+    },{
+      "metric": "VNX Processor Pool Disk Names",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.disk.names",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool Free Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.free.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Free Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.free.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool LUNs",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.luns",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool LUN Ids",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.lun.ids",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool Name",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool RAID Type",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool State",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool Status",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor Pool Subscribed Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.subscribed.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Subscribed Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.subscribed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Subscribed Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.subscribed.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Threshold Capacity Percent",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.threshold.capacity.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Used Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.used.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool Used Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.used.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool User Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.user.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor Pool User Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.pool.user.capacity.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

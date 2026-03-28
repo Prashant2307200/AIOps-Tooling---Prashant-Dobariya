@@ -1,0 +1,69 @@
+{
+  "cisco.meraki.vpn" : [
+    {
+      "metric" : "VPN",
+      "metric.name" :"cisco.meraki.vpn",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Network Name",
+      "metric.name" :"cisco.meraki.vpn.network.name",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Network Id",
+      "metric.name" :"cisco.meraki.vpn.network.id",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Peer Network Name",
+      "metric.name" :"cisco.meraki.vpn.peer.network.name",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Peer Network Id",
+      "metric.name" :"cisco.meraki.vpn.peer.network.id",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Sender Uplink",
+      "metric.name" :"cisco.meraki.vpn.sender.uplink",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Receiver Uplink",
+      "metric.name" :"cisco.meraki.vpn.receiver.uplink",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "VPN Average Latency",
+      "metric.name" :"cisco.meraki.vpn.average.latency.ms",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "VPN Loss Percent",
+      "metric.name" :"cisco.meraki.vpn.loss.percent",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "VPN Average Jitter",
+      "metric.name" :"cisco.meraki.vpn.average.jitter.ms",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "VPN Average MOS",
+      "metric.name" :"cisco.meraki.vpn.average.mos",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "VPN Received Bytes Per Sec",
+      "metric.name" :"cisco.meraki.vpn.received.bytes.per.sec",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "VPN Sent Bytes Per Sec",
+      "metric.name" :"cisco.meraki.vpn.sent.bytes.per.sec",
+      "metric.type" : "Count"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "mssql.backup": [
+    {
+      "metric": "MSSQL Backup Server Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup.server.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Backup Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Backup Start Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup.start.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Backup End Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup.end.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Backup Type",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Backup Bytes",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Backup",
+      "instance.metric": "yes",
+      "metric.name": "mssql.backup",
+      "metric.type": "Count"
+    }
+  ]
+}

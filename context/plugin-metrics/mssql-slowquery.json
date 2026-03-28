@@ -1,0 +1,64 @@
+{
+  "mssql.query": [
+    {
+      "metric": "MSSQL Query",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Query Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Query Last Execution Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.last.execution.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Query Physical Reads",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.physical.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Query Logical Reads",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.logical.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Query Logical Writes",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.logical.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Query Execution Count",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.execution.count",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Query Cpu Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.cpu.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Query Elapsed Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.elapsed.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Query Avg Elapsed Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "mssql.query.avg.elapsed.time.seconds",
+      "metric.type": "Count"
+    }
+  ]
+}

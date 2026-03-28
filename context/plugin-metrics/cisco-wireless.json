@@ -1,0 +1,200 @@
+{
+  "cisco.wireless.access.point.interface": [
+    {
+      "instance.metric": "yes",
+      "metric": "cisco access point interface power level",
+      "metric.name": "cisco.wireless.access.point.interface.power.level",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco access point interface operational status",
+      "metric.name": "cisco.wireless.access.point.interface.operational.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco access point interface admin status",
+      "metric.name": "cisco.wireless.access.point.interface.admin.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless access point interface current channel",
+      "metric.name": "cisco.wireless.access.point.interface.current.channel",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless access point interface type",
+      "metric.name": "cisco.wireless.access.point.interface.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco access point interface wlan override",
+      "metric.name": "cisco.wireless.access.point.interface.wlan.override",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless access point interface",
+      "metric.name": "cisco.wireless.access.point.interface",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.wireless": [
+    {
+      "instance.metric": "no",
+      "metric": "wireless wlans",
+      "metric.name": "cisco.wireless.wlans",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller memory used percent",
+      "metric.name": "cisco.wireless.controller.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless version",
+      "metric.name": "cisco.wireless.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller ip address",
+      "metric.name": "cisco.wireless.controller.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "cisco controller cpu temperature celsius",
+      "metric.name": "cisco.wireless.controller.cpu.temperature.celsius",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "cisco controller 802 11b network state",
+      "metric.name": "cisco.wireless.controller.802.11b.network.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller cpu percent",
+      "metric.name": "cisco.wireless.controller.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "started.time",
+      "metric.name": "started.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless clients",
+      "metric.name": "cisco.wireless.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless inactive clients",
+      "metric.name": "cisco.wireless.inactive.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "cisco controller 802 11a network state",
+      "metric.name": "cisco.wireless.controller.802.11a.network.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller memory free bytes",
+      "metric.name": "cisco.wireless.controller.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "uptime sec",
+      "metric.name": "started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller memory used bytes",
+      "metric.name": "cisco.wireless.controller.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless access points",
+      "metric.name": "cisco.wireless.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller mac address",
+      "metric.name": "cisco.wireless.controller.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller product code",
+      "metric.name": "cisco.wireless.controller.product.code",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller product name",
+      "metric.name": "cisco.wireless.controller.product.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller serial number",
+      "metric.name": "cisco.wireless.controller.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "wireless controller manufacturer name",
+      "metric.name": "cisco.wireless.controller.manufacturer.name",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.wireless.wlan": [
+    {
+      "instance.metric": "yes",
+      "metric": "wireless wlan",
+      "metric.name": "cisco.wireless.wlan",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless wlan status",
+      "metric.name": "cisco.wireless.wlan.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "wireless wlan id",
+      "metric.name": "cisco.wireless.wlan.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco wlan interface name",
+      "metric.name": "cisco.wireless.wlan.interface.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "cisco wireless wlan clients",
+      "metric.name": "cisco.wireless.wlan.clients",
+      "metric.type": "String"
+    }
+  ]
+}

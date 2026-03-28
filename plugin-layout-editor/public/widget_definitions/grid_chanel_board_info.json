@@ -1,0 +1,199 @@
+{
+  "signature": "Grid/Chanel Board Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004674,
+      "visualization.name": "Channel Board Info",
+      "visualization.type": "Chanel Board Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "Channel Board Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.channel.board",
+              "show": "yes",
+              "title": "Id",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~status.last",
+              "show": "yes",
+              "title": "Status",
+              "disable": "no",
+              "position": 3,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~location.last",
+              "show": "yes",
+              "title": "Location",
+              "disable": "no",
+              "position": 4,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~cluster.number.last",
+              "show": "yes",
+              "title": "Cluster No",
+              "disable": "no",
+              "position": 5,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~number.last",
+              "show": "yes",
+              "title": "Number",
+              "disable": "no",
+              "position": 6,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~type.last",
+              "show": "yes",
+              "title": "Type",
+              "disable": "no",
+              "position": 7,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~ports.last",
+              "show": "yes",
+              "title": "Ports",
+              "disable": "no",
+              "position": 8,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~max.port.speed.last",
+              "show": "yes",
+              "title": "Max Port Speed",
+              "disable": "no",
+              "position": 9,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.channel.board~cable.material.last",
+              "show": "yes",
+              "title": "Cable material",
+              "disable": "no",
+              "position": 10,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~status",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~location",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~cluster.number",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~number",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~type",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~ports",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~max.port.speed",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.channel.board~cable.material",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

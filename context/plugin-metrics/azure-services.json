@@ -1,0 +1,218 @@
+{
+  "azure.service": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tag",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SKU Name",
+      "metric.name": "azure.sku.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    }
+  ],
+  "azure.service.queue": [
+    {
+      "instance.metric": "yes",
+      "metric": "Azure Service Queue",
+      "metric.name": "azure.service.queue",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service active messages",
+      "metric.name": "azure.service.queue.active.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure.service.dead.letter.messages",
+      "metric.name": "azure.service.queue.dead.letter.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service status",
+      "metric.name": "azure.service.queue.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service transferred dead letter messages",
+      "metric.name": "azure.service.queue.transferred.dead.letter.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service transferred messages",
+      "metric.name": "azure.service.queue.transferred.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service messages",
+      "metric.name": "azure.service.queue.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service max deliveries",
+      "metric.name": "azure.service.queue.max.deliveries",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service default message ttl",
+      "metric.name": "azure.service.queue.default.message.ttl",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service size in bytes",
+      "metric.name": "azure.service.queue.size.in.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "azure service max in bytes",
+      "metric.name": "azure.service.queue.max.in.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "IncomingRequests",
+      "metric.name": "azure.psb.incoming.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "SuccessfulRequests",
+      "metric.name": "azure.psb.successful.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ThrottledRequests",
+      "metric.name": "azure.psb.throttled.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ServerErrors",
+      "metric.name": "azure.psb.server.errors",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "UserErrors",
+      "metric.name": "azure.psb.user.errors",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "IncomingMessages",
+      "metric.name": "azure.psb.incoming.messages",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "OutgoingMessages",
+      "metric.name": "azure.psb.outgoing.messages",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ActiveMessages",
+      "metric.name": "azure.psb.active.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "DeadletteredMessages",
+      "metric.name": "azure.psb.dead.lettered.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Messages",
+      "metric.name": "azure.psb.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ScheduledMessages",
+      "metric.name": "azure.psb.scheduled.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "CompleteMessage",
+      "metric.name": "azure.psb.completed.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "AbandonMessage",
+      "metric.name": "azure.psb.abandoned.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Size",
+      "metric.name": "azure.psb.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "ActiveConnections",
+      "metric.name": "azure.psb.active.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ConnectionsOpened",
+      "metric.name": "azure.psb.opened.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ConnectionsClosed",
+      "metric.name": "azure.psb.closed.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

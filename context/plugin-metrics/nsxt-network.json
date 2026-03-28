@@ -1,0 +1,120 @@
+{
+  "nsxt.logical.switch": [
+    {
+      "metric": "NSX-T Logical Switch ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Switch Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Switch Admin State",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.admin.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Switch Transport Zone ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.transport.zone.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Switch VLAN",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.vlan",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Logical Switch Received Packets",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.in.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Logical Switch Transmitted Packets",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.out.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Logical Switch Received Dropped Packets",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.in.dropped.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Logical Switch Transmitted Dropped Packets",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.out.dropped.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Logical Switch Received Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.in.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Logical Switch Transmitted Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.switch.out.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "nsxt.logical.router": [
+    {
+      "metric": "NSX-T Logical Router ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router Type",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router Edge Cluster ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.edge.cluster.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router High Availability Mode",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.ha.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router Internal Transit Network",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.internal.transit.network",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router External Transit Network",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.external.transit.network",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Logical Router Transport Node Count",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.logical.router.transport.node",
+      "metric.type": "Count"
+    }
+  ]
+}

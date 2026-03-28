@@ -1,0 +1,480 @@
+{
+  "hpe.3par.disk": [
+    {
+      "metric": "HPE 3PAR Disk",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Position",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.position",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk RPM",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.rpm",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk State",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk Manufacturing Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.mfg.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk WWN",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.wwn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Manufacturer",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.manufacturer",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Model",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Firmware Version",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.firmware.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Protocol",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.protocol",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Media Type",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.media.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk Admission Time",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.admission.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Read Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Write Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Total Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Read Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Write Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Total Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Read Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Write Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Total Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Read Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk IO Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.io.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Disk Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.disk.queue.length",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.3par.cpg": [
+    {
+      "metric": "HPE 3PAR CPG",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR CPG ID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR CPG UUID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.uuid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR CPG State",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR CPG Failed Persistent Virtual Volumes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.failed.persistent.virtual.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Persistent Virtual Volumes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.persistent.virtual.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Degraded Virtual Volumes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.degraded.virtual.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Deduplication Capable",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.dedup.capable",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR CPG User Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.user.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG User Raw Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.user.raw.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG User Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.user.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG User Raw Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.user.raw.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SA Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sa.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SA Raw Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sa.raw.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SA Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sa.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SA Raw Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sa.raw.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SD Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sd.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SD Raw Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sd.raw.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SD Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sd.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG SD Raw Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.sd.raw.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Private Base Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.private.base.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Private Raw Base Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.private.raw.base.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Private Snapshot Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.private.snapshot.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Private Raw Snapshot Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.private.raw.snapshot.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Shared Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.shared.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Raw Shared Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.raw.shared.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Free Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Used Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Used Space Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Raw Free Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.raw.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Capacity Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Raw Capacity Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.raw.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Raw Used Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.raw.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Raw Used Space Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.raw.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Read Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Write Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Read Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Write Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Bytes Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Read Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Write Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Read Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG IO Latency MS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR CPG Busy Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.cpg.busy.percent",
+      "metric.type": "Count"
+    }
+  ]
+}

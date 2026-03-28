@@ -1,0 +1,204 @@
+{
+  "sap.hana.database": [
+    {
+      "metric": "Sap Hana Database",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.database",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Database Description",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.database.description",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Database Status",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.database.status",
+      "metric.type": "String"
+    }
+  ],
+  "sap.hana.schema": [
+    {
+      "metric": "Sap Hana Schema",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.schema",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Schema Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.schema.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Schema Tables",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.schema.tables",
+      "metric.type": "Count"
+    }
+  ],
+  "sap.hana.cache": [
+    {
+      "metric": "Sap Hana Cache Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Cache Hits",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Cache Host",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Cache Misses",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache.misses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache.hit.ratio.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sap Hana Cache Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache.size.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sap Hana Cache",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.cache",
+      "metric.type": "String"
+    }
+  ],
+  "sap.hana": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana License Size Gb",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.license.size.gb",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana License Used Gb",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.license.used.gb",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana License Usable Gb",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.license.usable.gb",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana License Used Percent",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.license.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Instance Id",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.instance.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Instance Number",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.instance.number",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana System Type",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.system.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Version",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Platform",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.platform",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Memory Provisioned Bytes",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.memory.provisioned.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Swap Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.swap.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Processor Utilization Percent",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.processor.utilization.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Available Processors",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.available.processors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Used Processors",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.used.processors",
+      "metric.type": "Count"
+    }
+  ]
+}

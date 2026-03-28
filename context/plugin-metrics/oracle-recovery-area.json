@@ -1,0 +1,204 @@
+{
+  "oracle.fast.recovery.area": [
+    {
+      "metric": "Fast Recovery Area",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA Space Capacity",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.space.capacity.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA Space Used",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.space.used.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA Space Reclaimable",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.space.reclaimable.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA Reclaimable Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.reclaimable.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA Actual Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.actual.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA File Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.filetype",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA File Type Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.filetype.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA File Type Reclaimable Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.filetype.reclaimable.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "FRA File Type Files",
+      "instance.metric": "yes",
+      "metric.name": "oracle.fast.recovery.area.filetype.files",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "oracle.redo.log": [
+    {
+      "metric": "Redo Buffer Allocation Retries Ratio",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.buffer.allocation.retries.ratio",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Redo Space Request Ratio",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.space.request.ratio",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Redo Space Wait Ratio",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.space.wait.ratio",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Redo Buffer Size",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.buffer.size.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Redo Log Switches Per Hour",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.switches.hour",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Redo Current Usage",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.current.usage.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "oracle.redo.log.member": [
+    {
+      "metric": "Redo Log Member",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.member",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Redo Log Member Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.member.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Redo Log Member Group",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.member.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Redo Log Member Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.member.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Redo Log Member State",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.member.state",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "oracle.redo.log.group": [
+    {
+      "metric": "Redo Log Group",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Redo Log Group ID",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Redo Log Thread",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group.thread",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Redo Log Size",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Redo Log Members Count",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group.members",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Redo Log Archive Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group.archive.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Redo Log Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.redo.log.group.status",
+      "metric.type": "String"
+    }
+  ]
+}
+

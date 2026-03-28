@@ -1,0 +1,128 @@
+{
+  "system.process.network.connection": [
+    {
+      "instance.metric": "no",
+      "metric": "Source IP",
+      "metric.name": "system.process.source.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Source Port",
+      "metric.name": "system.process.source.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Destination IP",
+      "metric.name": "system.process.destination.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Destination Port",
+      "metric.name": "system.process.destination.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process",
+      "metric.name": "system.process",
+      "metric.type": "String"
+    }
+  ],
+  "system.process": [
+    {
+      "instance.metric": "no",
+      "metric": "Process",
+      "metric.name": "system.process",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Handles",
+      "metric.name": "system.process.handles",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Memory Used Bytes",
+      "metric.name": "system.process.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Virtual Memory Bytes",
+      "metric.name": "system.process.virtual.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Id",
+      "metric.name": "system.process.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process CPU Percent",
+      "metric.name": "system.process.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Threads",
+      "metric.name": "system.process.threads",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Uptime",
+      "metric.name": "system.process.started.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Uptime Seconds",
+      "metric.name": "system.process.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Memory Percent",
+      "metric.name": "system.process.memory.used.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process User",
+      "metric.name": "system.process.user",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Command",
+      "metric.name": "system.process.command",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process Name",
+      "metric.name": "system.process.name",
+      "metric.type": "String"
+    }
+  ],
+  "solaris.process": [
+    {
+      "instance.metric": "no",
+      "metric": "Correlation Metrics",
+      "metric.name": "correlation.metrics",
+      "metric.type": "String"
+    }
+  ]
+}

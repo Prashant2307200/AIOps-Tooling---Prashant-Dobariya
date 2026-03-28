@@ -1,0 +1,267 @@
+{
+  "azure.sql.database": [
+    {
+      "instance.metric": "no",
+      "metric": "Server",
+      "metric.name": "azure.sql.database.server",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Elastic Pool Name",
+      "metric.name": "azure.sql.database.elastic.pool.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Creation Time Seconds",
+      "metric.name": "azure.sql.database.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Storage Size Bytes",
+      "metric.name": "azure.sql.database.storage.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "FailOver Group Id",
+      "metric.name": "azure.sql.database.failover.group.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Earliest Restore Date",
+      "metric.name": "azure.sql.database.earliest.restore.date",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Creation Time",
+      "metric.name": "azure.sql.database.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Server Fqdn",
+      "metric.name": "azure.sql.database.server.fqdn",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ID",
+      "metric.name": "azure.sql.database.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replication Links",
+      "metric.name": "azure.sql.database.replication.links",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Resource Group",
+      "metric.name": "azure.sql.database.resource.group",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Database",
+      "metric.name": "azure.sql.database",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "cpu_percent",
+      "metric.name": "azure.sql.database.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "physical_data_read_percent",
+      "metric.name": "azure.sql.database.data.io.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "log_write_percent",
+      "metric.name": "azure.sql.database.log.io.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "connection_successful",
+      "metric.name": "azure.sql.database.successful.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "connection_failed",
+      "metric.name": "azure.sql.database.failed.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "blocked_by_firewall",
+      "metric.name": "azure.sql.database.firewall.blocked.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "deadlock",
+      "metric.name": "azure.sql.database.deadlocks",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "xtp_storage_percent",
+      "metric.name": "azure.sql.database.in.memory.oltp.storage.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "workers_percent",
+      "metric.name": "azure.sql.database.worker.utilization.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "sessions_percent",
+      "metric.name": "azure.sql.database.session.utilization.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "allocated_data_storage",
+      "metric.name": "azure.sql.database.data.storage.allocated.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "storage",
+      "metric.name": "azure.sql.database.data.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "storage_percent",
+      "metric.name": "azure.sql.database.data.storage.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "dtu_limit",
+      "metric.name": "azure.sql.database.dtu.limit",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "dtu_consumption_percent",
+      "metric.name": "azure.sql.database.dtu.utilization.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "dtu_used",
+      "metric.name": "azure.sql.database.used.dtu",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "sessions_count",
+      "metric.name": "azure.sql.database.active.sessions",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "availability",
+      "metric.name": "azure.sql.database.availability.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "sqlserver_process_core_percent",
+      "metric.name": "azure.sql.database.sql.server.process.core.utilization.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "metric": "sqlserver_process_memory_percent",
+      "metric.name": "azure.sql.database.sql.server.process.memory.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "metric": "tempdb_data_size",
+      "metric.name": "azure.sql.database.tempdb.data.file.size.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "tempdb_log_size",
+      "metric.name": "azure.sql.database.tempdb.log.file.size.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "tempdb_log_used_percent",
+      "metric.name": "azure.sql.database.used.tempdb.log.utilization.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "metric": "sql_instance_cpu_percent",
+      "metric.name": "azure.sql.database.sql.instance.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "metric": "connection_failed_user_error",
+      "metric.name": "azure.sql.database.failed.user.connection.errors",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric" : "sql_instance_memory_percent",
+      "metric.name": "azure.sql.database.sql.instance.memory.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+
+    }
+  ]
+}

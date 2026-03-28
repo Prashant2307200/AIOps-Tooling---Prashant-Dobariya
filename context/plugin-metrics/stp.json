@@ -1,0 +1,144 @@
+{
+  "stp.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "STP vlans",
+      "metric.name": "stp.vlans",
+      "metric.type": "String"
+    }
+  ],
+  "stp": [
+    {
+      "instance.metric": "yes",
+      "metric": "STP",
+      "metric.name": "stp",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Port",
+      "metric.name": "stp.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Broken Ports",
+      "metric.name": "stp.broken.ports",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disabled Ports",
+      "metric.name": "stp.disabled.ports",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Blocking Ports",
+      "metric.name": "stp.blocking.ports",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Learning Ports",
+      "metric.name": "stp.learning.ports",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Listening Ports",
+      "metric.name": "stp.listening.ports",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Root Forward Delay Sec",
+      "metric.name": "stp.root.forward.delay.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Root Hello Time Sec",
+      "metric.name": "stp.root.hello.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Forwarding Ports",
+      "metric.name": "stp.forwarding.ports",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Root Max Age Sec",
+      "metric.name": "stp.root.max.age.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bridge Hold Count Sec",
+      "metric.name": "stp.bridge.transmit.hold.count.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bridge Forward Delay Sec",
+      "metric.name": "stp.bridge.forward.delay.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bridge Hello Time Sec",
+      "metric.name": "stp.bridge.hello.time.seconds",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bridge Max Age Sec",
+      "metric.name": "stp.bridge.max.age.seconds",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "RootCost",
+      "metric.name": "stp.root.cost",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Topology Change",
+      "metric.name": "stp.topology.change",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Last Topology Change Time",
+      "metric.name": "stp.last.topology.updated.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bridge Priority",
+      "metric.name": "stp.bridge.priority",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Protocol",
+      "metric.name": "stp.protocol",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Root MAC Address",
+      "metric.name": "stp.root.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bridge MAC Address",
+      "metric.name": "stp.bridge.mac.address",
+      "metric.type": "String"
+    }
+  ]
+}

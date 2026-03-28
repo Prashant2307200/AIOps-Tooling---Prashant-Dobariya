@@ -1,0 +1,37 @@
+{
+  "rabbitmq.exchange": [
+    {
+      "metric": "Rabbitmq Exchange",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.exchange",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Exchange Out Publishes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.exchange.out.publishes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Exchange In Publishes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.exchange.in.publishes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Exchange Confirms Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.exchange.confirms.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Exchange Type",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.exchange.type",
+      "metric.type": "String"
+    }
+  ]
+}

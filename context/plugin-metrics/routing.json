@@ -1,0 +1,234 @@
+{
+  "bgp.peer": [
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer",
+      "metric.name": "bgp.peer",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer remote as",
+      "metric.name": "bgp.peer.remote.as",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer status info",
+      "metric.name": "bgp.peer.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer admin status",
+      "metric.name": "bgp.peer.admin.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp local peer address",
+      "metric.name": "bgp.peer.local.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer identifier",
+      "metric.name": "bgp.peer.identifier",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer time",
+      "metric.name": "bgp.peer.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer updated time",
+      "metric.name": "bgp.peer.updated.time",
+      "metric.type": "String"
+    }
+  ],
+  "bgp.peer.juniper": [
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer",
+      "metric.name": "bgp.peer",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer remote as",
+      "metric.name": "bgp.peer.remote.as",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer status info",
+      "metric.name": "bgp.peer.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp local peer address",
+      "metric.name": "bgp.peer.local.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer identifier",
+      "metric.name": "bgp.peer.identifier",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer time",
+      "metric.name": "bgp.peer.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "bgp peer updated time",
+      "metric.name": "bgp.peer.updated.time",
+      "metric.type": "String"
+    }
+  ],
+  "isis neighbour": [
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour last up time",
+      "metric.name": "isis.neighbour.last.up.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour hold time",
+      "metric.name": "isis.neighbour.hold.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour system type",
+      "metric.name": "isis.neighbour.system.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour 3way state",
+      "metric.name": "isis.neighbour.3way.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour state",
+      "metric.name": "isis.neighbour.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour",
+      "metric.name": "isis.neighbour",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "isis neighbour protocol",
+      "metric.name": "isis.neighbour.protocol",
+      "metric.type": "String"
+    }
+  ],
+  "ospf.neighbour": [
+    {
+      "instance.metric": "no",
+      "metric": "ospf neighbour remote as",
+      "metric.name": "ospf.neighbour.remote.as",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ospf neighbour status",
+      "metric.name": "ospf.neighbour.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ospf neighbour",
+      "metric.name": "ospf.neighbour",
+      "metric.type": "String"
+    }
+  ],
+  "ip.route": [
+    {
+      "instance.metric": "no",
+      "metric": "ip route",
+      "metric.name": "ip.route",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route subnet mask",
+      "metric.name": "ip.route.subnet.mask",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route last updated sec",
+      "metric.name": "ip.route.last.updated.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route protocol",
+      "metric.name": "ip.route.protocol",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route metric",
+      "metric.name": "ip.route.metric",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route type",
+      "metric.name": "ip.route.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route next hop",
+      "metric.name": "ip.route.next.hop",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route last updated",
+      "metric.name": "ip.route.last.updated",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip routing type",
+      "metric.name": "ip.routing.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ip route interface index",
+      "metric.name": "ip.route.interface.index",
+      "metric.type": "Count"
+    }
+  ]
+}

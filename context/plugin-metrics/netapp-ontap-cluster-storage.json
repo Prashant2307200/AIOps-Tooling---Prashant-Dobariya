@@ -1,0 +1,250 @@
+{
+  "netapp.ontap.cluster.lun": [
+    {
+      "metric": "NetApp ONTAP Cluster LUN",
+      "metric.name": "netapp.ontap.cluster.lun",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Name",
+      "metric.name": "netapp.ontap.cluster.lun.name",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN State",
+      "metric.name": "netapp.ontap.cluster.lun.state",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN SVM",
+      "metric.name": "netapp.ontap.cluster.lun.svm",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Volume",
+      "metric.name": "netapp.ontap.cluster.lun.volume",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Serial Number",
+      "metric.name": "netapp.ontap.cluster.lun.serial.number",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Capacity Bytes",
+      "metric.name": "netapp.ontap.cluster.lun.capacity.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Used Bytes",
+      "metric.name": "netapp.ontap.cluster.lun.used.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Free Bytes",
+      "metric.name": "netapp.ontap.cluster.lun.free.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN AVG IO Ops",
+      "metric.name": "netapp.ontap.cluster.lun.avg.io.ops.per.sec",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN AVG Latency",
+      "metric.name": "netapp.ontap.cluster.lun.avg.latency.ms",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN AVG Throughput",
+      "metric.name": "netapp.ontap.cluster.lun.avg.throughput.bytes.per.sec",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster LUN Created Time",
+      "metric.name": "netapp.ontap.cluster.lun.created.time",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    }
+  ],
+  "netapp.ontap.cluster.volume": [
+    {
+      "metric": "NetApp ONTAP Cluster Volume",
+      "metric.name": "netapp.ontap.cluster.volume",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Name",
+      "metric.name": "netapp.ontap.cluster.volume.name",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume State",
+      "metric.name": "netapp.ontap.cluster.volume.state",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Type",
+      "metric.name": "netapp.ontap.cluster.volume.type",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume SVM",
+      "metric.name": "netapp.ontap.cluster.volume.svm",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Aggregates",
+      "metric.name": "netapp.ontap.cluster.volume.aggregates",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Capacity Bytes",
+      "metric.name": "netapp.ontap.cluster.volume.capacity.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Used Bytes",
+      "metric.name": "netapp.ontap.cluster.volume.used.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Free Bytes",
+      "metric.name": "netapp.ontap.cluster.volume.free.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume NetApp ONTAP Cluster Snapshots",
+      "metric.name": "netapp.ontap.cluster.volume.snapshots",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Style",
+      "metric.name": "netapp.ontap.cluster.volume.style",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume AVG IO Ops",
+      "metric.name": "netapp.ontap.cluster.volume.avg.io.ops.per.sec",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume AVG Latency",
+      "metric.name": "netapp.ontap.cluster.volume.avg.latency.ms",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume AVG Throughput",
+      "metric.name": "netapp.ontap.cluster.volume.avg.throughput.bytes.per.sec",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Volume Created Time",
+      "metric.name": "netapp.ontap.cluster.volume.created.time",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    }
+  ],
+  "netapp.ontap.cluster.snapshot": [
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot",
+      "metric.name": "netapp.ontap.cluster.snapshot",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot Name",
+      "metric.name": "netapp.ontap.cluster.snapshot.name",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot State",
+      "metric.name": "netapp.ontap.cluster.snapshot.state",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot SVM",
+      "metric.name": "netapp.ontap.cluster.snapshot.svm",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot Volume",
+      "metric.name": "netapp.ontap.cluster.snapshot.volume",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot Size Bytes",
+      "metric.name": "netapp.ontap.cluster.snapshot.size.bytes",
+      "instance.metric": "yes",
+      "metric.type": "count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot Expiry Time",
+      "metric.name": "netapp.ontap.cluster.snapshot.expiry.time",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Snapshot Created Time",
+      "metric.name": "netapp.ontap.cluster.snapshot.created.time",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    }
+  ],
+  "netapp.ontap.cluster.qtree": [
+    {
+      "metric": "NetApp ONTAP Cluster QTree",
+      "metric.name": "netapp.ontap.cluster.qtree",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster QTree Name",
+      "metric.name": "netapp.ontap.cluster.qtree.name",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster QTree SVM",
+      "metric.name": "netapp.ontap.cluster.qtree.svm",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster QTree Volume",
+      "metric.name": "netapp.ontap.cluster.qtree.volume",
+      "instance.metric": "yes",
+      "metric.type": "string"
+    }
+  ]
+}

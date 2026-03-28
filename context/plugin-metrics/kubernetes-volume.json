@@ -1,0 +1,117 @@
+{
+  "kubernetes.persistent.volume": [
+    {
+      "metric": "Kubernetes Persistent Volume Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Access Mode",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.access.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Bound Claim Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.bound.claim.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Bound Claim Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.bound.claim.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Mode",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Storage Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.storage.capacity.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "kubernetes.persistent.volume.claim": [
+    {
+      "metric": "Kubernetes Persistent Volume Claim",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Access Mode",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.access.mode",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Storage Requested Bytes",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.storage.requested.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Storage Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.storage.capacity.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Bound Volume Mode",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.bound.volume.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Kubernetes Persistent Volume Claim Bound Volume",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.persistent.volume.claim.bound.volume",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ]
+}

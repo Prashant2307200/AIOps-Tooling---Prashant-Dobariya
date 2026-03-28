@@ -1,0 +1,117 @@
+{
+  "esxi.disk": [
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.write.bytes.per.seconds",
+      "metric.name": "esxi.disk.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.queue.read.latency.seconds",
+      "metric.name": "esxi.disk.queue.read.latency.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.read.latency.ms",
+      "metric.name": "esxi.disk.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk",
+      "metric.name": "esxi.disk",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.read.bytes.per.seconds",
+      "metric.name": "esxi.disk.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.issued.command.per.seconds",
+      "metric.name": "esxi.disk.issued.commands.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.queue.write.latency.ms",
+      "metric.name": "esxi.disk.queue.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.aborted.commands",
+      "metric.name": "esxi.disk.aborted.commands",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.latency.ms",
+      "metric.name": "esxi.disk.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.write.latency.ms",
+      "metric.name": "esxi.disk.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.queue.latency.ms",
+      "metric.name": "esxi.disk.queue.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.read.ops.per.seconds",
+      "metric.name": "esxi.disk.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.write.ops.per.seconds",
+      "metric.name": "esxi.disk.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.health.status",
+      "metric.name": "esxi.disk.health.status",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.queue.depth",
+      "metric.name": "esxi.disk.queue.depth",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.retries",
+      "metric.name": "esxi.disk.retries",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.temperature.celsius",
+      "metric.name": "esxi.disk.temperature.celsius",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.disk.smart.errors",
+      "metric.name": "esxi.disk.smart.errors",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

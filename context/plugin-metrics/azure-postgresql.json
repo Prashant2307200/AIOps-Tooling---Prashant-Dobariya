@@ -1,0 +1,155 @@
+{
+  "azure.postgresql": [
+    {
+      "metric": "azure_postgresql_server",
+      "metric.name": "azure.postgresql.server",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "server_id",
+      "metric.name": "azure.postgresql.server.id",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "resource_group",
+      "metric.name": "azure.postgresql.server.resource.group",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "azure_status",
+      "metric.name": "azure.status",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "status",
+      "metric.name": "status",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "replica.lag",
+      "metric.name": "azure.postgresql.server.replica.lag.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "replica.lag",
+      "metric.name": "azure.postgresql.server.replica.lag.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "active_connections",
+      "metric.name": "azure.postgresql.server.active.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "cpu_percent",
+      "metric.name": "azure.postgresql.server.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": ".log_storage_capacity_bytes",
+      "metric.name": "azure.postgresql.server.log.storage.capacity.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "log_storage_used_bytes",
+      "metric.name": "azure.postgresql.server.log.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": ".log_storage_used_percent",
+      "metric.name": "azure.postgresql.server.log.storage.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "memory_percent",
+      "metric.name": "azure.postgresql.server.memory.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "storage_capacity_bytes",
+      "metric.name": "azure.postgresql.server.storage.capacity.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": ".storage_used_bytes",
+      "metric.name": "azure.postgresql.server.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": ".server_storage_used_percent",
+      "metric.name": "azure.postgresql.server.storage.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "connections_failed",
+      "metric.name": "azure.postgresql.server.failed.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "io_consumption_percent",
+      "metric.name": "azure.postgresql.server.io.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "network_bytes_egress",
+      "metric.name": "azure.postgresql.server.network.out.bytes",
+      "metric.statistic": "Average",
+      "env.metric.dev": "no",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "network_bytes_ingress",
+      "metric.name": "azure.postgresql.server.network.in.bytes",
+      "metric.statistic": "Average",
+      "env.metric.dev": "no",
+      "metric.unit": "Bytes"
+    }
+  ]
+}

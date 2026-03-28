@@ -1,0 +1,195 @@
+{
+  "rabbitmq.node": [
+    {
+      "metric": "Rabbitmq Node",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Node Processes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Used Processes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.used.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Used Sockets",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.used.sockets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Sockets",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.sockets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Disk Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Memory Limit Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.memory.limit.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Atom Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.atom.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Binary Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.binary.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Mgmt DB Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.mgmt.db.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Plugin Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.plugin.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node System Other Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.system.other.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Code Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.code.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Connection Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.connection.memory.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Node Other Ets Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.other.ets.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Msg Index Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.msg.index.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Other Process Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.other.process.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Mnesia Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.mnesia.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Node Queue Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "rabbitmq.node.queue.memory.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "rabbitmq": [
+    {
+      "metric": "Rabbitmq Version",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Rabbitmq Exchanges",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.exchanges",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Consumers",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.consumers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Channels",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.channels",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Queues",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.queues",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Connections",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Ready Messages",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.ready.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Unacknowledged Messages",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.unacknowledged.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Messages",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Rabbitmq Message Publishes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.message.publishes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Rabbitmq Message Confirms Per Sec",
+      "instance.metric": "no",
+      "metric.name": "rabbitmq.message.confirms.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

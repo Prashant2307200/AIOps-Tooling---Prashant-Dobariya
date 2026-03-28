@@ -1,0 +1,70 @@
+{
+  "signature": "Grid/KPI Length",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000002302,
+      "visualization.name": "Clients",
+      "visualization.description": "Clients Cisco Wireless Access Point",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "KPI Length",
+      "instance.type.filter": {
+        "cisco.wireless.access.point": "cisco.wireless.client~ap"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "cisco.wireless.client~ip.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "cisco.wireless.client~ap",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Clients",
+            "data.points": [],
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "value": "cisco.wireless.client"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "users"
+            },
+            "color.data.point": "cisco.wireless.client"
+          }
+        }
+      }
+    }
+  ]
+}

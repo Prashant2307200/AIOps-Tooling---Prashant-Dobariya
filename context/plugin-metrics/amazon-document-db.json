@@ -1,0 +1,427 @@
+{
+  "aws.documentdb": [
+    {
+      "instance.metric": "no",
+      "metric": "Instance Creation Time",
+      "metric.name": "aws.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instance Creation Time Seconds",
+      "metric.name": "aws.instance.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Backup Retention Days",
+      "metric.name": "aws.documentdb.backup.retention.days",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Latest Restoreable Time",
+      "metric.name": "aws.documentdb.latest.restorable.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String",
+      "env.metric.dev": "Yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DBI Resource ID",
+      "metric.name": "aws.documentdb.dbi.resource.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Engine",
+      "metric.name": "aws.documentdb.engine",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "CPUUtilization",
+      "metric.name": "aws.documentdb.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BackupRetentionPeriodStorageUsed",
+      "metric.name": "aws.documentdb.backup.retention.period.storage.used.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ChangeStreamLogSize",
+      "metric.name": "aws.documentdb.change.stream.log.size.bytes",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DBClusterReplicaLagMaximum",
+      "metric.name": "aws.documentdb.cluster.replica.maximum.lag.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "DBClusterReplicaLagMinimum",
+      "metric.name": "aws.documentdb.cluster.replica.minimum.lag.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "SnapshotStorageUsed",
+      "metric.name": "aws.documentdb.snapshot.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "TotalBackupStorageBilled",
+      "metric.name": "aws.documentdb.backup.storage.billed.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "VolumeBytesUsed",
+      "metric.name": "aws.documentdb.volume.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "VolumeReadIOPs",
+      "metric.name": "aws.documentdb.volume.read.ops",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "VolumeWriteIOPs",
+      "metric.name": "aws.documentdb.volume.write.ops",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NetworkTransmitThroughput",
+      "metric.name": "aws.documentdb.network.sent.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes/Second",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "NetworkThroughput",
+      "metric.name": "aws.documentdb.network.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes/Second",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "NetworkReceiveThroughput",
+      "metric.name": "aws.documentdb.network.received.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes/Second",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "FreeableMemory",
+      "metric.name": "aws.documentdb.memory.free.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "SwapUsage",
+      "metric.name": "aws.documentdb.swap.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "FreeLocalStorage",
+      "metric.name": "aws.documentdb.local.storage.free.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ReadThroughput",
+      "metric.name": "aws.documentdb.disk.read.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes/Second",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ReadIOPS",
+      "metric.name": "aws.documentdb.disk.read.ops.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Count/Second",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DatabaseConnections",
+      "metric.name": "aws.documentdb.database.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "LowMemThrottleQueueDepth",
+      "metric.name": "aws.documentdb.low.mem.throttle.queue.depth",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "LowMemThrottleMaxQueueDepth",
+      "metric.name": "aws.documentdb.low.mem.throttle.max.queue.depth",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DatabaseConnectionsMax",
+      "metric.name": "aws.documentdb.database.max.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "LowMemNumOperationsThrottled",
+      "metric.name": "aws.documentdb.low.mem.throttled.operations",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DatabaseCursors",
+      "metric.name": "aws.documentdb.opened.cursors",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DatabaseCursorsMax",
+      "metric.name": "aws.documentdb.max.cursors",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DatabaseCursorsTimedOut",
+      "metric.name": "aws.documentdb.timed.out.cursors",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DBInstanceReplicaLag",
+      "metric.name": "aws.documentdb.instance.replica.lag.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "IndexBufferCacheHitRatio",
+      "metric.name": "aws.documentdb.index.buffer.cache.hit.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BufferCacheHitRatio",
+      "metric.name": "aws.documentdb.buffer.cache.hit.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DiskQueueDepth",
+      "metric.name": "aws.documentdb.disk.queue.depth",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TransactionsOpen",
+      "metric.name": "aws.documentdb.opened.transactions",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TransactionsOpenMax",
+      "metric.name": "aws.documentdb.max.open.transactions",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "EngineUptime",
+      "metric.name": "aws.documentdb.engine.uptime.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ReadLatency",
+      "metric.name": "aws.documentdb.read.latency.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "WriteLatency",
+      "metric.name": "aws.documentdb.write.latency.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DocumentsDeleted",
+      "metric.name": "aws.documentdb.deleted.documents",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DocumentsInserted",
+      "metric.name": "aws.documentdb.inserted.documents",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DocumentsReturned",
+      "metric.name": "aws.documentdb.returned.documents",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DocumentsUpdated",
+      "metric.name": "aws.documentdb.updated.documents",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OpcountersQuery",
+      "metric.name": "aws.documentdb.query.opcounters",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OpcountersCommand",
+      "metric.name": "aws.documentdb.command.opcounters",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OpcountersDelete",
+      "metric.name": "aws.documentdb.delete.opcounters",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OpcountersGetmore",
+      "metric.name": "aws.documentdb.getmore.opcounters",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OpcountersInsert",
+      "metric.name": "aws.documentdb.insert.opcounters",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "OpcountersUpdate",
+      "metric.name": "aws.documentdb.update.opcounters",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TransactionsStarted",
+      "metric.name": "aws.documentdb.started.transactions",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TransactionsCommitted",
+      "metric.name": "aws.documentdb.committed.transactions",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TransactionsAborted",
+      "metric.name": "aws.documentdb.aborted.transactions",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "WriteIOPS",
+      "metric.name": "aws.documentdb.disk.write.ops.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Count/Second",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "WriteThroughput",
+      "metric.name": "aws.documentdb.disk.write.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes/Second",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "cisco.aci.fabric": [
+    {
+      "metric": "Cisco ACI Fabric",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Node",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Node Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.node.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Name",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Status",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric State",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Model",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric IP Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Pod Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.pod.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Health Score",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.health.score",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Cisco ACI Fabric Last Rebooted Time",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.last.rebooted.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric CPU Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.cpu.used.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Fabric Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.memory.used.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Fabric Memory Available Bytes",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.memory.available.bytes",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Fabric Memory Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.memory.free.bytes",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Fabric Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.memory.used.bytes",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Fabric Admin State",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.admin.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric APIC Type",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.apic.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Lifecycle Owner",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.lifecycle.owner",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Monitoring Policy DN",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.monitoring.policy.dn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Node Type",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.node.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Vendor",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.vendor",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Version",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Domain",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.domain",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric MAC Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric INB Management IPv4 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.inb.management.ipv4.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric INB Management IPv6 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.inb.management.ipv6.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric INB Management Gateway Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.inb.management.gateway.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Mode",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric OOB Management IPv4 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.oob.management.ipv4.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric OOB Management IPv6 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.oob.management.ipv6.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric OOB Management Gateway Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.oob.management.gateway.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Server Type",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.server.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Fabric Site Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.fabric.site.id",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.aci.controller": [
+    {
+      "metric": "Cisco ACI Controller",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Node",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Node Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.node.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Name",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Status",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller State",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Model",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller IP Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Pod Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.pod.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Last Rebooted Time",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.last.rebooted.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller CPU Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.cpu.used.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Controller Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.memory.used.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Controller Memory Available Bytes",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.memory.available.bytes",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Controller Memory Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.memory.free.bytes",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Controller Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.memory.used.bytes",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Cisco ACI Controller Admin State",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.admin.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller APIC Type",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.apic.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Lifecycle Owner",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.lifecycle.owner",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Monitoring Policy DN",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.monitoring.policy.dn",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Node Type",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.node.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Vendor",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.vendor",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Version",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Fabric Domain",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.fabric.domain",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Fabric Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.fabric.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Fabric MAC Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.fabric.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller INB Management IPv4 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.inb.management.ipv4.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller INB Management IPv6 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.inb.management.ipv6.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller INB Management Gateway Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.inb.management.gateway.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Mode",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller OOB Management IPv4 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.oob.ipv4.gateway.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller OOB Management IPv6 Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.oob.ipv6.gateway.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller OOB Management Gateway Address",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.oob.management.gateway.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Server Type",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.server.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Cisco ACI Controller Site Id",
+      "instance.metric": "yes",
+      "metric.name": "cisco.aci.controller.site.id",
+      "metric.type": "String"
+    }
+  ]
+}

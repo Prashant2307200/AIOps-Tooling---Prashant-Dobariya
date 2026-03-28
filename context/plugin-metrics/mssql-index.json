@@ -1,0 +1,182 @@
+{
+  "mssql.indices.2017": [
+    {
+      "metric": "MSSQL Missing Indices",
+      "instance.metric": "no",
+      "metric.name": "mssql.missing.indices",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.indices": [
+    {
+      "metric": "Correlation Metrics",
+      "instance.metric": "no",
+      "metric.name": "correlation.metrics",
+      "metric.type": "String"
+    },
+    {
+      "metric": "mssql indices",
+      "instance.metric": "no",
+      "metric.name": "mssql.indices",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "mssql unused indices",
+      "instance.metric": "no",
+      "metric.name": "mssql.unused.indices",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.index": [
+    {
+      "metric": "MSSQL Index",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Index Schema Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.schema.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.table.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Index User Seeks",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.user.seeks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Index User Scans",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.user.scans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Index User Lookups",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.user.lookups",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Index User Updates",
+      "instance.metric": "yes",
+      "metric.name": "mssql.index.user.updates",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.unused.index": [
+    {
+      "metric": "MSSQL Unused Index",
+      "instance.metric": "yes",
+      "metric.name": "mssql.unused.index",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Unused Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.unused.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Unused Index Schema Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.unused.index.schema.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Unused Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.unused.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Unused Index Id",
+      "instance.metric": "yes",
+      "metric.name": "mssql.unused.index.id",
+      "metric.type": "Count"
+    }
+  ],
+  "mssql.missing.index.2017": [
+    {
+      "metric": "MSSQL Missing Index",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index Group",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.group",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Missing Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.table.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Missing Index Column Id",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.column.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index Column Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.column.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Missing Index Column Usage",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.column.usage",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index User Seeks",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.user.seeks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index User Scans",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.user.scans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index User Cost",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.user.cost",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Missing Index User Percent",
+      "instance.metric": "yes",
+      "metric.name": "mssql.missing.index.user.percent",
+      "metric.type": "Count"
+    }
+  ]
+}

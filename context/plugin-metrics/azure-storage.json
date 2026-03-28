@@ -1,0 +1,449 @@
+{
+  "azure.storage.fileshare": [
+    {
+      "instance.metric": "yes",
+      "metric": "FileShare",
+      "metric.name": "azure.storage.fileshare",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "FileShare Last Modified",
+      "metric.name": "azure.storage.fileshare.last.modified",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "FileShare Etag",
+      "metric.name": "azure.storage.fileshare.etag",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "FileShare Quote Bytes",
+      "metric.name": "azure.storage.fileshare.quota.bytes",
+      "metric.type": "String"
+    }
+  ],
+  "azure.storage.blob": [
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "azure.storage.blob.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Group",
+      "metric.name": "azure.storage.blob.resource.group",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Name",
+      "metric.name": "azure.storage.blob.container.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Server Encryption Status",
+      "metric.name": "azure.storage.blob.server.encryption.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Etag",
+      "metric.name": "azure.storage.blob.etag",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lease State",
+      "metric.name": "azure.storage.blob.lease.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Last Modified",
+      "metric.name": "azure.storage.blob.last.modified",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Account Name",
+      "metric.name": "azure.storage.blob.account.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Blob",
+      "metric.name": "azure.storage.blob",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Type",
+      "metric.name": "azure.storage.blob.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Size Bytes",
+      "metric.name": "azure.storage.blob.size.bytes",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Content Type",
+      "metric.name": "azure.storage.blob.content.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lease Status",
+      "metric.name": "azure.storage.blob.lease.status",
+      "metric.type": "String"
+    }
+  ],
+  "azure.storage.container": [
+    {
+      "instance.metric": "yes",
+      "metric": "Container",
+      "metric.name": "azure.storage.container",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Last Modified",
+      "metric.name": "azure.storage.container.last.modified",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Etag",
+      "metric.name": "azure.storage.container.etag",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Lease State",
+      "metric.name": "azure.storage.container.lease.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Lease Status",
+      "metric.name": "azure.storage.container.lease.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Public Access Level",
+      "metric.name": "azure.storage.container.public.access.level",
+      "metric.type": "String"
+    }
+  ],
+  "azure.storage": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tag",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Storage Queues",
+      "metric.name": "azure.storage.queues",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Containers",
+      "metric.name": "azure.storage.containers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tables",
+      "metric.name": "azure.storage.tables",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File Shares",
+      "metric.name": "azure.storage.fileshares",
+      "metric.type": "Count"
+    }
+  ],
+  "azure.storage.table": [
+    {
+      "instance.metric": "yes",
+      "metric": "Table",
+      "metric.name": "azure.storage.table",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Url",
+      "metric.name": "azure.storage.table.url",
+      "metric.type": "String"
+    }
+  ],
+  "azure.storage.queue": [
+    {
+      "instance.metric": "yes",
+      "metric": "queue",
+      "metric.name": "azure.storage.queue",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Url",
+      "metric.name": "azure.storage.queue.url",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "E2e Latency ms",
+      "metric.name": "azure.storage.table.e2e.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Ingress",
+      "metric.name": "azure.storage.table.ingress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Egress",
+      "metric.name": "azure.storage.table.egress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Server Sucess Latency Ms",
+      "metric.name": "azure.storage.table.server.success.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Transactions",
+      "metric.name": "azure.storage.table.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Capacity",
+      "metric.name": "azure.storage.table.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Count",
+      "metric.name": "azure.storage.tables",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Entities",
+      "metric.name": "azure.storage.table.entities",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Availability Percent",
+      "metric.name": "azure.storage.queue.availability.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Egress Bytes Rate",
+      "metric.name": "azure.storage.queue.egress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Ingress Bytes Rate",
+      "metric.name": "azure.storage.queue.ingress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Server Latency Ms",
+      "metric.name": "azure.storage.queue.server.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue E2E Latency Ms",
+      "metric.name": "azure.storage.queue.e2e.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Transactions",
+      "metric.name": "azure.storage.queue.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Capacity Bytes",
+      "metric.name": "azure.storage.queue.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Queue Capacity Bytes",
+      "metric.name": "azure.storage.queue.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File Availability Percent",
+      "metric.name": "azure.storage.file.availability.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File Engress Bytes Rate",
+      "metric.name": "azure.storage.file.egress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File Ingress Bytes Rate",
+      "metric.name": "azure.storage.file.ingress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File Server Latency Ms",
+      "metric.name": "azure.storage.file.server.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File E2E Latency Ms",
+      "metric.name": "azure.storage.file.e2e.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "File Transactions",
+      "metric.name": "azure.storage.file.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Fileshares",
+      "metric.name": "azure.storage.fileshares",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Files",
+      "metric.name": "azure.storage.files",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Files",
+      "metric.name": "azure.storage.file.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Ingress Byte Rates",
+      "metric.name": "azure.storage.ingress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Storage Egress Bytes Rate",
+      "metric.name": "azure.storage.egress.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Transaction",
+      "metric.name": "azure.storage.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Request Latency ms",
+      "metric.name": "azure.storage.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availablity Percent",
+      "metric.name": "azure.storage.availability.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Capacity Bytes",
+      "metric.name": "azure.storage.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Availability percent",
+      "metric.name": "azure.storage.blob.availability.percent",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Engress Bytes Rate",
+      "metric.name": "azure.storage.blob.egress.bytes",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Ingress Bytes Rate",
+      "metric.name": "azure.storage.blob.ingress.bytes",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Capacity Bytes",
+      "metric.name": "azure.storage.blob.capacity.bytes",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Count",
+      "metric.name": "azure.storage.blobs",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Server Latency ms",
+      "metric.name": "azure.storage.blob.server.latency.ms",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob e2e Latency ms",
+      "metric.name": "azure.storage.blob.e2e.latency.ms",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blob Transactions",
+      "metric.name": "azure.storage.blob.transactions",
+      "metric.unit": "Count"
+    }
+  ]
+}

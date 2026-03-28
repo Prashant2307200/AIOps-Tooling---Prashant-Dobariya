@@ -1,0 +1,306 @@
+{
+  "signature": "Grid/Wireless Signal Strength",
+  "count": 4,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000002318,
+      "visualization.name": "Wireless Signal Strength",
+      "visualization.description": "Wireless Signal Strength Aruba Wireless Access Point",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Wireless Signal Strength",
+      "instance.type.filter": {
+        "aruba.wireless.access.point": "aruba.wireless.client~ap"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aruba.wireless.client~signal.strength.dbm",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.client",
+              "alias": "wireless.client",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.client~signal.strength.dbm.last",
+              "alias": "wireless.client.signal.strength.dbm.last",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002308,
+      "visualization.name": "Wireless Signal Strength",
+      "visualization.description": "Wireless Signal Strength Cisco Wireless Access Point",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Wireless Signal Strength",
+      "instance.type.filter": {
+        "cisco.wireless.access.point": "cisco.wireless.client~ap"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "cisco.wireless.client~signal.strength.dbm",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "cisco.wireless.client",
+              "alias": "wireless.client",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "cisco.wireless.client~signal.strength.dbm.last",
+              "alias": "wireless.client.signal.strength.dbm.last",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002328,
+      "visualization.name": "Wireless Signal Strength",
+      "visualization.description": "Wireless Signal Strength Ruckus Wireless Access Point",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Wireless Signal Strength",
+      "instance.type.filter": {
+        "ruckus.wireless.access.point": "ruckus.wireless.client~ap"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ruckus.wireless.client~signal.strength.dbm",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "ruckus.wireless.client",
+              "alias": "wireless.client",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "ruckus.wireless.client~signal.strength.dbm.last",
+              "alias": "wireless.client.signal.strength.dbm.last",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004235,
+      "visualization.name": "Wireless Signal Strength",
+      "visualization.description": "Wireless Signal Strength Ruckus Wireless Access Point",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Wireless Signal Strength",
+      "instance.type.filter": {
+        "ruckus.wireless.access.point": "ruckus.wireless.client~ap"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ruckus.wireless.client~signal.strength.dbm",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "ruckus.wireless.client",
+              "alias": "wireless.client",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "ruckus.wireless.client~signal.strength.dbm.last",
+              "alias": "wireless.client.signal.strength.dbm.last",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

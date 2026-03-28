@@ -1,0 +1,112 @@
+{
+  "oracle.index": [
+    {
+      "metric": "Oracle Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.index.table.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Index Index Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.index.index.type",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Index Uniqueness",
+      "instance.metric": "yes",
+      "metric.name": "oracle.index.uniqueness",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Index Column Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.index.column.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Index",
+      "instance.metric": "yes",
+      "metric.name": "oracle.index",
+      "metric.type": "Count"
+    }
+  ],
+  "oracle.unused.index": [
+    {
+      "metric": "Oracle Unused Index",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Unused Index Owner",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index.owner",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Unused Index Table Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index.table.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Unused Index Rows",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index.rows",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Unused Index Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index.size.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Unused Index Constraint Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index.constraint.name",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Unused Index Idle Time Days",
+      "instance.metric": "yes",
+      "metric.name": "oracle.unused.index.idle.time.days",
+      "metric.type": "Count"
+    }
+  ],
+  "oracle.database.invalid.index": [
+    {
+      "metric": "Oracle Invalid Index",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.index",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Invalid Index Tablespace",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.index.tablespace",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Invalid Index Owner",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.index.owner",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Invalid Index Table",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.index.table",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Invalid Index Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.database.invalid.index.status",
+      "metric.type": "Count"
+    }
+  ]
+}

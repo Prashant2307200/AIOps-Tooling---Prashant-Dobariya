@@ -1,0 +1,380 @@
+{
+  "windows.rdp": [
+    {
+      "metric": "Windows Rdp Inactive Sessions",
+      "instance.metric": "no",
+      "metric.name": "windows.rdp.inactive.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Active Sessions",
+      "instance.metric": "no",
+      "metric.name": "windows.rdp.active.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Sessions",
+      "instance.metric": "no",
+      "metric.name": "windows.rdp.sessions",
+      "metric.type": "Count"
+    }
+  ],
+  "windows.rdp.session": [
+    {
+      "metric": "Windows Rdp Session User",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Windows Rdp Session Id",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Windows Rdp Session State",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Windows Rdp Session Logon Time",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.logon.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Windows Rdp Session Idle Time Minutes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.idle.time.minutes",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Windows Rdp Session Idle Time Minutes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Windows Rdp Session Idle Time Minutes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.type",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Windows Rdp Session Idle Time Minutes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.device",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "windows.rdp.session.process": [
+    {
+      "metric": "Windows Rdp Session Process.Cpu Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Virtual Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.virtual.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Page Faults Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.page.faults.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Threads",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Handles",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.handles",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Process",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process",
+      "metric.type": "String"
+    }
+  ],
+  "windows.rdp.session.process.2008": [
+    {
+      "metric": "Windows Rdp Session Process.Protocol Brush Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.protocol.brush.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Wdbytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.wdbytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Compression Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.compression.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Transport Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.transport.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Compressed Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.compressed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Async Overruns",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.async.overruns",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Timeouts",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.timeouts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Async Parity Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.async.parity.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Async Parity Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.async.parity.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Frames",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.frames",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Transport Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.transport.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Compressed Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.compressed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Frames",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.frames",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Transport Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.transport.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Timeouts",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.timeouts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Protocol Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.protocol.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Async Overruns",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.async.overruns",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Wdbytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.wdbytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Async Overruns",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.async.overruns",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Async Frame Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.async.frame.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Protocol Bitmap Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.protocol.bitmap.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Timeouts",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.timeouts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Compression Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.compression.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Async Overflows",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.async.overflows",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Wdframes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.wdframes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Async Overflows",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.async.overflows",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Frames",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.frames",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Async Overflows",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.async.overflows",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Wdframes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.wdframes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Wdbytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.wdbytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Wdframes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.wdframes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Async Frame Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.async.frame.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Protocol Glyph Cache Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.protocol.glyph.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Async Parity Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.async.parity.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Compression Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.compression.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Compressed Bytes",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.compressed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Output Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.output.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Windows Rdp Session Process.Input Async Frame Errors",
+      "instance.metric": "yes",
+      "metric.name": "windows.rdp.session.process.input.async.frame.errors",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cisco.hardware.fan.sensor": [
+    {
+      "instance.metric": "yes",
+      "metric": "Fan Sensor",
+      "metric.name": "cisco.hardware.fan.sensor",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Fan",
+      "metric.name": "cisco.hardware.fan.sensor.operational.state",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.hardware.power.supply.sensor": [
+    {
+      "instance.metric": "yes",
+      "metric": "PowerSupply Sensor",
+      "metric.name": "cisco.hardware.power.supply.sensor",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "PowerSupply Sensor State",
+      "metric.name": "cisco.hardware.power.supply.sensor.operational.state",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.hardware.temperature.sensor": [
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Sensor",
+      "metric.name": "cisco.hardware.temperature.sensor",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Sensor State",
+      "metric.name": "cisco.hardware.temperature.sensor.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "TemperatureCelsius",
+      "metric.name": "cisco.hardware.temperature.sensor.reading.celsius",
+      "metric.type": "Count"
+    }
+  ]
+}

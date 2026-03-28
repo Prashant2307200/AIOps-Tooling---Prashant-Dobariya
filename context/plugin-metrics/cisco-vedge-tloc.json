@@ -1,0 +1,55 @@
+{
+  "cisco.vedge.tloc" : [
+    {
+      "metric" : "TLOC Local Color",
+      "metric.name" : "cisco.vedge.tloc",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "TLOC Latency",
+      "metric.name" : "cisco.vedge.tloc.latency.ms",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "TLOC Lost Percent",
+      "metric.name" : "cisco.vedge.tloc.lost.percent",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "TLOC Jitter",
+      "metric.name" : "cisco.vedge.tloc.jitter.ms",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "TLOC State",
+      "metric.name" : "cisco.vedge.tloc.state",
+      "metric.type" : "String",
+      "instance.metric": "yes",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "TLOC Interface Name",
+      "metric.name" : "cisco.vedge.tloc.interface.name",
+      "metric.type" : "String",
+      "instance.metric": "yes",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "TLOC Interface Description",
+      "metric.name" : "cisco.vedge.tloc.interface.description",
+      "metric.type" : "String",
+      "instance.metric": "yes",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "TLOC status",
+      "metric.name" : "status",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    }
+  ]
+}

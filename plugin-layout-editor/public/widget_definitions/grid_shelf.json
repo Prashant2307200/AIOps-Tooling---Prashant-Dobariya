@@ -1,0 +1,152 @@
+{
+  "signature": "Grid/Shelf",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000019997,
+      "visualization.name": "Shelf Summary",
+      "visualization.category": "Grid",
+      "visualization.type": "Shelf",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "netapp.ontap.cluster.shelf~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.shelf~model",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.shelf~disks",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.shelf~state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.shelf~serial.number",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "vlan",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "netapp.ontap.cluster.shelf",
+              "title": "uuid",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "netapp.ontap.cluster.shelf~name.last",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "netapp.ontap.cluster.shelf~model.last",
+              "title": "Model",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4
+            },
+            {
+              "name": "netapp.ontap.cluster.shelf~serial.number.last",
+              "title": "Serial Number",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 5,
+              "style": {}
+            },
+            {
+              "name": "netapp.ontap.cluster.shelf~state.last",
+              "title": "State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "netapp.ontap.cluster.shelf~disks.last",
+              "title": "Disk Count",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 7
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

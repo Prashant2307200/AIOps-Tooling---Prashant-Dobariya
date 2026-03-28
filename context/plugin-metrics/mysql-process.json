@@ -1,0 +1,54 @@
+{
+  "mysql.process": [
+    {
+      "metric": "MySQL Process User",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Process State",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Process Command",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.command",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Process DB",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.db",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MySQL Process Info",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.info",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MySQL Process",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MySQL Process Host",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MySQL Process Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "mysql.process.time.ms",
+      "metric.type": "Count"
+    }
+  ]
+}

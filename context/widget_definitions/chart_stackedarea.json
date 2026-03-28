@@ -1,0 +1,129 @@
+{
+  "signature": "Chart/StackedArea",
+  "count": 3,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000008106,
+      "visualization.name": "Response Time vs. Packet Lost",
+      "visualization.category": "Chart",
+      "visualization.type": "StackedArea",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ping.packet.lost.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ping.latency.ms",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000008119,
+      "visualization.name": "Response Time vs. Packet Lost",
+      "visualization.category": "Chart",
+      "visualization.type": "StackedArea",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ping.packet.lost.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ping.latency.ms",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000008088,
+      "visualization.name": "Response Time vs. Packet Lost",
+      "visualization.category": "Chart",
+      "visualization.type": "StackedArea",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "ping.packet.lost.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "ping.latency.ms",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    }
+  ]
+}

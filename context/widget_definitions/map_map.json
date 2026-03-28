@@ -1,0 +1,119 @@
+{
+  "signature": "Map/Map",
+  "count": 3,
+  "examples": [
+    {
+      "id": 10000000100032,
+      "container.type": "dashboard",
+      "visualization.name": "Traffic from Source to Destination Country",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Map",
+      "visualization.type": "Map",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "destination.country",
+            "source.country"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {},
+      "visualization.result.by": [
+        "destination.country",
+        "source.country"
+      ]
+    },
+    {
+      "id": 10000000100034,
+      "container.type": "dashboard",
+      "visualization.name": "Traffic by Source Country",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Map",
+      "visualization.type": "Map",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "source.country"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {},
+      "visualization.result.by": [
+        "source.country"
+      ]
+    },
+    {
+      "id": 10000000100035,
+      "container.type": "dashboard",
+      "visualization.name": "Traffic by Destination Country",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Map",
+      "visualization.type": "Map",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "destination.country"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {},
+      "visualization.result.by": [
+        "destination.country"
+      ]
+    }
+  ]
+}

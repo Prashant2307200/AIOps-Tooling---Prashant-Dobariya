@@ -1,0 +1,1777 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000004535,
+    "visualization.name": "CPU",
+    "visualization.description": "CPU",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.cpu.utilized.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.cpu.utilized.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "cpu"
+          },
+          "color.data.point": "elasticsearch.node.cpu.utilized.percent"
+        },
+        "header": {
+          "title": "CPU",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "elasticsearch.node.cpu.utilized.percent.last",
+              "type": "gauge"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004536,
+    "visualization.name": "Heap Memory",
+    "visualization.description": "Heap Memory",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.heap.committed.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.heap.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.heap.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.jvm.heap.committed.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.jvm.heap.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.jvm.heap.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "elasticsearch.node.jvm.heap.used.percent"
+        },
+        "header": {
+          "title": "Heap Memory",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": [
+            {
+              "label": "Used",
+              "value": "elasticsearch.node.jvm.heap.used.bytes.last"
+            },
+            {
+              "label": "Commited",
+              "value": "elasticsearch.node.jvm.heap.committed.bytes.last"
+            }
+          ]
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "elasticsearch.node.jvm.heap.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004537,
+    "visualization.name": "Non Heap Memory",
+    "visualization.description": "Non Heap Memory",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.non.heap.committed.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.non.heap.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.non.heap.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.jvm.non.heap.committed.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.jvm.non.heap.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.jvm.non.heap.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "elasticsearch.node.jvm.non.heap.used.percent"
+        },
+        "header": {
+          "title": "Non Heap Memory",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": [
+            {
+              "label": "Used",
+              "value": "elasticsearch.node.jvm.non.heap.used.bytes.last"
+            },
+            {
+              "label": "Commited",
+              "value": "elasticsearch.node.jvm.non.heap.committed.bytes.last"
+            }
+          ]
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "elasticsearch.node.jvm.non.heap.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004538,
+    "visualization.name": "Disk I/O",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.fs.io.read.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.fs.io.write.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.fs.io.read.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.fs.io.write.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Disk I/O",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Read",
+              "value": "elasticsearch.node.fs.io.read.bytes.last"
+            },
+            {
+              "label": "Write",
+              "value": "elasticsearch.node.fs.io.write.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "elasticsearch.node.fs.io.read.bytes.last"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004539,
+    "visualization.name": "Network I/O",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.transport.sent.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.transport.received.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.transport.sent.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.transport.received.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Network I/O",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Transmitted",
+              "value": "elasticsearch.node.transport.sent.bytes.last"
+            },
+            {
+              "label": "Received",
+              "value": "elasticsearch.node.transport.received.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "network"
+          },
+          "color.data.point": "elasticsearch.node.transport.sent.bytes.last"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004540,
+    "visualization.name": "Search Time",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.indices.search.queries.time.ms",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.indices.search.fetches.time.ms",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.indices.search.fetches.time.ms"
+          },
+          {
+            "type": "metric",
+            "data.point": "elasticsearch.node.indices.search.queries.time.ms"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Search Time",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Query Time",
+              "value": "elasticsearch.node.indices.search.queries.time.ms.last"
+            },
+            {
+              "label": "Fetch Time",
+              "value": "elasticsearch.node.indices.search.fetches.time.ms.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "search"
+          }
+        }
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004541,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Pie",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      },
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": []
+  },
+  {
+    "_type": "0",
+    "id": 10000000004542,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "monitor.uptime.percent.avg"
+        }
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004543,
+    "visualization.name": "CPU Utilization",
+    "visualization.description": "CPU Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.cpu.utilized.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004544,
+    "visualization.name": "Search Time",
+    "visualization.description": "Search Time",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.indices.search.queries.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.indices.search.fetches.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004545,
+    "visualization.name": "Segment Time",
+    "visualization.description": "Segment Time",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.indices.merges.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.indices.refreshes.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004546,
+    "visualization.name": "Indexing Time",
+    "visualization.description": "Indexing Time",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.indices.indexing.index.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.indices.indexing.delete.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004547,
+    "visualization.name": "Operation Keyspace Trend",
+    "visualization.description": "Elasticsearch Keyspace Trend",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.indices.get.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.indices.flushes.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.indices.warmers.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004548,
+    "visualization.name": "Heap Memory",
+    "visualization.description": "Heap memory usage",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.heap.committed.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.heap.free.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004549,
+    "visualization.name": "Non Heap Memory",
+    "visualization.description": "Non-heap memory usage",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.non.heap.committed.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.non.heap.free.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": { "chart": { "chart.legend": "yes", "chart.label": "no", "highchart.settings": {} } }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004550,
+    "visualization.name": "Garbage Collection Time",
+    "visualization.description": "JVM GC time",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.gc.old.collection.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.gc.young.collection.time.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004551,
+    "visualization.name": "Garbage Collection Count",
+    "visualization.description": "JVM GC count",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.gc.young.collections",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.gc.old.collections",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004552,
+    "visualization.name": "Buffer Space Used",
+    "visualization.description": "JVM buffer pools space used",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.buffer.pools.mapped.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.buffer.pools.direct.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004553,
+    "visualization.name": "Buffer Connection Count",
+    "visualization.description": "JVM buffer pools connection count",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.jvm.buffer.pools.mapped.buffers",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.jvm.buffer.pools.directs",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004554,
+    "visualization.name": "Disk I/O Count",
+    "visualization.description": "Disk I/O Count",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.fs.io.reads",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.fs.io.writes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004555,
+    "visualization.name": "Disk I/O Size",
+    "visualization.description": "Disk I/O Size",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.fs.io.read.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.fs.io.write.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004556,
+    "visualization.name": "Cache Details",
+    "visualization.description": "Elasticsearch node cache details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill_down.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.cache~capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.cache~evictions",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "title": "MONITOR",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.cache",
+            "title": "CACHE NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.cache~capacity.bytes.last",
+            "title": "TOTAL SIZE",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.cache~evictions.last",
+            "title": "EVICTIONS",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3,
+            "style": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004557,
+    "visualization.name": "Breaker Details",
+    "visualization.description": "Elasticsearch node breaker metrics",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill_down.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.breaker~used.size.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.breaker~limit.size.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.breaker~tripped",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "title": "MONITOR",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.breaker",
+            "title": "BREAKER NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.breaker~limit.size.bytes.last",
+            "title": "LIMIT SIZE",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.breaker~used.size.bytes.last",
+            "title": "USED SIZE",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.breaker~tripped.last",
+            "title": "TRIPPED",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4,
+            "style": {}
+          }
+        ]
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004559,
+    "visualization.name": "Transport I/O Volume",
+    "visualization.description": "Transport bytes sent and received",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.transport.sent.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.transport.received.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004558,
+    "visualization.name": "Transport I/O Packets",
+    "visualization.description": "Transport packets sent and received",
+    "visualization.timeline": { "relative.timeline": "today" },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": { "data.filter": {}, "result.filter": {} },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.transport.sent.packets",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "elasticsearch.node.transport.received.packets",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004560,
+    "visualization.name": "Thread Pool Details",
+    "visualization.description": "Elasticsearch node thread pool metrics",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {
+
+          },
+          "result.filter": {
+
+          },
+          "drill_down.filter": {
+
+          }
+        },
+        "data.points": [
+          {
+            "data.point": "elasticsearch.node.thread.pool~threads",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": [
+
+            ]
+          },
+          {
+            "data.point": "elasticsearch.node.thread.pool~queue.tasks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": [
+
+            ]
+          },
+          {
+            "data.point": "elasticsearch.node.thread.pool~active.tasks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": [
+
+            ]
+          },
+          {
+            "data.point": "elasticsearch.node.thread.pool~rejected.tasks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": [
+
+            ]
+          },
+          {
+            "data.point": "elasticsearch.node.thread.pool~max.threads",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": [
+
+            ]
+          },
+          {
+            "data.point": "elasticsearch.node.thread.pool~completed.tasks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": [
+
+            ]
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "title": "MONITOR",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "elasticsearch.node.thread.pool",
+            "title": "THREAD POOL NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {
+
+            }
+          },
+          {
+            "name": "elasticsearch.node.thread.pool~threads.last",
+            "title": "CONFIGURED THREADS",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2,
+            "style": {
+
+            }
+          },
+          {
+            "name": "elasticsearch.node.thread.pool~queue.tasks.last",
+            "title": "QUEUE",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3,
+            "style": {
+
+            }
+          },
+          {
+            "name": "elasticsearch.node.thread.pool~active.tasks.last",
+            "title": "ACTIVE",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4,
+            "style": {
+
+            }
+          },
+          {
+            "name": "elasticsearch.node.thread.pool~rejected.tasks.last",
+            "title": "REJECTED",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5,
+            "style": {
+
+            }
+          },
+          {
+            "name": "elasticsearch.node.thread.pool~max.threads.last",
+            "title": "LARGEST",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6,
+            "style": {
+            }
+          },
+          {
+            "name": "elasticsearch.node.thread.pool~completed.tasks.last",
+            "title": "COMPLETED TASKS",
+            "show": "yes",
+            "sortable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7,
+            "style": {
+            }
+          }
+        ]
+      }
+    }
+  }
+]

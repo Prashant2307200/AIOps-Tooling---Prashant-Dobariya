@@ -1,0 +1,1329 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "plugin-layout-editor",
+    "languages": ["JavaScript", "CSS", "HTML"],
+    "frameworks": ["Vite", "Tailwind CSS"],
+    "description": "Visual editor for designing plugin dashboard layouts with a 12-column grid system for AIOps monitoring plugins",
+    "analyzedAt": "2026-03-27T00:00:00.000Z",
+    "gitCommitHash": "none"
+  },
+  "nodes": [
+    {
+      "id": "file:index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "index.html",
+      "summary": "HTML entry point that loads the main.js module via script tag",
+      "tags": ["entry-point", "html"],
+      "sizeLines": 14
+    },
+    {
+      "id": "file:vite.config.js",
+      "type": "file",
+      "name": "vite.config.js",
+      "filePath": "vite.config.js",
+      "summary": "Vite build configuration with Tailwind CSS plugin",
+      "tags": ["config", "build"],
+      "sizeLines": 7
+    },
+    {
+      "id": "file:src/main.js",
+      "type": "file",
+      "name": "main.js",
+      "filePath": "src/main.js",
+      "summary": "App entry point: renders the full editor shell (sidebar, toolbar, tabs, grid, inspector, JSON panel, modal) and wires all event handlers. Manages app state including active layout, template, and selected widget.",
+      "tags": ["entry-point", "ui", "rendering", "event-handling"],
+      "sizeLines": 507
+    },
+    {
+      "id": "file:src/style.css",
+      "type": "file",
+      "name": "style.css",
+      "filePath": "src/style.css",
+      "summary": "Full UI styles: dark theme, editor shell layout, grid tiles, inspector panel, modal dialogs, and button variants",
+      "tags": ["styles", "css", "dark-theme"],
+      "sizeLines": 858
+    },
+    {
+      "id": "file:src/lib/state.js",
+      "type": "file",
+      "name": "state.js",
+      "filePath": "src/lib/state.js",
+      "summary": "Core state management: layout/template/widget CRUD operations, localStorage persistence, placement collision handling, and orphan cleanup",
+      "tags": ["state", "crud", "persistence", "localStorage"],
+      "sizeLines": 213
+    },
+    {
+      "id": "file:src/lib/validate.js",
+      "type": "file",
+      "name": "validate.js",
+      "filePath": "src/lib/validate.js",
+      "summary": "Grid validation: collision detection, placement constraints (ALLOWED_WIDTHS=[2,3,4,6,8,12]), and free slot finding algorithm",
+      "tags": ["validation", "grid", "collision-detection"],
+      "sizeLines": 87
+    },
+    {
+      "id": "file:src/lib/json-io.js",
+      "type": "file",
+      "name": "json-io.js",
+      "filePath": "src/lib/json-io.js",
+      "summary": "JSON import/export: deep-clone templates and widgets, remap IDs on import, sync ID counters",
+      "tags": ["io", "json", "import", "export"],
+      "sizeLines": 65
+    },
+    {
+      "id": "file:src/lib/widget-templates.js",
+      "type": "file",
+      "name": "widget-templates.js",
+      "filePath": "src/lib/widget-templates.js",
+      "summary": "16 widget factory functions (KPI gauge, charts, grids, TopN, etc.) and the WIDGET_CATALOG registry mapping type names to factories",
+      "tags": ["widgets", "factory", "catalog", "templates"],
+      "sizeLines": 295
+    },
+    {
+      "id": "file:src/lib/palette.js",
+      "type": "file",
+      "name": "palette.js",
+      "filePath": "src/lib/palette.js",
+      "summary": "Fetches widget definitions from /widget_definitions/ manifest for the palette/catalog UI",
+      "tags": ["palette", "fetch", "widget-definitions"],
+      "sizeLines": 22
+    },
+    {
+      "id": "file:src/lib/inspector.js",
+      "type": "file",
+      "name": "inspector.js",
+      "filePath": "src/lib/inspector.js",
+      "summary": "Tabbed property inspector UI (Placement, Properties, Data, Raw JSON) for editing selected widget configuration",
+      "tags": ["inspector", "ui", "property-editor", "tabs"],
+      "sizeLines": 461
+    },
+    {
+      "id": "file:src/lib/enums.js",
+      "type": "file",
+      "name": "enums.js",
+      "filePath": "src/lib/enums.js",
+      "summary": "Enum constants: aggregators, entity types, source types, categories, chart types, timeline presets, font sizes, etc.",
+      "tags": ["constants", "enums"],
+      "sizeLines": 42
+    },
+    {
+      "id": "file:src/lib/icons.js",
+      "type": "file",
+      "name": "icons.js",
+      "filePath": "src/lib/icons.js",
+      "summary": "Array of ~280 icon names for the gauge icon picker in the inspector",
+      "tags": ["icons", "constants"],
+      "sizeLines": 70
+    },
+    {
+      "id": "file:src/lib/util.js",
+      "type": "file",
+      "name": "util.js",
+      "filePath": "src/lib/util.js",
+      "summary": "Utility functions: deepClone wrapper using structuredClone and defaultStyle factory for widget styles",
+      "tags": ["utility", "helpers"],
+      "sizeLines": 12
+    },
+    {
+      "id": "file:scripts/validate-fixture.mjs",
+      "type": "file",
+      "name": "validate-fixture.mjs",
+      "filePath": "scripts/validate-fixture.mjs",
+      "summary": "Node script that validates an EKS-like fixture layout against the grid validation rules",
+      "tags": ["script", "validation", "testing", "node"],
+      "sizeLines": 113
+    },
+    {
+      "id": "file:scripts/gen-manifest.mjs",
+      "type": "file",
+      "name": "gen-manifest.mjs",
+      "filePath": "scripts/gen-manifest.mjs",
+      "summary": "Node script that generates _index.json manifest from widget_definitions/ directory",
+      "tags": ["script", "manifest", "build", "node"],
+      "sizeLines": 12
+    },
+    {
+      "id": "func:src/main.js:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "src/main.js",
+      "summary": "Master render function that builds the entire editor shell DOM: header, sidebar, toolbar, tab bar, grid canvas, inspector, and JSON panel",
+      "tags": ["rendering", "dom", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:wireHandlers",
+      "type": "function",
+      "name": "wireHandlers",
+      "filePath": "src/main.js",
+      "summary": "Attaches all event handlers to the rendered DOM elements for user interactions",
+      "tags": ["events", "handlers"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderSidebar",
+      "type": "function",
+      "name": "renderSidebar",
+      "filePath": "src/main.js",
+      "summary": "Renders the sidebar showing layout list and template tree navigation",
+      "tags": ["rendering", "sidebar", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderToolbar",
+      "type": "function",
+      "name": "renderToolbar",
+      "filePath": "src/main.js",
+      "summary": "Renders the top toolbar with action buttons (add widget, import/export, etc.)",
+      "tags": ["rendering", "toolbar", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderTabs",
+      "type": "function",
+      "name": "renderTabs",
+      "filePath": "src/main.js",
+      "summary": "Renders the tab bar for switching between child templates within a layout",
+      "tags": ["rendering", "tabs", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderGrid",
+      "type": "function",
+      "name": "renderGrid",
+      "filePath": "src/main.js",
+      "summary": "Renders the 12-column grid canvas with placed widget tiles and empty cells",
+      "tags": ["rendering", "grid", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderGridToolbar",
+      "type": "function",
+      "name": "renderGridToolbar",
+      "filePath": "src/main.js",
+      "summary": "Renders the toolbar above the grid with grid-specific actions",
+      "tags": ["rendering", "grid", "toolbar", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderJsonPanel",
+      "type": "function",
+      "name": "renderJsonPanel",
+      "filePath": "src/main.js",
+      "summary": "Renders the JSON preview panel showing the current layout data as formatted JSON",
+      "tags": ["rendering", "json", "preview", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:renderInspectorPanel",
+      "type": "function",
+      "name": "renderInspectorPanel",
+      "filePath": "src/main.js",
+      "summary": "Renders the inspector panel wrapper that delegates to inspector.js for widget property editing",
+      "tags": ["rendering", "inspector", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:addFromCatalog",
+      "type": "function",
+      "name": "addFromCatalog",
+      "filePath": "src/main.js",
+      "summary": "Opens the widget catalog modal and handles adding a selected widget preset to the current template",
+      "tags": ["widget", "catalog", "modal"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:openModal",
+      "type": "function",
+      "name": "openModal",
+      "filePath": "src/main.js",
+      "summary": "Opens a modal dialog with the given content",
+      "tags": ["modal", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/main.js:closeModal",
+      "type": "function",
+      "name": "closeModal",
+      "filePath": "src/main.js",
+      "summary": "Closes the currently open modal dialog",
+      "tags": ["modal", "ui"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:createLayout",
+      "type": "function",
+      "name": "createLayout",
+      "filePath": "src/lib/state.js",
+      "summary": "Creates a new layout object with a root template, empty widgets array, and initialized ID counters",
+      "tags": ["state", "crud", "layout"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:createEmptyStore",
+      "type": "function",
+      "name": "createEmptyStore",
+      "filePath": "src/lib/state.js",
+      "summary": "Creates an empty store object to hold all layouts",
+      "tags": ["state", "initialization"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:loadStore",
+      "type": "function",
+      "name": "loadStore",
+      "filePath": "src/lib/state.js",
+      "summary": "Loads the store from localStorage, returning the persisted layouts or an empty store",
+      "tags": ["state", "persistence", "localStorage"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:saveStore",
+      "type": "function",
+      "name": "saveStore",
+      "filePath": "src/lib/state.js",
+      "summary": "Persists the current store to localStorage",
+      "tags": ["state", "persistence", "localStorage"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:getRootTemplate",
+      "type": "function",
+      "name": "getRootTemplate",
+      "filePath": "src/lib/state.js",
+      "summary": "Returns the root template of a layout (the top-level dashboard view)",
+      "tags": ["state", "template", "query"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:getChildTemplates",
+      "type": "function",
+      "name": "getChildTemplates",
+      "filePath": "src/lib/state.js",
+      "summary": "Returns all child templates (tabs) under the root template of a layout",
+      "tags": ["state", "template", "query"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:addChildTemplate",
+      "type": "function",
+      "name": "addChildTemplate",
+      "filePath": "src/lib/state.js",
+      "summary": "Adds a new child template (tab) to a layout under the root template",
+      "tags": ["state", "template", "crud"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:deleteTemplate",
+      "type": "function",
+      "name": "deleteTemplate",
+      "filePath": "src/lib/state.js",
+      "summary": "Deletes a template and cleans up orphaned widget references",
+      "tags": ["state", "template", "crud", "cleanup"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:addWidgetToTemplate",
+      "type": "function",
+      "name": "addWidgetToTemplate",
+      "filePath": "src/lib/state.js",
+      "summary": "Adds a widget to a template, finding a free slot on the grid and creating the placement",
+      "tags": ["state", "widget", "crud", "placement"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:updatePlacement",
+      "type": "function",
+      "name": "updatePlacement",
+      "filePath": "src/lib/state.js",
+      "summary": "Updates a widget's placement (position, size) on the grid with collision checking",
+      "tags": ["state", "placement", "update"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:removePlacement",
+      "type": "function",
+      "name": "removePlacement",
+      "filePath": "src/lib/state.js",
+      "summary": "Removes a widget placement from a template and optionally removes the orphaned widget",
+      "tags": ["state", "placement", "delete"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:getWidgetById",
+      "type": "function",
+      "name": "getWidgetById",
+      "filePath": "src/lib/state.js",
+      "summary": "Looks up a widget by its ID in the layout's widgets array",
+      "tags": ["state", "widget", "query"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/state.js:compressTemplateRows",
+      "type": "function",
+      "name": "compressTemplateRows",
+      "filePath": "src/lib/state.js",
+      "summary": "Compresses template rows by removing empty gaps, shifting widgets upward",
+      "tags": ["state", "layout", "optimization"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/validate.js:validatePlacement",
+      "type": "function",
+      "name": "validatePlacement",
+      "filePath": "src/lib/validate.js",
+      "summary": "Validates a single widget placement against grid constraints (column bounds, allowed widths)",
+      "tags": ["validation", "placement", "constraints"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/validate.js:validateLayoutDoc",
+      "type": "function",
+      "name": "validateLayoutDoc",
+      "filePath": "src/lib/validate.js",
+      "summary": "Validates an entire layout document checking all placements, collisions, and structural integrity",
+      "tags": ["validation", "layout", "comprehensive"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/validate.js:findFreeSlot",
+      "type": "function",
+      "name": "findFreeSlot",
+      "filePath": "src/lib/validate.js",
+      "summary": "Finds the next available free slot on the grid that can fit a widget of given width and height",
+      "tags": ["validation", "grid", "slot-finding"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/validate.js:placementCollides",
+      "type": "function",
+      "name": "placementCollides",
+      "filePath": "src/lib/validate.js",
+      "summary": "Checks if a proposed placement collides with any existing placements on the grid",
+      "tags": ["validation", "collision", "grid"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/validate.js:rectsOverlap",
+      "type": "function",
+      "name": "rectsOverlap",
+      "filePath": "src/lib/validate.js",
+      "summary": "Tests whether two rectangles (x,y,w,h) overlap using axis-aligned bounding box check",
+      "tags": ["validation", "geometry", "collision"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/json-io.js:exportTemplatesArray",
+      "type": "function",
+      "name": "exportTemplatesArray",
+      "filePath": "src/lib/json-io.js",
+      "summary": "Exports the templates array from a layout as a deep-cloned standalone JSON structure",
+      "tags": ["io", "export", "templates"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/json-io.js:exportWidgetsArray",
+      "type": "function",
+      "name": "exportWidgetsArray",
+      "filePath": "src/lib/json-io.js",
+      "summary": "Exports the widgets array from a layout as a deep-cloned standalone JSON structure",
+      "tags": ["io", "export", "widgets"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/json-io.js:applyTemplatesAndWidgets",
+      "type": "function",
+      "name": "applyTemplatesAndWidgets",
+      "filePath": "src/lib/json-io.js",
+      "summary": "Imports templates and widgets into a layout, optionally remapping IDs to avoid conflicts",
+      "tags": ["io", "import", "templates", "widgets"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/json-io.js:remapLayoutIds",
+      "type": "function",
+      "name": "remapLayoutIds",
+      "filePath": "src/lib/json-io.js",
+      "summary": "Remaps all IDs in imported templates and widgets to avoid collisions with existing layout data",
+      "tags": ["io", "import", "id-remapping"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/widget-templates.js:createKpiGauge",
+      "type": "function",
+      "name": "createKpiGauge",
+      "filePath": "src/lib/widget-templates.js",
+      "summary": "Factory function that creates a KPI gauge widget with default configuration",
+      "tags": ["widget", "factory", "kpi", "gauge"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/widget-templates.js:createLineChart",
+      "type": "function",
+      "name": "createLineChart",
+      "filePath": "src/lib/widget-templates.js",
+      "summary": "Factory function that creates a line chart widget with default configuration",
+      "tags": ["widget", "factory", "chart", "line"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/widget-templates.js:createGrid",
+      "type": "function",
+      "name": "createGrid",
+      "filePath": "src/lib/widget-templates.js",
+      "summary": "Factory function that creates a data grid/table widget with default configuration",
+      "tags": ["widget", "factory", "grid", "table"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/widget-templates.js:WIDGET_CATALOG",
+      "type": "function",
+      "name": "WIDGET_CATALOG",
+      "filePath": "src/lib/widget-templates.js",
+      "summary": "Registry object mapping widget type names to their factory functions for the catalog modal",
+      "tags": ["widget", "catalog", "registry"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/palette.js:loadManifest",
+      "type": "function",
+      "name": "loadManifest",
+      "filePath": "src/lib/palette.js",
+      "summary": "Fetches the _index.json manifest listing available widget definition files",
+      "tags": ["palette", "fetch", "manifest"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/palette.js:loadPaletteExample",
+      "type": "function",
+      "name": "loadPaletteExample",
+      "filePath": "src/lib/palette.js",
+      "summary": "Fetches and parses a specific widget definition JSON file from the palette",
+      "tags": ["palette", "fetch", "widget-definition"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/inspector.js:renderInspector",
+      "type": "function",
+      "name": "renderInspector",
+      "filePath": "src/lib/inspector.js",
+      "summary": "Renders the full tabbed inspector panel (Placement, Properties, Data, Raw JSON) for the selected widget",
+      "tags": ["inspector", "rendering", "ui", "property-editor"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/util.js:deepClone",
+      "type": "function",
+      "name": "deepClone",
+      "filePath": "src/lib/util.js",
+      "summary": "Deep clone wrapper using structuredClone for creating independent copies of objects",
+      "tags": ["utility", "clone"],
+      "sizeLines": null
+    },
+    {
+      "id": "func:src/lib/util.js:defaultStyle",
+      "type": "function",
+      "name": "defaultStyle",
+      "filePath": "src/lib/util.js",
+      "summary": "Factory function that returns a default style configuration object for new widgets",
+      "tags": ["utility", "style", "factory"],
+      "sizeLines": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:index.html",
+      "target": "file:src/main.js",
+      "type": "imports",
+      "weight": 1.0,
+      "label": "script tag loads main.js module"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/lib/state.js",
+      "type": "imports",
+      "weight": 1.0,
+      "label": "imports STORAGE_KEY, createLayout, createEmptyStore, loadStore, saveStore, getRootTemplate, getChildTemplates, addChildTemplate, deleteTemplate, addWidgetToTemplate, updatePlacement, removePlacement, getWidgetById, compressTemplateRows"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/lib/validate.js",
+      "type": "imports",
+      "weight": 0.8,
+      "label": "imports findFreeSlot, validateLayoutDoc"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/lib/json-io.js",
+      "type": "imports",
+      "weight": 0.8,
+      "label": "imports exportTemplatesArray, exportWidgetsArray, applyTemplatesAndWidgets"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/lib/widget-templates.js",
+      "type": "imports",
+      "weight": 0.7,
+      "label": "imports WIDGET_CATALOG"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/lib/palette.js",
+      "type": "imports",
+      "weight": 0.6,
+      "label": "imports loadManifest, loadPaletteExample"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/lib/inspector.js",
+      "type": "imports",
+      "weight": 0.8,
+      "label": "imports renderInspector"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "file:src/style.css",
+      "type": "imports",
+      "weight": 0.5,
+      "label": "imports CSS styles"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "file:src/lib/util.js",
+      "type": "imports",
+      "weight": 0.7,
+      "label": "imports deepClone, defaultStyle"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "file:src/lib/validate.js",
+      "type": "imports",
+      "weight": 0.8,
+      "label": "imports findFreeSlot, placementCollides, validatePlacement"
+    },
+    {
+      "source": "file:src/lib/json-io.js",
+      "target": "file:src/lib/util.js",
+      "type": "imports",
+      "weight": 0.6,
+      "label": "imports deepClone"
+    },
+    {
+      "source": "file:src/lib/inspector.js",
+      "target": "file:src/lib/enums.js",
+      "type": "imports",
+      "weight": 0.7,
+      "label": "imports AGGREGATORS, ENTITY_TYPES, SOURCE_TYPES, TIMELINE_PRESETS, FONT_SIZES, YES_NO, SORT_ORDERS, GRANULARITY_UNITS"
+    },
+    {
+      "source": "file:src/lib/inspector.js",
+      "target": "file:src/lib/icons.js",
+      "type": "imports",
+      "weight": 0.5,
+      "label": "imports ICON_NAMES"
+    },
+    {
+      "source": "file:scripts/validate-fixture.mjs",
+      "target": "file:src/lib/validate.js",
+      "type": "imports",
+      "weight": 0.8,
+      "label": "imports validateLayoutDoc, ALLOWED_WIDTHS"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:render",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines render function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:wireHandlers",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines wireHandlers function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderSidebar",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderSidebar function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderToolbar",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderToolbar function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderTabs",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderTabs function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderGrid",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderGrid function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderGridToolbar",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderGridToolbar function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderJsonPanel",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderJsonPanel function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:renderInspectorPanel",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderInspectorPanel function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:addFromCatalog",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines addFromCatalog function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:openModal",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines openModal function"
+    },
+    {
+      "source": "file:src/main.js",
+      "target": "func:src/main.js:closeModal",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines closeModal function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:createLayout",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines createLayout function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:createEmptyStore",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines createEmptyStore function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:loadStore",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines loadStore function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:saveStore",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines saveStore function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:getRootTemplate",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines getRootTemplate function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:getChildTemplates",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines getChildTemplates function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:addChildTemplate",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines addChildTemplate function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:deleteTemplate",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines deleteTemplate function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:addWidgetToTemplate",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines addWidgetToTemplate function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:updatePlacement",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines updatePlacement function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:removePlacement",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines removePlacement function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:getWidgetById",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines getWidgetById function"
+    },
+    {
+      "source": "file:src/lib/state.js",
+      "target": "func:src/lib/state.js:compressTemplateRows",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines compressTemplateRows function"
+    },
+    {
+      "source": "file:src/lib/validate.js",
+      "target": "func:src/lib/validate.js:validatePlacement",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines validatePlacement function"
+    },
+    {
+      "source": "file:src/lib/validate.js",
+      "target": "func:src/lib/validate.js:validateLayoutDoc",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines validateLayoutDoc function"
+    },
+    {
+      "source": "file:src/lib/validate.js",
+      "target": "func:src/lib/validate.js:findFreeSlot",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines findFreeSlot function"
+    },
+    {
+      "source": "file:src/lib/validate.js",
+      "target": "func:src/lib/validate.js:placementCollides",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines placementCollides function"
+    },
+    {
+      "source": "file:src/lib/validate.js",
+      "target": "func:src/lib/validate.js:rectsOverlap",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines rectsOverlap function"
+    },
+    {
+      "source": "file:src/lib/json-io.js",
+      "target": "func:src/lib/json-io.js:exportTemplatesArray",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines exportTemplatesArray function"
+    },
+    {
+      "source": "file:src/lib/json-io.js",
+      "target": "func:src/lib/json-io.js:exportWidgetsArray",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines exportWidgetsArray function"
+    },
+    {
+      "source": "file:src/lib/json-io.js",
+      "target": "func:src/lib/json-io.js:applyTemplatesAndWidgets",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines applyTemplatesAndWidgets function"
+    },
+    {
+      "source": "file:src/lib/json-io.js",
+      "target": "func:src/lib/json-io.js:remapLayoutIds",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines remapLayoutIds function"
+    },
+    {
+      "source": "file:src/lib/widget-templates.js",
+      "target": "func:src/lib/widget-templates.js:createKpiGauge",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines createKpiGauge factory"
+    },
+    {
+      "source": "file:src/lib/widget-templates.js",
+      "target": "func:src/lib/widget-templates.js:createLineChart",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines createLineChart factory"
+    },
+    {
+      "source": "file:src/lib/widget-templates.js",
+      "target": "func:src/lib/widget-templates.js:createGrid",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines createGrid factory"
+    },
+    {
+      "source": "file:src/lib/widget-templates.js",
+      "target": "func:src/lib/widget-templates.js:WIDGET_CATALOG",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines WIDGET_CATALOG registry"
+    },
+    {
+      "source": "file:src/lib/palette.js",
+      "target": "func:src/lib/palette.js:loadManifest",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines loadManifest function"
+    },
+    {
+      "source": "file:src/lib/palette.js",
+      "target": "func:src/lib/palette.js:loadPaletteExample",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines loadPaletteExample function"
+    },
+    {
+      "source": "file:src/lib/inspector.js",
+      "target": "func:src/lib/inspector.js:renderInspector",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines renderInspector function"
+    },
+    {
+      "source": "file:src/lib/util.js",
+      "target": "func:src/lib/util.js:deepClone",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines deepClone function"
+    },
+    {
+      "source": "file:src/lib/util.js",
+      "target": "func:src/lib/util.js:defaultStyle",
+      "type": "contains",
+      "weight": 1.0,
+      "label": "defines defaultStyle function"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderSidebar",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderSidebar"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderToolbar",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderToolbar"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderTabs",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderTabs"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderGrid",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderGrid"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderGridToolbar",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderGridToolbar"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderJsonPanel",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderJsonPanel"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:renderInspectorPanel",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls renderInspectorPanel"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/main.js:wireHandlers",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "render calls wireHandlers after DOM is built"
+    },
+    {
+      "source": "func:src/main.js:renderInspectorPanel",
+      "target": "func:src/lib/inspector.js:renderInspector",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "delegates to inspector.js renderInspector"
+    },
+    {
+      "source": "func:src/main.js:addFromCatalog",
+      "target": "func:src/lib/state.js:addWidgetToTemplate",
+      "type": "calls",
+      "weight": 0.8,
+      "label": "adds widget from catalog to template"
+    },
+    {
+      "source": "func:src/main.js:addFromCatalog",
+      "target": "func:src/main.js:openModal",
+      "type": "calls",
+      "weight": 0.7,
+      "label": "opens catalog modal"
+    },
+    {
+      "source": "func:src/lib/state.js:addWidgetToTemplate",
+      "target": "func:src/lib/validate.js:findFreeSlot",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "finds free grid slot for new widget"
+    },
+    {
+      "source": "func:src/lib/state.js:updatePlacement",
+      "target": "func:src/lib/validate.js:placementCollides",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "checks for collisions before updating"
+    },
+    {
+      "source": "func:src/lib/state.js:updatePlacement",
+      "target": "func:src/lib/validate.js:validatePlacement",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "validates placement constraints"
+    },
+    {
+      "source": "func:src/lib/state.js:createLayout",
+      "target": "func:src/lib/util.js:deepClone",
+      "type": "calls",
+      "weight": 0.6,
+      "label": "clones default data structures"
+    },
+    {
+      "source": "func:src/lib/state.js:createLayout",
+      "target": "func:src/lib/util.js:defaultStyle",
+      "type": "calls",
+      "weight": 0.5,
+      "label": "creates default widget styles"
+    },
+    {
+      "source": "func:src/lib/validate.js:placementCollides",
+      "target": "func:src/lib/validate.js:rectsOverlap",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "uses rectsOverlap for AABB collision test"
+    },
+    {
+      "source": "func:src/lib/validate.js:validateLayoutDoc",
+      "target": "func:src/lib/validate.js:validatePlacement",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "validates each placement in the layout"
+    },
+    {
+      "source": "func:src/lib/validate.js:validateLayoutDoc",
+      "target": "func:src/lib/validate.js:placementCollides",
+      "type": "calls",
+      "weight": 0.9,
+      "label": "checks all placements for collisions"
+    },
+    {
+      "source": "func:src/lib/json-io.js:applyTemplatesAndWidgets",
+      "target": "func:src/lib/json-io.js:remapLayoutIds",
+      "type": "calls",
+      "weight": 0.8,
+      "label": "remaps IDs during import"
+    },
+    {
+      "source": "func:src/lib/json-io.js:exportTemplatesArray",
+      "target": "func:src/lib/util.js:deepClone",
+      "type": "calls",
+      "weight": 0.7,
+      "label": "deep clones templates for export"
+    },
+    {
+      "source": "func:src/lib/json-io.js:exportWidgetsArray",
+      "target": "func:src/lib/util.js:deepClone",
+      "type": "calls",
+      "weight": 0.7,
+      "label": "deep clones widgets for export"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/lib/state.js:loadStore",
+      "type": "calls",
+      "weight": 0.7,
+      "label": "loads store on initial render"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/lib/state.js:getRootTemplate",
+      "type": "calls",
+      "weight": 0.8,
+      "label": "gets root template for current layout"
+    },
+    {
+      "source": "func:src/main.js:render",
+      "target": "func:src/lib/state.js:getChildTemplates",
+      "type": "calls",
+      "weight": 0.8,
+      "label": "gets child templates for tab rendering"
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:entry-points",
+      "name": "Entry Points",
+      "description": "HTML entry and build configuration files that bootstrap the application",
+      "nodeIds": ["file:index.html", "file:vite.config.js"]
+    },
+    {
+      "id": "layer:ui",
+      "name": "UI Layer",
+      "description": "Main application rendering, event handling, and DOM manipulation",
+      "nodeIds": [
+        "file:src/main.js",
+        "file:src/style.css",
+        "func:src/main.js:render",
+        "func:src/main.js:wireHandlers",
+        "func:src/main.js:renderSidebar",
+        "func:src/main.js:renderToolbar",
+        "func:src/main.js:renderTabs",
+        "func:src/main.js:renderGrid",
+        "func:src/main.js:renderGridToolbar",
+        "func:src/main.js:renderJsonPanel",
+        "func:src/main.js:renderInspectorPanel",
+        "func:src/main.js:addFromCatalog",
+        "func:src/main.js:openModal",
+        "func:src/main.js:closeModal"
+      ]
+    },
+    {
+      "id": "layer:inspector",
+      "name": "Inspector",
+      "description": "Widget property editing UI with tabbed panels for placement, properties, data, and raw JSON",
+      "nodeIds": [
+        "file:src/lib/inspector.js",
+        "func:src/lib/inspector.js:renderInspector"
+      ]
+    },
+    {
+      "id": "layer:state-management",
+      "name": "State Management",
+      "description": "Core CRUD operations for layouts, templates, and widgets with localStorage persistence",
+      "nodeIds": [
+        "file:src/lib/state.js",
+        "func:src/lib/state.js:createLayout",
+        "func:src/lib/state.js:createEmptyStore",
+        "func:src/lib/state.js:loadStore",
+        "func:src/lib/state.js:saveStore",
+        "func:src/lib/state.js:getRootTemplate",
+        "func:src/lib/state.js:getChildTemplates",
+        "func:src/lib/state.js:addChildTemplate",
+        "func:src/lib/state.js:deleteTemplate",
+        "func:src/lib/state.js:addWidgetToTemplate",
+        "func:src/lib/state.js:updatePlacement",
+        "func:src/lib/state.js:removePlacement",
+        "func:src/lib/state.js:getWidgetById",
+        "func:src/lib/state.js:compressTemplateRows"
+      ]
+    },
+    {
+      "id": "layer:validation",
+      "name": "Validation",
+      "description": "Grid constraint enforcement, collision detection, and free slot finding",
+      "nodeIds": [
+        "file:src/lib/validate.js",
+        "func:src/lib/validate.js:validatePlacement",
+        "func:src/lib/validate.js:validateLayoutDoc",
+        "func:src/lib/validate.js:findFreeSlot",
+        "func:src/lib/validate.js:placementCollides",
+        "func:src/lib/validate.js:rectsOverlap"
+      ]
+    },
+    {
+      "id": "layer:data-io",
+      "name": "Data I/O",
+      "description": "JSON import/export and remote widget definition fetching",
+      "nodeIds": [
+        "file:src/lib/json-io.js",
+        "file:src/lib/palette.js",
+        "func:src/lib/json-io.js:exportTemplatesArray",
+        "func:src/lib/json-io.js:exportWidgetsArray",
+        "func:src/lib/json-io.js:applyTemplatesAndWidgets",
+        "func:src/lib/json-io.js:remapLayoutIds",
+        "func:src/lib/palette.js:loadManifest",
+        "func:src/lib/palette.js:loadPaletteExample"
+      ]
+    },
+    {
+      "id": "layer:widget-definitions",
+      "name": "Widget Definitions",
+      "description": "Factory functions for creating widget instances and the catalog registry",
+      "nodeIds": [
+        "file:src/lib/widget-templates.js",
+        "func:src/lib/widget-templates.js:createKpiGauge",
+        "func:src/lib/widget-templates.js:createLineChart",
+        "func:src/lib/widget-templates.js:createGrid",
+        "func:src/lib/widget-templates.js:WIDGET_CATALOG"
+      ]
+    },
+    {
+      "id": "layer:constants-utilities",
+      "name": "Constants & Utilities",
+      "description": "Shared enum constants, icon definitions, and utility functions",
+      "nodeIds": [
+        "file:src/lib/enums.js",
+        "file:src/lib/icons.js",
+        "file:src/lib/util.js",
+        "func:src/lib/util.js:deepClone",
+        "func:src/lib/util.js:defaultStyle"
+      ]
+    },
+    {
+      "id": "layer:build-scripts",
+      "name": "Build Scripts",
+      "description": "Node.js scripts for manifest generation and fixture validation",
+      "nodeIds": [
+        "file:scripts/validate-fixture.mjs",
+        "file:scripts/gen-manifest.mjs"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "HTML Entry Point",
+      "description": "The application starts at index.html, which loads the main.js module via a script tag. Vite handles bundling and hot module replacement during development.",
+      "nodeIds": ["file:index.html", "file:vite.config.js"]
+    },
+    {
+      "order": 2,
+      "title": "Application Bootstrap",
+      "description": "main.js bootstraps the app by loading the store from localStorage, creating a demo layout if empty, and calling render() to build the entire editor shell DOM.",
+      "nodeIds": ["file:src/main.js", "func:src/main.js:render"]
+    },
+    {
+      "order": 3,
+      "title": "Editor Shell Rendering",
+      "description": "render() composes the editor UI by calling sub-render functions: renderSidebar (layout navigation), renderToolbar (actions), renderTabs (template tabs), renderGrid (12-column canvas), renderInspectorPanel, and renderJsonPanel. wireHandlers attaches all event listeners.",
+      "nodeIds": [
+        "func:src/main.js:renderSidebar",
+        "func:src/main.js:renderToolbar",
+        "func:src/main.js:renderTabs",
+        "func:src/main.js:renderGrid",
+        "func:src/main.js:renderGridToolbar",
+        "func:src/main.js:renderInspectorPanel",
+        "func:src/main.js:renderJsonPanel",
+        "func:src/main.js:wireHandlers"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "State Management",
+      "description": "state.js manages all data: createLayout builds a layout with a root template, widgets array, and ID counters. loadStore/saveStore handle localStorage persistence. CRUD functions manage templates and widget placements.",
+      "nodeIds": [
+        "file:src/lib/state.js",
+        "func:src/lib/state.js:createLayout",
+        "func:src/lib/state.js:loadStore",
+        "func:src/lib/state.js:saveStore",
+        "func:src/lib/state.js:addWidgetToTemplate"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Grid Validation System",
+      "description": "validate.js enforces the 12-column grid constraints. ALLOWED_WIDTHS=[2,3,4,6,8,12] restricts widget sizes. findFreeSlot locates available positions. placementCollides and rectsOverlap prevent overlapping widgets.",
+      "nodeIds": [
+        "file:src/lib/validate.js",
+        "func:src/lib/validate.js:validatePlacement",
+        "func:src/lib/validate.js:findFreeSlot",
+        "func:src/lib/validate.js:placementCollides",
+        "func:src/lib/validate.js:rectsOverlap"
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Widget Catalog and Factories",
+      "description": "widget-templates.js provides 16 factory functions (createKpiGauge, createLineChart, createGrid, etc.). WIDGET_CATALOG maps type names to factories. The modal UI lets users pick presets or load from the JSON palette.",
+      "nodeIds": [
+        "file:src/lib/widget-templates.js",
+        "func:src/lib/widget-templates.js:WIDGET_CATALOG",
+        "func:src/lib/widget-templates.js:createKpiGauge",
+        "func:src/lib/widget-templates.js:createLineChart",
+        "func:src/lib/widget-templates.js:createGrid",
+        "func:src/main.js:addFromCatalog"
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Inspector Panel",
+      "description": "inspector.js renders a tabbed property editor for the selected widget. Four tabs: Placement (x,y,w,h), Properties (title, type-specific settings), Data (source configuration using enums), and Raw JSON (direct editing).",
+      "nodeIds": [
+        "file:src/lib/inspector.js",
+        "func:src/lib/inspector.js:renderInspector",
+        "file:src/lib/enums.js",
+        "file:src/lib/icons.js"
+      ]
+    },
+    {
+      "order": 8,
+      "title": "JSON Import/Export",
+      "description": "json-io.js handles serialization: exportTemplatesArray and exportWidgetsArray deep-clone data for export. applyTemplatesAndWidgets imports data with remapLayoutIds handling ID conflicts.",
+      "nodeIds": [
+        "file:src/lib/json-io.js",
+        "func:src/lib/json-io.js:exportTemplatesArray",
+        "func:src/lib/json-io.js:exportWidgetsArray",
+        "func:src/lib/json-io.js:applyTemplatesAndWidgets",
+        "func:src/lib/json-io.js:remapLayoutIds"
+      ]
+    },
+    {
+      "order": 9,
+      "title": "Build Pipeline Scripts",
+      "description": "gen-manifest.mjs generates _index.json from widget_definitions/ directory. validate-fixture.mjs tests an EKS fixture layout against the validation rules, useful for CI/CD validation.",
+      "nodeIds": [
+        "file:scripts/gen-manifest.mjs",
+        "file:scripts/validate-fixture.mjs"
+      ]
+    }
+  ]
+}

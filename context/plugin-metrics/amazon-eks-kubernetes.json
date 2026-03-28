@@ -1,0 +1,238 @@
+{
+
+  "aws.eks": [
+    {
+      "instance.metric": "no",
+      "metric": "Cluster CPU Percent",
+      "metric.name": "aws.eks.cluster.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Cluster Memory Percent",
+      "metric.name": "aws.eks.cluster.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Pods",
+      "metric.name": "aws.eks.kubernetes.pods",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Nodes",
+      "metric.name": "aws.eks.kubernetes.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Containers",
+      "metric.name": "aws.eks.kubernetes.containers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Namespaces",
+      "metric.name": "aws.eks.kubernetes.namespaces",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Failed Pods",
+      "metric.name": "aws.eks.kubernetes.failed.pods",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Running Pods",
+      "metric.name": "aws.eks.kubernetes.running.pods",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Pending Pods",
+      "metric.name": "aws.eks.kubernetes.pending.pods",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CrashLoopBackOff Pods",
+      "metric.name": "aws.eks.kubernetes.crashloopbackoff.pods",
+      "metric.type": "Count"
+    }
+  ],
+  "aws.eks.kubernetes.node": [
+    {
+      "instance.metric": "yes",
+      "metric": "Node",
+      "metric.name": "aws.eks.kubernetes.node",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node CPU Used Percent",
+      "metric.name": "aws.eks.kubernetes.node.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Memory Used Percent",
+      "metric.name": "aws.eks.kubernetes.node.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric.name": "aws.eks.kubernetes.node.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node OS",
+      "metric.name": "aws.eks.kubernetes.node.os",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Instance Type",
+      "metric.name": "aws.eks.kubernetes.node.instance.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Nodegroup",
+      "metric.name": "aws.eks.kubernetes.node.nodegroup",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Role",
+      "metric.name": "aws.eks.kubernetes.node.role",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Memory Capacity Bytes",
+      "metric.name": "aws.eks.kubernetes.node.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Memory Used Bytes",
+      "metric.name": "aws.eks.kubernetes.node.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node CPU Capacity Cores",
+      "metric.name": "aws.eks.kubernetes.node.cpu.capacity.cores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node CPU Used Cores",
+      "metric.name": "aws.eks.kubernetes.node.cpu.used.cores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Pods Total",
+      "metric.name": "aws.eks.kubernetes.node.pods",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Created At",
+      "metric.name": "aws.eks.kubernetes.node.creation.time",
+      "metric.type": "String"
+    }
+  ],
+  "aws.eks.kubernetes.pod": [
+    {
+      "instance.metric": "yes",
+      "metric": "Pod",
+      "metric.name": "aws.eks.kubernetes.pod",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod State",
+      "metric.name": "aws.eks.kubernetes.pod.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod IP",
+      "metric.name": "aws.eks.kubernetes.pod.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod Namespace",
+      "metric.name": "aws.eks.kubernetes.pod.namespace",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod Node",
+      "metric.name": "aws.eks.kubernetes.pod.node",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod Containers Total",
+      "metric.name": "aws.eks.kubernetes.pod.containers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod Restart Count",
+      "metric.name": "aws.eks.kubernetes.pod.restarts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod Ready",
+      "metric.name": "aws.eks.kubernetes.pod.ready",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Pod Created At",
+      "metric.name": "aws.eks.kubernetes.pod.creation.time",
+      "metric.type": "String"
+    }
+  ],
+  "aws.eks.kubernetes.container": [
+    {
+      "instance.metric": "yes",
+      "metric": "Container",
+      "metric.name": "aws.eks.kubernetes.container",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container State",
+      "metric.name": "aws.eks.kubernetes.container.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Image",
+      "metric.name": "aws.eks.kubernetes.container.image",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Container Pod IP",
+      "metric.name": "aws.eks.kubernetes.container.pod.ip",
+      "metric.type": "String"
+    }, 
+    {
+      "instance.metric": "yes",
+      "metric": "Container Created At",
+      "metric.name": "aws.eks.kubernetes.container.creation.time",
+      "metric.type": "String"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "prism.storage": [
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container",
+      "metric.name": "prism.storage.container",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container free bytes",
+      "metric.name": "prism.storage.container.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container used bytes",
+      "metric.name": "prism.storage.container.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container capacity bytes",
+      "metric.name": "prism.storage.container.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container write io ops",
+      "metric.name": "prism.storage.container.io.write.ops.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container read io ops",
+      "metric.name": "prism.storage.container.io.read.ops.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container io ops",
+      "metric.name": "prism.storage.container.io.ops.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container io latency ms",
+      "metric.name": "prism.storage.container.io.latency.ms",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container io bandwidth kbps",
+      "metric.name": "prism.storage.container.io.bytes.per.sec",
+      "metric.type": "Count",
+      "is.random":"yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container used percent",
+      "metric.name": "prism.storage.container.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container free percent",
+      "metric.name": "prism.storage.container.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container replication factor",
+      "metric.name": "prism.storage.container.replication.factor",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container container compression",
+      "metric.name": "prism.storage.container.compression",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container erasure encoding",
+      "metric.name": "prism.storage.container.erasure.encoding",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container disk deduplication",
+      "metric.name": "prism.storage.container.disk.deduplication",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage container cluster",
+      "metric.name": "prism.storage.container.cluster",
+      "metric.type": "String"
+    }
+  ],
+  "prism.storage.pool": [
+    {
+      "instance.metric": "no",
+      "metric": "prism storage pool",
+      "metric.name": "prism.storage.pool",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage pool capacity bytes",
+      "metric.name": "prism.storage.pool.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage pool cluster",
+      "metric.name": "prism.storage.pool.cluster",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism storage pool disks",
+      "metric.name": "prism.storage.pool.disks",
+      "metric.type": "String"
+    }
+  ],
+  "prism.volume.group": [
+    {
+      "instance.metric": "no",
+      "metric": "prism volume group",
+      "metric.name": "prism.volume.group",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism volume group capacity bytes",
+      "metric.name": "prism.volume.group.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "prism volume group disks",
+      "metric.name": "prism.volume.group.disks",
+      "metric.type": "String"
+    }
+  ]
+}

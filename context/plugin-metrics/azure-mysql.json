@@ -1,0 +1,300 @@
+{
+  "azure.mysql": [
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure MySQL Server ID",
+      "metric.name": "azure.mysql.server.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure MySQL Server FQDN",
+      "metric.name": "azure.mysql.server.fqdn",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Server",
+      "metric.name": "azure.mysql.server",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "azure mysql server resource group",
+      "metric.name": "azure.mysql.server.resource.group",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "cpu_percent",
+      "metric.name": "azure.mysql.server.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "storage_percent",
+      "metric.name": "azure.mysql.server.data.storage.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "memory_percent",
+      "metric.name": "azure.mysql.server.memory.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "active_connections",
+      "metric.name": "azure.mysql.server.active.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "backup_storage_used",
+      "metric.name": "azure.mysql.server.backup.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "io_consumption_percent",
+      "metric.name": "azure.mysql.server.io.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "yes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "network_bytes_ingress",
+      "metric.name": "azure.mysql.server.network.ingress.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "yes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "network_bytes_egress",
+      "metric.name": "azure.mysql.server.network.egress.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "yes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "replication_lag",
+      "metric.name": "azure.mysql.server.replication.lag.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "serverlog_storage_limit",
+      "metric.name": "azure.mysql.server.log.storage.capacity.bytes",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "serverlog_storage_percent",
+      "metric.name": "azure.mysql.server.log.storage.used.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "serverlog_storage_usage",
+      "metric.name": "azure.mysql.server.log.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "storage_limit",
+      "metric.name": "azure.mysql.server.data.storage.capacity.bytes",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "storage_used",
+      "metric.name": "azure.mysql.server.data.storage.used.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "total_connections",
+      "metric.name": "azure.mysql.total.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aborted_connections",
+      "metric.name": "azure.mysql.aborted.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "queries",
+      "metric.name": "azure.mysql.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_select",
+      "metric.name": "azure.mysql.select.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_update",
+      "metric.name": "azure.mysql.update.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_insert",
+      "metric.name": "azure.mysql.insert.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_delete",
+      "metric.name": "azure.mysql.delete.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "slow_queries",
+      "metric.name": "azure.mysql.slow.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_alter_table",
+      "metric.name": "azure.mysql.alter.table.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_create_table",
+      "metric.name": "azure.mysql.create.table.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Com_drop_table",
+      "metric.name": "azure.mysql.drop.table.queries",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replica_IO_Running",
+      "metric.name": "azure.mysql.replica.io.running",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replica_SQL_Running",
+      "metric.name": "azure.mysql.replica.sql.running",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HA_SQL_status",
+      "metric.name": "azure.mysql.ha.sql.status",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HA_replication_lag",
+      "metric.name": "azure.mysql.ha.replication.lag",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Innodb_row_lock_waits",
+      "metric.name": "azure.mysql.inno.db.rows.locks.waits",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Uptime",
+      "metric.name": "azure.mysql.uptime.seconds",
+      "metric.statistic": "Total",
+      "metric.unit": "Seconds"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "active_transactions",
+      "metric.name": "azure.mysql.active.transactions",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "lock_deadlocks",
+      "metric.name": "azure.mysql.lock.deadlocks",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "lock_timeouts",
+      "metric.name": "azure.mysql.lock.timeouts",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    }
+  ]
+}

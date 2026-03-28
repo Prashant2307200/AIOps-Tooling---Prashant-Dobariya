@@ -1,0 +1,463 @@
+{
+  "hyperv.cluster": [
+    {
+      "metric": "Hyperv Cluster Logical Processors",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.logical.processors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Disk Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Memory Installed Bytes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.memory.installed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Disk Used Percent",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Disk Free Percent",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.disk.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Nodes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Cpu Cores",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Memory Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Disk Capacity Bytes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Quorum Path",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.quorum.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Cluster Disk Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Connected Nodes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.connected.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster CPU Capacity Hz",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.cpu.capacity.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster CPU Used Hz",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.cpu.used.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster CPU Used Percent",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.cpu.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Disconnected Nodes",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.disconnected.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Running VMs",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.running.vms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster VMs",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.vms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster UUID",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.uuid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Cluster Version",
+      "instance.metric": "no",
+      "metric.name": "hyperv.cluster.version",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "hyperv.cluster.node": [
+    {
+      "metric": "Hyperv Cluster Node",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node State",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.state",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Logical Processors",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.logical.processors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Ip Address",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.ip.address",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Cpu Cores",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Memory Installed Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.memory.installed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Memory Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Virtual Machines",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Running Virtual Machines",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.running.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node CPU Capacity Hz",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.cpu.capacity.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node CPU Used Hz",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.cpu.used.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node CPU Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.cpu.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Disk Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Disk Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Disk used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Disk Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Power State",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.power.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Cluster Node Start Time",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.start.time",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Node Version",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Cluster Node Volumes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.volumes",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Cluster Node Caption",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.node.caption",
+      "metric.type": "String"
+    },
+    {
+      "metric": "System Tags",
+      "instance.metric": "yes",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ],
+  "hyperv.cluster.vm": [
+    {
+      "metric": "Hyperv Cluster Vm",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Power State",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.power.state",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Id",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Adapter Connected",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.adapter.connected",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Clustered",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.clustered",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Startup Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.startup.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Minimum Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.minimum.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Maximum Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.maximum.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Server",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.server",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Memory Demand Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.memory.demand.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Processor",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.processor",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Ip",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.ip",
+      "metric.type": "Count",
+      "is_random": "yes"
+    },
+    {
+      "metric": "hyperv cluster vm server ip",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.server.ip",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "System Tags",
+      "instance.metric": "yes",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "hyperv cluster vm cpu used percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.cpu.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv cluster vm memory capacity bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv cluster vm memory used bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv cluster vm memory used percent",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv cluster vm server name",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.server.name",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv cluster vm start time",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.start.time",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "hyperv cluster vm Status",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.status",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "hyperv cluster vm version",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.version",
+      "metric.type": "Count"
+    }
+  ],
+  "hyperv.cluster.vm.2008": [
+    {
+      "metric": "Hyperv Cluster Vm",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Power State",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.power.state",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Server",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.server",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Uptime Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Uptime",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.started.time",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Cluster Vm Memory Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.cluster.vm.memory.free.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

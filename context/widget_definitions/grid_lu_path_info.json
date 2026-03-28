@@ -1,0 +1,233 @@
+{
+  "signature": "Grid/LU Path Info",
+  "count": 1,
+  "examples": [
+    {
+      "id": 10000000004688,
+      "visualization.name": "LU Path Info",
+      "visualization.type": "LU Path Info",
+      "visualization.category": "Grid",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.properties": {
+        "grid": {
+          "view": "LU Path Info",
+          "style": {
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50,
+            "header.font.size": "medium"
+          },
+          "header": "yes",
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "disable": "yes",
+              "position": 2,
+              "sortable": "no",
+              "orderable": "no",
+              "resizable": "no",
+              "selectable": "no"
+            },
+            {
+              "name": "hitachi.storage.lun",
+              "show": "yes",
+              "title": "Id",
+              "disable": "yes",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~composite.id.last",
+              "show": "yes",
+              "title": "Composite Id",
+              "disable": "no",
+              "position": 1,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~device.id.last",
+              "show": "yes",
+              "title": "Device Id",
+              "disable": "no",
+              "position": 2,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~host.group.number.last",
+              "show": "yes",
+              "title": "Host Group Number",
+              "disable": "no",
+              "position": 3,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~host.mode.last",
+              "show": "yes",
+              "title": "Host Mode",
+              "disable": "no",
+              "position": 4,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~host.mode.options.last",
+              "show": "yes",
+              "title": "Host Mode Options",
+              "disable": "no",
+              "position": 5,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~host.reserve.aca.last",
+              "show": "yes",
+              "title": "Host Reserve Aca",
+              "disable": "no",
+              "position": 6,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~host.reserve.mainframe.last",
+              "show": "yes",
+              "title": "Host Reserve Mainframe",
+              "disable": "no",
+              "position": 7,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~host.reserve.pgr.key.last",
+              "show": "yes",
+              "title": "Host Reserve Pgr Key",
+              "disable": "no",
+              "position": 8,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~is.command.device.last",
+              "show": "yes",
+              "title": "Is Command Device",
+              "disable": "no",
+              "position": 9,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            },
+            {
+              "name": "hitachi.storage.lun~port.id.last",
+              "show": "yes",
+              "title": "Port Id",
+              "disable": "no",
+              "position": 10,
+              "sortable": "yes",
+              "orderable": "yes",
+              "resizable": "yes",
+              "selectable": "yes"
+            }
+          ],
+          "searchable": "yes",
+          "column.selection": "no"
+        }
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {}
+          },
+          "data.points": [
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~composite.id",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~device.id",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~host.group.number",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~host.mode",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~host.mode.options",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~host.reserve.aca",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~host.reserve.mainframe",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~host.reserve.pgr.key",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~is.command.device",
+              "entity.type": "monitor"
+            },
+            {
+              "entities": [],
+              "aggregator": "last",
+              "data.point": "hitachi.storage.lun~port.id",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

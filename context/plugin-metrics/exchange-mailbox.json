@@ -1,0 +1,92 @@
+{
+  "exchange.mailbox": [
+    {
+      "metric": "Exchange Mailbox",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Display Name",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.display.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Email Address",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.email.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Server",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.server",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Database",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.database",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Whitespace Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.whitespace.size.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Items",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.items",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Prohibit Send Quota Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.prohibit.send.quota.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Last Login",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.last.login",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Average Mail Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.average.mail.size.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.size.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Prohibit Send Or Receive Quota Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.prohibit.send.or.receive.quota.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Issue Warning Quota Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.issue.warning.quota.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

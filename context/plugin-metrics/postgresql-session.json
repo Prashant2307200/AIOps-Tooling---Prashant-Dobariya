@@ -1,0 +1,96 @@
+{
+  "postgresql": [
+    {
+      "metric": "Correlation Metrics",
+      "instance.metric": "no",
+      "metric.name": "correlation.metrics",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgres Held Locks",
+      "instance.metric": "no",
+      "metric.name": "postgres.held.locks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgres Wait Locks",
+      "instance.metric": "no",
+      "metric.name": "postgres.wait.locks",
+      "metric.type": "Count"
+    }
+  ],
+  "postgres.session.lock": [
+    {
+      "metric": "Postgres Session Lock Id",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.lock.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgres Session Lock Mode",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.lock.mode",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgres Session Lock Granted",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.lock.granted",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgres Session Lock Type",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.lock.type",
+      "metric.type": "String"
+    }
+  ],
+  "postgres.session.9": [
+    {
+      "metric": "Postgres Session Id",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgres Session Username",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.username",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgres Session Query",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.query",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgres Session Application",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.application",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgres Session State",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.state",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgres Session Remote Client",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.remote.client",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgres Session Start Time",
+      "instance.metric": "yes",
+      "metric.name": "postgres.session.start.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ]
+}

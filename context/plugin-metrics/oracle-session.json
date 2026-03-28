@@ -1,0 +1,299 @@
+{
+  "oracle.session": [
+    {
+      "metric": "Oracle Session Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Command",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.command",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Session Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Remote Client",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.remote.client",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Session User",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.user",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Session Query",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.query",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Session Application",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.application",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Session Duration Sec",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.duration.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Duration",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.duration",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Logon Time",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.logon.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Cpu Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.cpu.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Memory Sorts",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.memory.sorts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Disk Sorts",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.disk.sorts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Table Sorts",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.table.sorts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Physical Reads",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.physical.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Logical Reads",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.logical.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Commits",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.commits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Cursors",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.cursors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Machine Sessions",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.device.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Event",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.event",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session State",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Wait Time (ms)",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.wait.time.ms",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Oracle Session Events",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.events",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Buffer Cache Hit Ratio",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.buffer.cache.hit.ratio",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "oracle.blocked.session": [
+    {
+      "metric": "Oracle Blocked Session Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.blocked.session.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Blocked Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocked.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Blocking User",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocking.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Blocked Program",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocked.program",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Blocking Host",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocking.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Blocked Host",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocked.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Lock Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.lock.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Blocking Lock Mode",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocking.lock.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Blocked Lock Mode",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocked.lock.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Lock Id2",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.lock.id2",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Lock Id1",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.lock.id1",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Blocked User",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocked.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Session Blocking Program",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocking.program",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.waiting.session": [
+    {
+      "metric": "Oracle Waiting Session Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.waiting.session.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Blocking Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocking.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Serial Id",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.serial.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Wait Duration Sec",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.wait.duration.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Session Blocking User",
+      "instance.metric": "yes",
+      "metric.name": "oracle.session.blocking.user",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.user": [
+    {
+      "metric": "Oracle User",
+      "instance.metric": "yes",
+      "metric.name": "oracle.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle User Expiry Date",
+      "instance.metric": "yes",
+      "metric.name": "oracle.user.expiry.date",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle User Days To Expiry",
+      "instance.metric": "yes",
+      "metric.name": "oracle.user.days.to.expiry",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle User Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.user.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle User Profile",
+      "instance.metric": "yes",
+      "metric.name": "oracle.user.profile",
+      "metric.type": "String"
+    }
+  ]
+}

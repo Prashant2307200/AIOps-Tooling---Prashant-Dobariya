@@ -1,0 +1,90 @@
+{
+  "system.disk": [
+    {
+      "instance.metric": "yes",
+      "metric": "Disk",
+      "metric.name": "system.disk",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Read Ops Per Sec",
+      "metric.name": "system.disk.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Write Ops Per Sec",
+      "metric.name": "system.disk.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Ops Per Sec",
+      "metric.name": "system.disk.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Read Bytes Per Sec",
+      "metric.name": "system.disk.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Write Bytes Per Sec",
+      "metric.name": "system.disk.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Bytes Per Sec",
+      "metric.name": "system.disk.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Queue Length",
+      "metric.name": "system.disk.queue.length",
+      "metric.type": "Count"
+    }
+  ],
+  "system.disk.volume": [
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Volume",
+      "metric.name": "system.disk.volume",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Volume Free Bytes",
+      "metric.name": "system.disk.volume.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Volume Used Bytes",
+      "metric.name": "system.disk.volume.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Volume Capacity Bytes",
+      "metric.name": "system.disk.volume.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Volume Used Percent",
+      "metric.name": "system.disk.volume.used.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.counter": "yes",
+      "metric": "system disk volume mount path",
+      "metric.name": "system.disk.volume.mount.path",
+      "metric.type": "String"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "cisco.vedge.hardware.temperature.sensor" : [
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Sensor",
+      "metric.name": "cisco.vedge.hardware.temperature.sensor",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Celsius",
+      "metric.name": "cisco.vedge.hardware.temperature.sensor.celsius",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Sensor State",
+      "metric.name": "cisco.vedge.hardware.temperature.sensor.state",
+      "metric.type": "String"
+    }
+  ],
+  "cisco.vedge.hardware.voltage.sensor" : [
+    {
+      "instance.metric": "yes",
+      "metric": "Voltage Sensor",
+      "metric.name": "cisco.vedge.hardware.voltage.sensor",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Voltage Milli Volts",
+      "metric.name": "cisco.vedge.hardware.voltage.sensor.milli.volts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Voltage Sensor State",
+      "metric.name": "cisco.vedge.hardware.voltage.sensor.state",
+      "metric.type": "String"
+    }
+  ]
+}

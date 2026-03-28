@@ -1,0 +1,318 @@
+{
+  "windows.cluster.network": [
+    {
+      "instance.metric": "yes",
+      "metric": "Network",
+      "metric.name": "windows.cluster.network",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Unacknowledged Message Queue Length",
+      "metric.name": "windows.cluster.network.unacknowledged.message.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Normal Messages Per Sec",
+      "metric.name": "windows.cluster.network.normal.messages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Normal Message Queue Length",
+      "metric.name": "windows.cluster.network.normal.message.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Received Bytes Per Sec",
+      "metric.name": "windows.cluster.network.received.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Received Bytes",
+      "metric.name": "windows.cluster.network.received.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Sent Bytes",
+      "metric.name": "windows.cluster.network.sent.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Sent Messages Per Sec",
+      "metric.name": "windows.cluster.network.sent.messages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Reconnects",
+      "metric.name": "windows.cluster.network.reconnects",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Unacknowledged Messages Per Sec",
+      "metric.name": "windows.cluster.network.unacknowledged.messages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Urgent Messages Per Sec",
+      "metric.name": "windows.cluster.network.urgent.messages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Sent bytes Per Sec",
+      "metric.name": "windows.cluster.network.sent.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Received Messages",
+      "metric.name": "windows.cluster.network.received.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Sent Messages",
+      "metric.name": "windows.cluster.network.sent.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Urgent Message Queue Length",
+      "metric.name": "windows.cluster.network.urgent.message.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Received Messages Per Sec",
+      "metric.name": "windows.cluster.network.received.messages.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "windows.cluster.node": [
+    {
+      "instance.metric": "yes",
+      "metric": "Node",
+      "metric.name": "windows.cluster.node",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node State",
+      "metric.name": "windows.cluster.node.state",
+      "metric.type": "String"
+    }
+  ],
+  "windows.cluster.node.network": [
+    {
+      "instance.metric": "yes",
+      "metric": "Node Network State",
+      "metric.name": "windows.cluster.node.network.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Network Role",
+      "metric.name": "windows.cluster.node.network.role",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Network",
+      "metric.name": "windows.cluster.node.network",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Network Address",
+      "metric.name": "windows.cluster.node.network.address",
+      "metric.type": "String"
+    }
+  ],
+  "windows.cluster": [
+    {
+      "instance.metric": "no",
+      "metric": "Online Resource Groups",
+      "metric.name": "windows.cluster.online.resource.groups",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Offline Resource Groups",
+      "metric.name": "windows.cluster.offline.resource.groups",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Rhs Restarts",
+      "metric.name": "windows.cluster.rhs.restarts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Rhs Processes",
+      "metric.name": "windows.cluster.rhs.processes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "IP",
+      "metric.name": "windows.cluster.ip",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Online Resources",
+      "metric.name": "windows.cluster.online.resources",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sent Messages Per Sec",
+      "metric.name": "windows.cluster.sent.messages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Online Groups",
+      "metric.name": "windows.cluster.online.groups",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Networks",
+      "metric.name": "windows.cluster.networks",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Node",
+      "metric.name": "windows.cluster.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sent Messages",
+      "metric.name": "windows.cluster.sent.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Quorum Resource",
+      "metric.name": "windows.cluster.quorum.resource",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk Used Bytes",
+      "metric.name": "windows.cluster.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Offline Resources",
+      "metric.name": "windows.cluster.offline.resources",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Outstanding Messages",
+      "metric.name": "windows.cluster.outstanding.messages",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Quorum Type",
+      "metric.name": "windows.cluster.quorum.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Quorum Path",
+      "metric.name": "windows.cluster.quorum.path",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk Capacity Bytes",
+      "metric.name": "windows.cluster.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk Free Bytes",
+      "metric.name": "windows.cluster.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk Used Percent",
+      "metric.name": "windows.cluster.disk.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "windows.cluster.resource": [
+    {
+      "instance.metric": "yes",
+      "metric": "Resource",
+      "metric.name": "windows.cluster.resource",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Type Controls",
+      "metric.name": "windows.cluster.resource.type.controls",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Controls Per Sec",
+      "metric.name": "windows.cluster.resource.controls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Controls",
+      "metric.name": "windows.cluster.resource.controls",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Failures",
+      "metric.name": "windows.cluster.resource.failures",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Type Control Per Sec",
+      "metric.name": "windows.cluster.resource.type.controls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Failure Deadlocks",
+      "metric.name": "windows.cluster.resource.failure.deadlocks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Resource Failure Access Violations",
+      "metric.name": "windows.cluster.resource.failure.access.violations",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Online Resources",
+      "metric.name": "windows.cluster.resource.online.resources",
+      "metric.type": "Count"
+    }
+  ]
+}

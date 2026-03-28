@@ -1,0 +1,169 @@
+{
+  "signature": "Grid/Ethernet",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000020015,
+      "visualization.name": "Ethernet Port Summary",
+      "visualization.category": "Grid",
+      "visualization.type": "Ethernet",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "netapp.ontap.cluster.ethernet.port~name",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.ethernet.port~state",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.ethernet.port~node",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.ethernet.port~mac.address",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.ethernet.port~mtu.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "netapp.ontap.cluster.ethernet.port~throughput.bits.per.sec",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "view": "Ethernet",
+          "style": {
+            "header.font.size": "medium",
+            "css.classes": [
+              "stripped-grid"
+            ],
+            "row.height.px": 50
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "no",
+              "disable": "yes",
+              "resizable": "no",
+              "selectable": "no",
+              "orderable": "no",
+              "position": 1
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port",
+              "title": "uuid",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port~name.last",
+              "title": "Name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port~state.last",
+              "title": "State",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "type": "status",
+              "style": {}
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port~node.last",
+              "title": "Node ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 5
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port~mac.address.last",
+              "title": "MAC Address ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 6
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port~mtu.bytes.last",
+              "title": "MTU",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 7
+            },
+            {
+              "name": "netapp.ontap.cluster.ethernet.port~throughput.bits.per.sec.last",
+              "title": "AVG Throughput(MBPS)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "no",
+              "orderable": "yes",
+              "position": 8
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

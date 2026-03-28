@@ -1,0 +1,1263 @@
+{
+  "signature": "TopN/VerticalBar",
+  "count": 34,
+  "examples": [
+    {
+      "id": 10000000000138,
+      "visualization.name": "Http Request",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.elasticbeanstalk.application.2xx.requests",
+              "aggregator": "last",
+              "entity.type": "monitor"
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.3xx.requests",
+              "aggregator": "last",
+              "entity.type": "monitor"
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.4xx.requests",
+              "aggregator": "last",
+              "entity.type": "monitor"
+            },
+            {
+              "data.point": "aws.elasticbeanstalk.application.5xx.requests",
+              "aggregator": "last",
+              "entity.type": "monitor"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "yes",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.elasticbeanstalk.application.5xx.requests.last"
+          }
+        }
+      },
+      "granularity": {
+        "value": "1",
+        "unit": "h"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001448,
+      "visualization.name": "Top Queues by Transactions",
+      "visualization.description": "AzureStorage Top Queues By Transactions",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "azure.storage.queue.transactions",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "azure.storage.queue.transactions.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001449,
+      "visualization.name": "Top File Share by Quota Bytes",
+      "visualization.description": "AzureStorage Top File Share By Quota Bytes",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "azure.storage.fileshare~quota.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "azure.storage.fileshare~quota.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001450,
+      "visualization.name": "Top Blobs by Bytes",
+      "visualization.description": "AzureStorage Top Blobs By Bytes",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "azure.storage.blob~size.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "azure.storage.blob~size.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000001900,
+      "visualization.name": "Transport Mailbox Queue",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "exchange.edge.transport.role.retry.mailbox.delivery.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            },
+            {
+              "data.point": "exchange.edge.transport.role.unreachable.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            },
+            {
+              "data.point": "exchange.edge.transport.role.retry.non.smtp.delivery.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            },
+            {
+              "data.point": "exchange.edge.transport.role.active.mailbox.delivery.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            },
+            {
+              "data.point": "exchange.edge.transport.role.poison.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            },
+            {
+              "data.point": "exchange.edge.transport.role.submission.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            },
+            {
+              "data.point": "exchange.edge.transport.role.active.non.smtp.delivery.queue.length",
+              "aggregator": "avg",
+              "entity.type": "Group",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "exchange.edge.transport.role.retry.mailbox.delivery.queue.length.avg"
+          }
+        }
+      },
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000100028,
+      "container.type": "dashboard",
+      "visualization.name": "Destination AS by Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "flow",
+          "category": "flow",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "destination.aso"
+          ],
+          "data.points": [
+            {
+              "data.point": "volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            },
+            {
+              "data.point": "ingress.volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            },
+            {
+              "data.point": "egress.volume.bytes",
+              "aggregator": "sum",
+              "entity.type": "event.source",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "axis.titles": {
+            "x": "Destination ASO",
+            "y": "Sum Volume Bytes"
+          },
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "volume.bytes.sum"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "destination.aso"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004198,
+      "visualization.name": "Top Nodes by Memory Details",
+      "visualization.description": "Nodes By Memory Details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.node"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.node~memory.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.node~memory.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.node~memory.limit.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004199,
+      "visualization.name": "Top Nodes by CPU Details",
+      "visualization.description": "Nodes By CPU Details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.node"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.node~cpu.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.node~cpu.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.node~cpu.request.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004202,
+      "visualization.name": "Top Containers by Memory Details",
+      "visualization.description": "Container By Memory details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.container"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.container~memory.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.container~memory.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.container~memory.request.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004203,
+      "visualization.name": "Top Containers by CPU Details",
+      "visualization.description": "Containers By CPU details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.container"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.container~cpu.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.container~cpu.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.container~cpu.request.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004156,
+      "visualization.name": "Top Collections by Size",
+      "visualization.description": "Top Collections By Size",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "mongodb.collection"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "mongodb.collection~capacity.size.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "mongodb.collection~capacity.size.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004157,
+      "visualization.name": "Top Collections by Index Size",
+      "visualization.description": "Top Collections By Index Size",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "mongodb.collection"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "mongodb.collection~index.size.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "mongodb.collection~index.size.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004158,
+      "visualization.name": "Top Collections by Storage Size",
+      "visualization.description": "Top Collections By Storage Size",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "mongodb.collection"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "mongodb.collection~storage.size.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "mongodb.collection~storage.size.bytes.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000614,
+      "visualization.name": "Users Count by Activity Type",
+      "visualization.description": "OneDrive Users Count By Activity Type",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "onedrive.user.activity~events",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "onedrive.user.activity~events.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004740,
+      "visualization.name": "Top Nodes by Memory Details",
+      "visualization.description": "Nodes By Memory Details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.node"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.node~memory.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.node~memory.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.node~memory.limit.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004741,
+      "visualization.name": "Top Nodes by CPU Details",
+      "visualization.description": "Nodes By CPU Details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.node"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.node~cpu.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.node~cpu.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.node~cpu.request.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004744,
+      "visualization.name": "Top Containers by Memory Details",
+      "visualization.description": "Container By Memory details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.container"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.container~memory.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.container~memory.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.container~memory.request.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004745,
+      "visualization.name": "Top Containers by CPU Details",
+      "visualization.description": "Containers By CPU details",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "kubernetes.container"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "kubernetes.container~cpu.limit.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "kubernetes.container~cpu.request.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "kubernetes.container~cpu.request.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004526,
+      "visualization.name": "Oracle Processes Using MAX PGA",
+      "visualization.description": "Oracle Processes Using MAX PGA",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.result.by": [
+        "oracle.process"
+      ],
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "oracle.process~pga.used.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "oracle.process~pga.max.bytes",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "yes",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "oracle.process~pga.max.bytes.last"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002216,
+      "visualization.name": "Slow Running Queries",
+      "visualization.description": "Oracle Slow Running Queries",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "oracle.query~elapsed.seconds",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "10",
+            "order": "desc",
+            "column": "oracle.query~elapsed.seconds.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000004872,
+      "visualization.timeline.preference": "no",
+      "visualization.name": "Top Nodes by CPU Utilization",
+      "visualization.description": "Proxmox VE ClusterTop Nodes by CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "proxmox.ve.cluster.node"
+          ],
+          "data.points": [
+            {
+              "data.point": "proxmox.ve.cluster.node~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "proxmox.ve.cluster.node~cpu.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "proxmox.ve.cluster.node"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000004873,
+      "visualization.timeline.preference": "no",
+      "visualization.name": "Top Nodes by Memory Utilization",
+      "visualization.description": "Proxmox VE ClusterTop Nodes by Memory Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "proxmox.ve.cluster.node"
+          ],
+          "data.points": [
+            {
+              "data.point": "proxmox.ve.cluster.node~memory.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "proxmox.ve.cluster.node~memory.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "proxmox.ve.cluster.node"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000004874,
+      "visualization.timeline.preference": "no",
+      "visualization.name": "Top Nodes by Disk Utilization",
+      "visualization.description": "Proxmox VE ClusterTop Nodes by Disk Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "proxmox.ve.cluster.node"
+          ],
+          "data.points": [
+            {
+              "data.point": "proxmox.ve.cluster.node~disk.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "proxmox.ve.cluster.node~disk.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "proxmox.ve.cluster.node"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000004879,
+      "visualization.timeline.preference": "no",
+      "visualization.name": "Top VM by CPU Utilization",
+      "visualization.description": "Proxmox VE ClusterTop VM by CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "proxmox.ve.cluster.vm"
+          ],
+          "data.points": [
+            {
+              "data.point": "proxmox.ve.cluster.vm~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "proxmox.ve.cluster.vm~cpu.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "proxmox.ve.cluster.vm"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": 10000000004880,
+      "visualization.timeline.preference": "no",
+      "visualization.name": "Top VM by Memory Utilization",
+      "visualization.description": "Proxmox VE ClusterTop VM by Memory Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "VerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "proxmox.ve.cluster.vm"
+          ],
+          "data.points": [
+            {
+              "data.point": "proxmox.ve.cluster.vm~memory.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "data.label.enabled": "no",
+          "points.enabled": "no",
+          "point.size": 4,
+          "line.style": "solid",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "proxmox.ve.cluster.vm~memory.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "proxmox.ve.cluster.vm"
+      ],
+      "granularity": {
+        "value": 5,
+        "unit": "m"
+      }
+    }
+  ]
+}

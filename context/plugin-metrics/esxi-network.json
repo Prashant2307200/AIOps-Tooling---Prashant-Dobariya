@@ -1,0 +1,290 @@
+{
+  "esxi.network": [
+    {
+      "metric": "Esxi Network Interface",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface",
+      "metric.type": "String"
+    },
+    {
+      "metric": "status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Interface Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface In Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.in.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface Out Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.out.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface In Packets Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.in.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface Out Packets Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.out.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface In Dropped Packets",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.in.dropped.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface Out Dropped Packets",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.out.dropped.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface In Error Packets",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.in.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface Out Error Packets",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.out.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Network Interface Mac Address",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Interface Link Speed",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.link.speed.bytes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network Interface Duplex",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.duplex",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network Interface Driver",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.driver",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Interface Auto Negotiation",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.interface.auto.negotiation",
+      "metric.type": "String"
+    }
+  ],
+  "esxi.network.switch": [
+    {
+      "metric": "Esxi Network Switch",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Switch Teaming State",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch.teaming.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Switch Load Distribution",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch.load.distribution",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Switch Uplinks",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch.uplinks",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Switch unique Uplinks",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch.unique.uplinks",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Switch PortGroups",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch.port.groups",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Switch Type",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.switch.type",
+      "metric.type": "String"
+    }
+  ],
+  "esxi.network.port.group": [
+    {
+      "metric": "Esxi Network Port Group",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.port.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network port group active port",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.port.group.active.ports",
+      "metric.type": "Count",
+      "is.random":  "yes"
+    },
+    {
+      "metric": "Esxi Network Port Group Vlan ID",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.port.group.vlan.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Port Group Type",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.port.group.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Port Groups Vswitch",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.port.group.vswitch",
+      "metric.type": "String"
+    }
+  ],
+  "esxi.network.tcp.ip.stack": [
+    {
+      "metric": "Esxi Network TCP/IP stack",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.tcp.ip.stack",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network TCP/IP stack IPv4 Gateway",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.tcp.ip.stack.ipv4.gateway",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network TCP/IP stack IPv6 Gateway",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.tcp.ip.stack.ipv6.gateway",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network TCP/IP stack Preferred DNS",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.tcp.ip.stack.preferred.dns",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network TCP/IP stack Alternate DNS",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.tcp.ip.stack.alternate.dns",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "esxi.network.firewall": [
+    {
+      "metric": "Esxi Network Firewall",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.firewall",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Firewall Key",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.firewall.key",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Firewall Incoming Ports",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.firewall.incoming.ports",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network Firewall Outgoing Ports",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.firewall.outgoing.ports",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network Firewall Service",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.firewall.service",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Network Firewall Daemon Status",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.firewall.daemon.status",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+
+  "esxi.network.virtual.nic": [
+    {
+      "metric": "Esxi Network Virtual NIC",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.virtual.nic",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Virtual NIC Port Group",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.virtual.nic.port.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Virtual NIC TCP/IP Stack",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.virtual.nic.tcp.ip.stack",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Virtual NIC IPv4 Address",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.virtual.nic.ipv4.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Network Virtual NIC IPv6 Address",
+      "instance.metric": "yes",
+      "metric.name": "esxi.network.virtual.nic.ipv6.address",
+      "metric.type": "String"
+    }
+  ]
+}

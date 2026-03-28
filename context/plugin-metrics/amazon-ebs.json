@@ -1,0 +1,186 @@
+{
+  "aws.ebs.volume": [
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Creation time",
+      "metric.name": "aws.ebs.volume.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Creation Time Seconds",
+      "metric.name": "aws.ebs.volume.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Device",
+      "metric.name": "aws.ebs.volume.device",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Max Io Ops Per Sec ",
+      "metric.name": "aws.ebs.volume.max.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "EC2 Instance Id ",
+      "metric.name": "aws.ebs.volume.ec2.instance.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Attached Time",
+      "metric.name": "aws.ebs.volume.attached.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Type ",
+      "metric.name": "aws.ebs.volume.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume",
+      "metric.name": "aws.ebs.volume",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "State",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Snapshot id",
+      "metric.name": "aws.ebs.volume.snapshot.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Region",
+      "metric.name": "aws.ebs.volume.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Attached Time Sec",
+      "metric.name": "aws.ebs.volume.attached.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Attachment Status",
+      "metric.name": "aws.ebs.volume.attachment.status",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Volume Size Bytes",
+      "metric.name": "aws.ebs.volume.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeReadBytes",
+      "metric.name": "aws.ebs.volume.read.bytes.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeWriteBytes",
+      "metric.name": "aws.ebs.volume.write.bytes.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeReadOps",
+      "metric.name": "aws.ebs.volume.read.ops.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeWriteOps",
+      "metric.name": "aws.ebs.volume.write.ops.per.sec",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeIdleTime",
+      "metric.name": "aws.ebs.volume.idle.time.percent",
+      "metric.statistic": "Sum",
+      "metric.unit": "Seconds"
+    },
+    {
+      "metric": "VolumeQueueLength",
+      "metric.name": "aws.ebs.volume.queue.length",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeTotalReadTime",
+      "metric.name": "aws.ebs.volume.avg.read.latency.ms",
+      "metric.statistic": "Sum",
+      "metric.unit": "Seconds"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeTotalWriteTime",
+      "metric.name": "aws.ebs.volume.avg.write.latency.ms",
+      "metric.statistic": "Sum",
+      "metric.unit": "Seconds"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeThroughputPercentage",
+      "metric.name": "aws.ebs.volume.throughput.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VolumeConsumedReadWriteOps",
+      "metric.name": "aws.ebs.volume.consumed.read.write.operations",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "BurstBalance",
+      "metric.name": "aws.ebs.volume.burst.balance.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    }
+  ]
+}

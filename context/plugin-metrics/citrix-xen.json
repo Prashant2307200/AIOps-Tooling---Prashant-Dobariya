@@ -1,0 +1,180 @@
+{
+  "citrix.xen": [
+    {
+      "metric": "Citrix Xen Disk Capacity Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Disk Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Disk Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Disk Used Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Disk Free Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.disk.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Running Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.running.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Suspended Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.suspended.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Halted Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.halted.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Paused Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.paused.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Api Memory Allocated Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.api.memory.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Memory Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Load Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.load.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Memory Installed Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.memory.installed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Api Memory Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.api.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Api Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.api.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Api Memory Live Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.api.memory.live.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Network In Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.network.in.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Network Out Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.network.out.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Network Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.network.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen CPU cores",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Is Master",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.is.master",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Pool IP",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.pool.ip",
+      "metric.type": "String"
+    }
+  ],
+  "citrix.xen.vm": [
+    {
+      "metric": "Citrix Xen Vm",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.vm",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Vm Power State",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.vm.power.state",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Vm Ip",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.vm.ip",
+      "metric.type": "Count"
+    }
+  ]
+}

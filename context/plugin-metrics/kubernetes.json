@@ -1,0 +1,22 @@
+{
+  "kubernetes": [
+    {
+      "metric": " Kubernetes Client Version",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.client.git.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Server Version",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.server.git.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Active Master Node",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.active.master.node",
+      "metric.type": "String"
+    }
+  ]
+}

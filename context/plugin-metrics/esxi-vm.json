@@ -1,0 +1,345 @@
+{
+  "esxi.vm": [
+    {
+      "metric": "Esxi Vm",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Ip",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.ip",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Cpu Max Usage Hz",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.cpu.max.usage.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Connection State",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.connection.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Path",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.path",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Guest Os",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.guest.os",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Power State",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.power.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Virtual Processors",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.virtual.processors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Virtual Disk Volumes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.virtual.disk.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Virtual Interfaces",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.virtual.interfaces",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "esxi.vm.tool",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.tool",
+      "metric.type": "Boolean"
+    },
+    {
+      "metric": "Esxi Vm Started Time",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Started Time Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Active Write Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.active.write.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Swap Out Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.swap.out.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Cpu Ready Seconds",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.cpu.ready.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Cpu Percent",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Active Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.active.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Cpu Wait Seconds",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.cpu.wait.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Granted Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.granted.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Balloon Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.balloon.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Swap Out Memory Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.swap.out.memory.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Overhead Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.overhead.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Cpu Usage Hz",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.cpu.usage.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Swap In Memory Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.swap.in.memory.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Consumed Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.consumed.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Swap In Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.swap.in.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Shared Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.shared.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Avg Write Latency Ms",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.avg.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Read Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Read Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Pending Reads",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.pending.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Write Ops Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Pending Writes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.pending.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Disk Io Avg Read Latency Ms",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.avg.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Network In Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.network.in.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Network Out Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.network.out.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Network Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.network.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm Guest Host",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.guest.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm disk capacity bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm disk free bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm disk io aborted commands",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.aborted.commands",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm disk io write.bytes per sec",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm disk used bytes",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Esxi Vm disk used percent",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm Network In Errors",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.network.in.errors",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Vm Network Out Errors",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.network.out.errors",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Vm Tools Version Status",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.tools.version.status",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Vm Snapshot Present",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.snapshot.present",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Vm Snapshot Age Seconds",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.snapshot.age.seconds",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Esxi Vm Started date",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.started.date",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Esxi Vm tool installation status",
+      "instance.metric": "yes",
+      "metric.name": "esxi.vm.tool.installation.status",
+      "metric.type": "String"
+    }
+  ]
+}

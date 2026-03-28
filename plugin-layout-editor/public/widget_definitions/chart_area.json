@@ -1,0 +1,881 @@
+{
+  "signature": "Chart/Area",
+  "count": 142,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000000057,
+      "visualization.name": "Request",
+      "visualization.description": "Cloudfront Request Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000058,
+      "visualization.name": "Bytes Uploaded",
+      "visualization.description": "Cloudfront Bytes Uploaded Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.uploaded.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000059,
+      "visualization.name": "Bytes Downloaded",
+      "visualization.description": "Cloudfront Bytes Downloaded Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.downloaded.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000060,
+      "visualization.name": "Total Error Rate",
+      "visualization.description": "Cloudfront Total Error Rate Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.error.ratio.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000061,
+      "visualization.name": "4XX Error Rates",
+      "visualization.description": "Cloudfront 4XX Error Rates",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.4xx.error.ratio.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000062,
+      "visualization.name": "5XX Error Rates",
+      "visualization.description": "Cloudfront 5XX Error Rates",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.cloudfront.5xx.error.ratio.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000071,
+      "visualization.name": "CPU Utilization",
+      "visualization.description": "DocumentDB CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.cpu.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000072,
+      "visualization.name": "Buffer Cache Hit Ratio",
+      "visualization.description": "DocumentDB Buffer Cache Hit Ratio",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.buffer.cache.hit.ratio.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000073,
+      "visualization.name": "Volume Used",
+      "visualization.description": "DocumentDB Volume Used",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.volume.used.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000074,
+      "visualization.name": "Database Connection",
+      "visualization.description": "DocumentDB Database Connection",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.database.connections",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000075,
+      "visualization.name": "Free Memory",
+      "visualization.description": "DocumentDB Free Memory",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.memory.free.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000076,
+      "visualization.name": "Free Local Storage",
+      "visualization.description": "DocumentDB Free Local Storage Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.local.storage.free.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000082,
+      "visualization.name": "Swap Usage",
+      "visualization.description": "DocumentDB Swap Usage",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.swap.used.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000083,
+      "visualization.name": "DB Instance Replica Lag",
+      "visualization.description": "DocumentDB DB Instance Replica Lag",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.instance.replica.lag.ms",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000084,
+      "visualization.name": "Disk Queue Depth",
+      "visualization.description": "DocumentDB Disk Queue Depth",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.documentdb.disk.queue.depth",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000099,
+      "visualization.name": "Table Size",
+      "visualization.description": "DynamoDB Table Size Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.table.size.bytes",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000100,
+      "visualization.name": "User Errors",
+      "visualization.description": "DynamoDB User Errors Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.user.errors",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000101,
+      "visualization.name": "Throttled Read",
+      "visualization.description": "DynamoDB Throttled Read",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.read.throttled.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000102,
+      "visualization.name": "Throttled Write",
+      "visualization.description": "DynamoDB Throttled Write",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.dynamodb.write.throttled.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000112,
+      "visualization.name": "Queue Length",
+      "visualization.description": "EBS Queue Length Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.ebs.volume.queue.length",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000113,
+      "visualization.name": "Throughput",
+      "visualization.description": "EBS Throughput Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.ebs.volume.throughput.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000114,
+      "visualization.name": "Idle Time",
+      "visualization.description": "EBS Idle Time",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.ebs.volume.idle.time.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000115,
+      "visualization.name": "Burst Balance",
+      "visualization.description": "EBS Burst Balance Chart",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.ebs.volume.burst.balance.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000116,
+      "visualization.name": "Consumed Operations",
+      "visualization.description": "EBS Consumed Operations",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.ebs.volume.consumed.read.write.operations",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000000162,
+      "visualization.name": "CPU Utilization",
+      "visualization.description": "RDS CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "Area",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.rds.cpu.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "kubernetes.container": [
+    {
+      "metric": " Kubernetes Container",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Container Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Container Node Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.node.name",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Image",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.image",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Container Status",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.status",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.creation.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Pod Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.pod.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Container Restarts",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.restarts",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Ports",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.ports",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Volume Mounts",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.volume.mounts",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container CPU Limit Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.cpu.limit.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container CPU Request Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.cpu.request.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Memory Limit Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.memory.limit.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Memory Request Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.memory.request.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container CPU Percent",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.cpu.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Container Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.container.memory.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

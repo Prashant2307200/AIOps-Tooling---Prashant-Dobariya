@@ -1,0 +1,39 @@
+{
+  "system.service": [
+    {
+      "instance.metric": "yes",
+      "metric": "System Service Display Name",
+      "metric.name": "system.service.display.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Service",
+      "metric.name": "system.service"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Service Description",
+      "metric.name": "system.service.description",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Service State",
+      "metric.name": "system.service.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Service Startup Type",
+      "metric.name": "system.service.startup.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ]
+}

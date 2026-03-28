@@ -1,0 +1,86 @@
+{
+  "sap.hana.blocked.transaction": [
+    {
+      "metric": "Sap Hana Blocked Transaction Id",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocked.transaction.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Blocking Transaction",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocking.transaction",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Blocked Time",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocked.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Blocked Schema",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocked.schema",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Blocked Object Name",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocked.object.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Blocking Lock Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocking.lock.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Blocking Lock Mode",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocking.lock.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Blocked Query",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.blocked.query",
+      "metric.type": "String"
+    }
+  ],
+  "sap.hana.transaction": [
+    {
+      "metric": "Sap Hana Active Transactions",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.active.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Inactive Transactions",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.inactive.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Idle Transactions",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.idle.transactions",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sap Hana Blocked Transactions",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.blocked.transactions",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Correlation Metrics",
+      "instance.metric": "no",
+      "metric.name": "correlation.metrics",
+      "metric.type": "Count"
+    }
+  ]
+}

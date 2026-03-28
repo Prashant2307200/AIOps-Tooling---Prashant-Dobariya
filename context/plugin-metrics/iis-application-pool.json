@@ -1,0 +1,54 @@
+{
+  "iis.app.pool": [
+    {
+      "metric": "Iis App Pool",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Iis App Pool State",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Iis App Pool Worker Processes",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.worker.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Pool Recent Worker Process Failures",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.recent.worker.process.failures",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Pool Process Shutdown Failures",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.process.shutdown.failures",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Pool Worker Process Failures",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.worker.process.failures",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis App Pool Cpu Percent",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.cpu.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Iis App Pool Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "iis.app.pool.memory.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

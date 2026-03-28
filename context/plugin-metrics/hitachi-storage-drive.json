@@ -1,0 +1,190 @@
+{
+  "hitachi.storage.clpr": [
+    {
+      "instance.metric": "yes",
+      "metric": "CLPR",
+      "metric.name": "hitachi.storage.clpr",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Cache Memory Capacity Bytes",
+      "metric.name": "hitachi.storage.clpr.cache.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Cache Memory Used Bytes",
+      "metric.name": "hitachi.storage.clpr.cache.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Cache Utilized Percent",
+      "metric.name": "hitachi.storage.clpr.cache.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CLPR Name",
+      "metric.name": "hitachi.storage.clpr.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Side Files Capacity Bytes",
+      "metric.name": "hitachi.storage.clpr.side.files.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Side Files Utilized Percent",
+      "metric.name": "hitachi.storage.clpr.side.files.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write Pending Bytes",
+      "metric.name": "hitachi.storage.clpr.write.pending.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write Pending Percent",
+      "metric.name": "hitachi.storage.clpr.write.pending.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "hitachi.storage.drive": [
+    {
+      "instance.metric": "yes",
+      "metric": "Drive",
+      "metric.name": "hitachi.storage.drive",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Capacity Bytes",
+      "metric.name": "hitachi.storage.drive.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Location ID",
+      "metric.name": "hitachi.storage.drive.location.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Status",
+      "metric.name": "hitachi.storage.drive.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Type",
+      "metric.name": "hitachi.storage.drive.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Type Name",
+      "metric.name": "hitachi.storage.drive.type.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Usage Type",
+      "metric.name": "hitachi.storage.drive.usage.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Parity Group ID",
+      "metric.name": "hitachi.storage.drive.parity.group.id",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Speed RPM",
+      "metric.name": "hitachi.storage.drive.speed.rpm",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "hitachi.storage": [
+    {
+      "instance.metric": "yes",
+      "metric": "Total Drives",
+      "metric.name": "hitachi.storage.drives",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System CTL1 IP",
+      "metric.name": "hitachi.storage.system.controller1.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System CTL2 IP",
+      "metric.name": "hitachi.storage.system.controller2.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System DKC Micro Version",
+      "metric.name": "hitachi.storage.system.dkc.micro.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System LAN Connection Protocol",
+      "metric.name": "hitachi.storage.system.lan.protocol",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Model",
+      "metric.name": "hitachi.storage.system.model",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System RMI Port",
+      "metric.name": "hitachi.storage.system.rmi.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Secure",
+      "metric.name": "hitachi.storage.system.secure.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Serial Number",
+      "metric.name": "hitachi.storage.system.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Target CTL",
+      "metric.name": "hitachi.storage.system.target.controller.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Uses SVP",
+      "metric.name": "hitachi.storage.system.svp.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Web Server HTTPS Port",
+      "metric.name": "hitachi.storage.system.web.server.https.port",
+      "metric.type": "Count"
+    }
+  ]
+}

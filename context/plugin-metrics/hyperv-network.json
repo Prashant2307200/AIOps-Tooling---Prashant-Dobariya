@@ -1,0 +1,119 @@
+{
+  "hyperv.network.interface": [
+    {
+      "metric": "Hyperv Network Interface",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.interface",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Network Interface In Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.interface.in.bytes.per.sec",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Network Interface Out Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.interface.out.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Network Interface Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.interface.bytes.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "hyperv.virtual.network.interface": [
+    {
+      "metric": "Hyperv Virtual Network Interface",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Virtual Network Interface Packets Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Network Interface Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Network In packets Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface.in.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Network Out packets Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface.out.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Network In Interface Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface.in.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Virtual Network Out Interface Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.virtual.network.interface.out.bytes.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "hyperv.network.virtual.switch": [
+    {
+      "metric": "Hyperv Network Virtual Switch",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.virtual.switch",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Network Virtual Switch Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.virtual.switch.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Hyperv Network Virtual Switch Packets Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.virtual.switch.packets.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+
+  "hyperv.network.adapter": [
+    {
+      "metric": "Hyperv Network Adapter",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.adapter",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Network Adapter MAC Address",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.adapter.mac.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Network Adapter Description",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.adapter.description",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Hyperv Network Adapter driver",
+      "instance.metric": "yes",
+      "metric.name": "hyperv.network.adapter.driver",
+      "metric.type": "String"
+    }
+  ]
+}

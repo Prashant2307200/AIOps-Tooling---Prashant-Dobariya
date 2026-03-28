@@ -1,0 +1,40 @@
+{
+  "solaris.network.interface": [
+    {
+      "instance.metric": "yes",
+      "metric": "System Network Interface",
+      "metric.name": "system.network.interface",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface In Packets Rate",
+      "metric.name": "system.network.interface.in.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Out Packets Rate",
+      "metric.name": "system.network.interface.out.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Packets Rate",
+      "metric.name": "system.network.interface.packets.rate",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Error Packets",
+      "metric.name": "interface.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Packet Loss",
+      "metric.name": "system.network.interface.packet.loss.percent",
+      "metric.type": "Count"
+    }
+  ]
+}

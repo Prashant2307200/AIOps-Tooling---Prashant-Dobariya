@@ -1,0 +1,400 @@
+{
+  "mssql.plugin": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Version",
+      "instance.metric": "no",
+      "metric.name": "mssql.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "mssql.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Buffer Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "mssql.buffer.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Lazy Writes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.lazy.writes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Free List Stalls Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.free.list.stalls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Active Transactions",
+      "instance.metric": "no",
+      "metric.name": "mssql.active.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Transactions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.transactions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Log Growths",
+      "instance.metric": "no",
+      "metric.name": "mssql.log.growths",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Cache Object Counts",
+      "instance.metric": "no",
+      "metric.name": "mssql.cache.object.counts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Cache Used Objects",
+      "instance.metric": "no",
+      "metric.name": "mssql.cache.used.objects",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Cache Pages",
+      "instance.metric": "no",
+      "metric.name": "mssql.cache.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Lock Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.lock.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Lock Waits Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.lock.waits.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Latch Waits Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.latch.waits.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Lock Timeouts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.lock.timeouts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Average Latch Wait Time Ms",
+      "instance.metric": "no",
+      "metric.name": "mssql.average.latch.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Average Wait Time Ms",
+      "instance.metric": "no",
+      "metric.name": "mssql.average.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Deadlocks Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.deadlocks.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL SQL Compilations Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.sql.compilations.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL SQL Recompilations Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.sql.recompilations.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Table Lock Escalations Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.table.lock.escalations.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Full Scans Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.full.scans.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Batch Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.batch.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Probe Scans Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.probe.scans.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Range Scans Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.range.scans.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Auto Param Attempts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.auto.param.attempts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Workfile Creates Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.workfile.creates.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Worktable Creates Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.worktable.creates.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Page Splits Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.page.splits.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Failed Auto Params Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.failed.auto.params.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL User Connections",
+      "instance.metric": "no",
+      "metric.name": "mssql.user.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Blocked Processes",
+      "instance.metric": "no",
+      "metric.name": "mssql.blocked.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Logins Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.logins.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Logouts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.logouts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Page Reads Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.page.reads.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Page Writes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.page.writes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Page Lookups Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.page.lookups.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Checkpoint Pages Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.checkpoint.pages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Page Life Expectancy",
+      "instance.metric": "no",
+      "metric.name": "mssql.page.life.expectancy",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Database Pages",
+      "instance.metric": "no",
+      "metric.name": "mssql.database.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Server Memory Provisioned Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.server.memory.provisioned.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Target Server Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.target.server.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL SQL Cache Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.sql.cache.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Lock Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.lock.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Optimizer Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.optimizer.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Connection Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.connection.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Memory Pending Grants",
+      "instance.metric": "no",
+      "metric.name": "mssql.memory.pending.grants",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Granted Workspace Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mssql.granted.workspace.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Memory Outstanding Grants",
+      "instance.metric": "no",
+      "metric.name": "mssql.memory.outstanding.grants",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Stolen Pages",
+      "instance.metric": "no",
+      "metric.name": "mssql.stolen.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Free Pages",
+      "instance.metric": "no",
+      "metric.name": "mssql.free.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Pages",
+      "instance.metric": "no",
+      "metric.name": "mssql.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Errors Per Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.errors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Received Packets Rate",
+      "instance.metric": "no",
+      "metric.name": "mssql.received.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Sent Packets Rate",
+      "instance.metric": "no",
+      "metric.name": "mssql.sent.packets.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Error Packets",
+      "instance.metric": "no",
+      "metric.name": "mssql.error.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "mssql.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "mssql.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Cpu Busy Seconds",
+      "instance.metric": "no",
+      "metric.name": "mssql.cpu.busy.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Idle Seconds",
+      "instance.metric": "no",
+      "metric.name": "mssql.idle.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "mssql.reads.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Writes Rate",
+      "instance.metric": "no",
+      "metric.name": "mssql.writes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Errors",
+      "instance.metric": "no",
+      "metric.name": "mssql.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Connections",
+      "instance.metric": "no",
+      "metric.name": "mssql.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "mssql io busy seconds",
+      "instance.metric": "no",
+      "metric.name": "mssql.io.busy.seconds",
+      "metric.type": "Count"
+    }
+  ]
+}

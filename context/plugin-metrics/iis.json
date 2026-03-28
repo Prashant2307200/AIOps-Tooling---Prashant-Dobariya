@@ -1,0 +1,383 @@
+{
+  "iis": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "iis 404 errors",
+      "instance.metric": "no",
+      "metric.name": "iis.404.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "iis 404 errors per sec",
+      "instance.metric": "no",
+      "metric.name": "iis.404.errors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "iis.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "uptime sec",
+      "instance.metric": "no",
+      "metric.name": "iis.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Sent Bytes",
+      "instance.metric": "no",
+      "metric.name": "iis.sent.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Received Bytes",
+      "instance.metric": "no",
+      "metric.name": "iis.received.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Traffic Volume Bytes",
+      "instance.metric": "no",
+      "metric.name": "iis.traffic.volume.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Active Connections",
+      "instance.metric": "no",
+      "metric.name": "iis.active.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Sent Files",
+      "instance.metric": "no",
+      "metric.name": "iis.sent.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Transferred Files",
+      "instance.metric": "no",
+      "metric.name": "iis.transferred.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Non Anonymous Users Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.non.anonymous.users.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Received Files",
+      "instance.metric": "no",
+      "metric.name": "iis.received.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Connection Attempts",
+      "instance.metric": "no",
+      "metric.name": "iis.connection.attempts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Get Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.get.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Post Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.post.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Head Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.head.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Put Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.put.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Delete Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.delete.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Options Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.options.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Trace Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.trace.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Locked Errors",
+      "instance.metric": "no",
+      "metric.name": "iis.locked.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Anonymous Users",
+      "instance.metric": "no",
+      "metric.name": "iis.anonymous.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Non Anonymous Users",
+      "instance.metric": "no",
+      "metric.name": "iis.non.anonymous.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Cgi Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.cgi.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Sent Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.sent.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Received Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.received.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Sent Files Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.sent.files.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Received Files Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.received.files.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis File Transfers Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.file.transfers.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Get Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.get.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Post Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.post.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Head Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.head.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Put Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.put.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Delete Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.delete.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Options Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.options.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Trace Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.trace.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Locked Errors Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.locked.errors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Anonymous Users Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.anonymous.users.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Cgi Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.cgi.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Isapi Extension Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.isapi.extension.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Connection Attempts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.connection.attempts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Logon Attempts",
+      "instance.metric": "no",
+      "metric.name": "iis.logon.attempts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Failed Logins",
+      "instance.metric": "no",
+      "metric.name": "iis.failed.logins",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Iis Active Non Anonymous Users",
+      "instance.metric": "no",
+      "metric.name": "iis.active.non.anonymous.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Active Anonymous Users",
+      "instance.metric": "no",
+      "metric.name": "iis.active.anonymous.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Uri Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "iis.uri.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Output Cache Current Hits Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "iis.output.cache.current.hits.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Metadata Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "iis.metadata.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Kernel Uri Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "iis.kernel.uri.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis File Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "iis.file.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Output Cache Used Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "iis.output.cache.used.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis File Cache Used Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "iis.file.cache.used.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Request Execution Time Ms",
+      "instance.metric": "no",
+      "metric.name": "iis.request.execution.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Request Wait Time Ms",
+      "instance.metric": "no",
+      "metric.name": "iis.request.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Queued Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.queued.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Rejected Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.rejected.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Current Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.current.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Worker Processes",
+      "instance.metric": "no",
+      "metric.name": "iis.worker.processes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Logon Attempts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "iis.logon.attempts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Isapi Extension Requests",
+      "instance.metric": "no",
+      "metric.name": "iis.isapi.extension.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Iis Version",
+      "instance.metric": "no",
+      "metric.name": "iis.version",
+      "metric.type": "String"
+    }
+  ]
+}

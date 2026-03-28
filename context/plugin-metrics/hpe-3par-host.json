@@ -1,0 +1,73 @@
+{
+  "hpe.3par.host": [
+    {
+      "metric": "HPE 3PAR Host",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host ID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host Location",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.location",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host OS",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.os",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host Model",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host FC Paths",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.fc.paths",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Host iSCSI Paths",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.iscsi.paths",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "hpe.3par.host.set": [
+    {
+      "metric": "HPE 3PAR Host Set",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.set",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host Set ID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.set.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host Set UUID",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.set.uuid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Host Set Members",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.host.set.members",
+      "metric.type": "String"
+    }
+  ]
+}

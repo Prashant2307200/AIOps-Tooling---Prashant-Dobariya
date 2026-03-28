@@ -1,0 +1,110 @@
+{
+  "aws.sns": [
+    {
+      "instance.metric": "no",
+      "metric": "SNS SMS Usage Cost",
+      "metric.name": "aws.sns.sms.usage.cost",
+      "metric.type": "String",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Subscriptions",
+      "metric.name": "aws.sns.subscriptions",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Topic",
+      "metric.name": "aws.sns.topic",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Region",
+      "metric.name": "aws.sns.region",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfMessagesPublished",
+      "metric.name": "aws.sns.published.messages",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfNotificationsDelivered",
+      "metric.name": "aws.sns.delivered.notifications",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfNotificationsFailed",
+      "metric.name": "aws.sns.failed.notifications",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "PublishSize",
+      "metric.name": "aws.sns.published.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "NumberOfNotificationsFilteredOut",
+      "metric.name": "aws.sns.filtered.out.notifications",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NumberOfNotificationsFilteredOut-InvalidAttributes",
+      "metric.name": "aws.sns.filtered.out.invalid.attribute.notifications",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NumberOfNotificationsFilteredOut-NoMessageAttributes",
+      "metric.name": "aws.sns.filtered.out.nomessage.attribute.notifications",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NumberOfNotificationsRedrivenToDlq",
+      "metric.name": "aws.sns.redriven.to.dlq.notifications",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NumberOfNotificationsFailedToRedriveToDlq",
+      "metric.name": "aws.sns.failed.to.redrive.to.dlq.notifications",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "SMSSuccessRate",
+      "metric.name": "aws.sns.sms.successful.deliveries.rate.",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    }
+  ]
+}

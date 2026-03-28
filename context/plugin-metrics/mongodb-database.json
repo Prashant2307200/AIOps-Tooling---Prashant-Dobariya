@@ -1,0 +1,52 @@
+{
+  "mongodb.database": [
+    {
+      "metric": "MongoDB Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MongoDB Database Data Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.data.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Storage Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.storage.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Index Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.index.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Collections",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.collections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Objects",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.objects",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Indexes",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.indexes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Average Object Size",
+      "instance.metric": "yes",
+      "metric.name": "mongodb.database.avg.object.size.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

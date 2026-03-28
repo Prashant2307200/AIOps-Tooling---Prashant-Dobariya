@@ -1,0 +1,72 @@
+{
+  "aws.eks": [
+    {
+      "instance.metric": "no",
+      "metric": "Cluster State",
+      "metric.name": "aws.eks.cluster.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Node Groups",
+      "metric.name": "aws.eks.nodegroups",
+      "metric.type": "Count"
+    }
+  ],
+  "aws.eks.nodegroup": [
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group",
+      "metric.name": "aws.eks.nodegroup",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group State",
+      "metric.name": "aws.eks.nodegroup.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Capacity Type",
+      "metric.name": "aws.eks.nodegroup.capacity.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Instance Type",
+      "metric.name": "aws.eks.nodegroup.instance.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Desired Size",
+      "metric.name": "aws.eks.nodegroup.desired.size",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Min Size",
+      "metric.name": "aws.eks.nodegroup.min.size",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Max Size",
+      "metric.name": "aws.eks.nodegroup.max.size",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Disk Size Bytes",
+      "metric.name": "aws.eks.nodegroup.disk.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Node Group Management Type",
+      "metric.name": "aws.eks.nodegroup.management.type",
+      "metric.type": "String"
+    }
+  ]
+}

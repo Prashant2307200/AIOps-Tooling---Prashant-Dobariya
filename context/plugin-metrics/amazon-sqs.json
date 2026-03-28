@@ -1,0 +1,72 @@
+{
+  "aws.sqs": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ApproximateAgeOfOldestMessage",
+      "metric.name": "aws.sqs.oldest.message.age.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds"
+    },
+    {
+      "metric": "ApproximateNumberOfMessagesDelayed",
+      "metric.name": "aws.sqs.delayed.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ApproximateNumberOfMessagesNotVisible",
+      "metric.name": "aws.sqs.hidden.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ApproximateNumberOfMessagesVisible",
+      "metric.name": "aws.sqs.visible.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfEmptyReceives",
+      "metric.name": "aws.sqs.empty.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfMessagesDeleted",
+      "metric.name": "aws.sqs.deleted.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfMessagesReceived",
+      "metric.name": "aws.sqs.received.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "NumberOfMessagesSent",
+      "metric.name": "aws.sqs.sent.messages",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "SentMessageSize",
+      "metric.name": "aws.sqs.sent.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    }
+  ]
+}

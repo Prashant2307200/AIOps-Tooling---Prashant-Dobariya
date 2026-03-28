@@ -1,0 +1,1806 @@
+{
+  "signature": "Gauge/KPI Gauge",
+  "count": 46,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000002485,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002028,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002517,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002045,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001319,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "port"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019936,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019951,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001288,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "port"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002469,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001275,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002415,
+      "visualization.name": "Stack Speed",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~speed.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~speed.bits.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "icon": {
+              "name": "memory",
+              "placement": "prefix"
+            },
+            "font.size": "medium",
+            "color.data.point": "interface~speed.bits.per.sec"
+          },
+          "header": {
+            "title": "Stack Speed",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "interface~speed.bits.per.sec.avg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002416,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "port"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002218,
+      "visualization.name": "Stack Speed",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~speed.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~speed.bits.per.sec"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "icon": {
+              "name": "memory",
+              "placement": "prefix"
+            },
+            "font.size": "medium",
+            "color.data.point": "interface~speed.bits.per.sec"
+          },
+          "header": {
+            "title": "Stack Speed",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "interface~speed.bits.per.sec.avg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002219,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "port"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001223,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001262,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002651,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002637,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000004043,
+      "visualization.name": "Domain",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.domains",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "system.domains"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Domain",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "system.domains.last"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "cluster"
+            },
+            "color.data.point": "system.domains.last"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002364,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002453,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002382,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019966,
+      "visualization.name": "Stack Members",
+      "visualization.timeline": {
+        "relative.timeline": "-3h"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "extreme.stack.switch.members",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "extreme.stack.switch.members"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "style": {
+            "icon": {
+              "name": "cpu",
+              "placement": "prefix"
+            },
+            "font.size": "medium",
+            "color.data.point": "extreme.stack.switch.members"
+          },
+          "header": {
+            "title": "Stack Members",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "",
+                "value": "extreme.stack.switch.members.last"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000019967,
+      "visualization.name": "Interface Status Count",
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "port"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      },
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002348,
+      "visualization.name": "Interface Status Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Gauge",
+      "visualization.type": "KPI Gauge",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~up.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~down.count",
+              "aggregator": "last",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ],
+          "correlated.data.points": [
+            {
+              "type": "metric",
+              "data.point": "interface~up.count"
+            },
+            {
+              "type": "metric",
+              "data.point": "interface~down.count"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "gauge": {
+          "header": {
+            "title": "Interface",
+            "style": {
+              "font.size": "medium"
+            }
+          },
+          "footer": {
+            "style": {
+              "font.size": "large"
+            },
+            "data.points": [
+              {
+                "label": "Up",
+                "value": "up"
+              },
+              {
+                "label": "Down",
+                "value": "down"
+              }
+            ]
+          },
+          "style": {
+            "icon": {
+              "name": "interface"
+            },
+            "color.data.point": "interface~up.count"
+          }
+        }
+      }
+    }
+  ]
+}

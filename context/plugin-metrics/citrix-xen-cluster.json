@@ -1,0 +1,487 @@
+{
+  "citrix.xen.cluster": [
+    {
+      "metric": "Citrix Xen Cluster Master",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.master",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Paused Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.paused.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Cpu Cores",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Nodes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Logical Processors",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.logical.processors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Running Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.running.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Halted Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.halted.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Suspended Virtual Machines",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.suspended.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Memory Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Disk Capacity Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Disk Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Disk Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Disk Used Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Connected Nodes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.connected.nodes",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster Disconnected Nodes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.disconnected.nodes",
+      "metric.type": "String"
+    }
+  ],
+  "citrix.xen.cluster.node": [
+    {
+      "metric": "Citrix Xen Cluster Node",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Running Virtual Machines",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.running.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Disk Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node UUID",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.uuid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Enabled",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.enabled",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Ip",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.ip",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Disk Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Is Master",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.is.master",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Cpu Speed Hz",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.cpu.speed.hz",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Logical Processors",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.logical.processors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Pool",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Installed Memory",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.memory.installed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Free Memory",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Disk Memory",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node OS Version",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.os.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node Power State",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.power.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node SRs",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.srs",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node CPU Cores",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Node uptime",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.node.uptime",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "status",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "citrix.xen.cluster.vm": [
+    {
+      "metric": "Citrix Xen Cluster Vm",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Ip",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.ip",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Power State",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.power.state",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Disk Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Node Ip Address",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.node.ip.address",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Node",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.node",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Cpu Percent",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.cpu.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Memory Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.memory.free.bytes",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Guest Tools",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.guest.tools",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Driver Version",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.driver.version",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Guest Os",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.guest.os",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Disks",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.disks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Disk used bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Disk used percent",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm VCPUs",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.vcpus",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Vm Uptime",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.vm.uptime",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "status",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "citrix.xen.cluster.sr": [
+    {
+      "metric": "Citrix Xen Cluster SR",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Name",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR UUID",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.uuid",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Description",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.description",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster SR Allocation Percent",
+      "instance.metric": "yes",
+      "metric.name": "citrix.xen.cluster.sr.allocation.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "citrix.xen.cluster.6x": [
+    {
+      "metric": "Citrix Xen Cluster Sr",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Allocation Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.allocation.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Type",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.type",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Capacity Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Description",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.description",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Used Percent",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Citrix Xen Cluster Sr UUID",
+      "instance.metric": "no",
+      "metric.name": "citrix.xen.cluster.sr.uuid",
+      "metric.type": "Count"
+    }
+  ]
+}

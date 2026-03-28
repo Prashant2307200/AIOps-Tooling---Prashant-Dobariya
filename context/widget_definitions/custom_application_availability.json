@@ -1,0 +1,3656 @@
+{
+  "signature": "Custom/Application Availability",
+  "count": 29,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000000007,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "monitor.uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "monitor.uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000001031,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000001963,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000028,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000354,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000372,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000397,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000431,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000446,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000458,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000468,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000001931,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000480,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000004149,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000493,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000559,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000586,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000646,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000676,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000712,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000720,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000001916,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "monitor.uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "monitor.uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "monitor.unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000519,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000000741,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    },
+    {
+      "_type": "0",
+      "id": 10000000004169,
+      "visualization.name": "Today's Availability",
+      "visualization.category": "Custom",
+      "visualization.type": "Application Availability",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.data.sources": [
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "join.type": "all",
+          "join.result": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.percent",
+              "aggregator": "avg",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        },
+        {
+          "visualization.result.by": [
+            "monitor"
+          ],
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "system.process~uptime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~downtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~suspendtime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unknowntime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~maintenancetime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~disabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            },
+            {
+              "data.point": "system.process~unreachabletime.seconds",
+              "aggregator": "sum",
+              "entity.type": "Monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "axis.titles": {},
+          "highchart.settings": {
+            "plotOptions": {
+              "pie": {
+                "innerSize": "70%"
+              }
+            }
+          }
+        }
+      },
+      "join.type": "all",
+      "join.columns": [
+        "monitor"
+      ],
+      "entity.type": "Monitor",
+      "container.type": "Template",
+      "entities": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "mssql.job": [
+    {
+      "metric": "MSSQL Job",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Job Server",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.server",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Job Retry Attempts",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.retry.attempts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MSSQL Job Current Status Code",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.current.status.code",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Job Last Run Status",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.last.run.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Job Last Run Status Code",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.last.run.status.code",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Job Current Status",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.current.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Job Last Execution Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.last.execution.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Job Next Execution Time",
+      "instance.metric": "yes",
+      "metric.name": "mssql.job.next.execution.time",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ]
+}

@@ -1,0 +1,3682 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000000822,
+    "visualization.name": "CPU Utilization",
+    "visualization.description": "CPU Utilization Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.load.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.cpu.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.load.percent"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.cpu.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "CPU",
+          "data.points": [
+            {
+              "label": "Load Percent",
+              "value": "citrix.xen.load.percent.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "citrix.xen.cpu.percent.last",
+              "type": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "cpu"
+          },
+          "color.data.point": "citrix.xen.cpu.percent"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000823,
+    "visualization.name": "Memory Utilization",
+    "visualization.description": "Memory Utilization Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.memory.installed.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.memory.free.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.memory.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.memory.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.memory.free.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.memory.installed.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Memory",
+          "data.points": [
+            {
+              "label": "Capacity",
+              "value": "citrix.xen.memory.installed.bytes.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Used",
+              "value": "citrix.xen.memory.used.bytes.last"
+            },
+            {
+              "label": "Free",
+              "value": "citrix.xen.memory.free.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "citrix.xen.memory.used.bytes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000824,
+    "visualization.name": "Disk Utilization",
+    "visualization.description": "Disk Utilization Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.disk.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.disk.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.free.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.free.percent"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.capacity.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Disk",
+          "data.points": [
+            {
+              "label": "Capacity",
+              "value": "citrix.xen.disk.capacity.bytes.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "citrix.xen.disk.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "citrix.xen.disk.used.percent"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000825,
+    "visualization.name": "Overview",
+    "visualization.description": "Overview Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.virtual.machines",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.running.virtual.machines",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.halted.virtual.machines",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.virtual.machines"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.running.virtual.machines"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.halted.virtual.machines"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Halted",
+          "data.points": [
+            {
+              "label": "Halted",
+              "value": "citrix.xen.halted.virtual.machines.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "VM",
+              "value": "citrix.xen.virtual.machines.last"
+            },
+            {
+              "label": "Running",
+              "value": "citrix.xen.running.virtual.machines.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "cube"
+          },
+          "color.data.point": "citrix.xen.running.virtual.machines"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000826,
+    "visualization.name": "Network",
+    "visualization.description": "Network Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.network.in.bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.out.bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.network.in.bits.per.sec"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.network.out.bits.per.sec"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.network.bits.per.sec"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Network",
+          "data.points": [
+            {
+              "label": "Network",
+              "value": "citrix.xen.network.bits.per.sec.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "In",
+              "value": "citrix.xen.network.in.bits.per.sec.last"
+            },
+            {
+              "label": "Out",
+              "value": "citrix.xen.network.out.bits.per.sec.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "network"
+          },
+          "color.data.point": "citrix.xen.network.out.bits.per.sec"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000827,
+    "visualization.name": "API Memory",
+    "visualization.description": "MAPI emory Utilization Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.api.memory.allocated.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.api.memory.free.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.api.memory.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.api.memory.live.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.api.used.memory.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.api.memory.allocated.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.api.memory.free.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.api.memory.used.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "API Memory",
+          "data.points": [
+            {
+              "label": "Allocated",
+              "value": "citrix.xen.api.memory.allocated.bytes.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Used",
+              "value": "citrix.xen.api.memory.used.bytes.last"
+            },
+            {
+              "label": "Free",
+              "value": "citrix.xen.api.memory.free.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "citrix.xen.api.memory.used.bytes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000828,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Monitor Availability",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      },
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": []
+  },
+  {
+    "_type": "0",
+    "id": 10000000000829,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "monitor.uptime.percent.avg"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000830,
+    "visualization.name": "Datastore Details",
+    "visualization.description": "Citrix Xen Datastore  Details",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~allocation.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "title": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 1,
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore",
+            "title": "Data Store",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2,
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~type.last",
+            "title": "Type",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3,
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~capacity.bytes.last",
+            "title": "Capacity",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4,
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~allocation.bytes.last",
+            "title": "Allocation",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5,
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~used.bytes.last",
+            "title": "Used Size",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6,
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~used.percent.last",
+            "title": "Used",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7,
+            "style": {
+              "inline.chart": {
+                "type": "gauge"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000831,
+    "visualization.name": "Top 10 VM's by CPU Utilization",
+    "visualization.description": "Top 10 VM's By CPU Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~cpu.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~cpu.percent",
+            "aggregator": "sparkline",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "title": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm",
+            "title": "VM",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "type": "monitor",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~cpu.percent.avg",
+            "title": "Value",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~cpu.percent.sparkline",
+            "title": " ",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "inline.chart": {
+                "type": "sparkline"
+              }
+            }
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.vm~cpu.percent.avg"
+        }
+      },
+      "sparkline": "yes"
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000832,
+    "visualization.name": "Top 10 VM's by Network Traffic",
+    "visualization.description": "Top 10 VM's By Network Traffic Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~network.bits.per.sec",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~network.bits.per.sec",
+            "aggregator": "sparkline",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "title": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm",
+            "title": "VM",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "type": "monitor",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~network.bits.per.sec.avg",
+            "title": "Value",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~network.bits.per.sec.sparkline",
+            "title": " ",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "inline.chart": {
+                "type": "sparkline"
+              }
+            }
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.vm~network.bits.per.sec.avg"
+        }
+      },
+      "sparkline": "yes"
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000833,
+    "visualization.name": "Top 10 VM's by Memory Utilization",
+    "visualization.description": "Top 10 VM's By Memory Capacity Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~memory.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~memory.used.bytes",
+            "aggregator": "sparkline",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm",
+            "title": "VM",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "type": "monitor",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~memory.used.bytes.avg",
+            "title": "Value",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~memory.used.bytes.sparkline",
+            "title": " ",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "inline.chart": {
+                "type": "sparkline"
+              }
+            }
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.vm~memory.used.bytes.avg"
+        }
+      },
+      "sparkline": "yes"
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000834,
+    "visualization.name": "CPU Utilization",
+    "visualization.description": "CPU Utilization (TimeSeries) Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.cpu.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000835,
+    "visualization.name": "Memory Utilization",
+    "visualization.description": "Memory Utilization (TimeSeries) Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.memory.installed.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.memory.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000836,
+    "visualization.name": "Disk Utilization",
+    "visualization.description": "Disk Utilization (TimeSeries) Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.disk.capacity.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.disk.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000837,
+    "visualization.name": "Top 10 Datastore by IOPS",
+    "visualization.description": "Top 10 Datastore By IOPS Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.ops.per.sec",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~io.ops.per.sec",
+            "aggregator": "sparkline",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore",
+            "title": "Datastore",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~io.ops.per.sec.avg",
+            "title": "Value",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~io.ops.per.sec.sparkline",
+            "title": " ",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "inline.chart": {
+                "type": "sparkline"
+              }
+            }
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.ops.per.sec.avg"
+        }
+      },
+      "sparkline": "yes"
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000838,
+    "visualization.name": "Network Interface Details",
+    "visualization.description": "Network Interface Details Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.network.interface~in.bits.per.sec",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~out.bits.per.sec",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~bits.per.sec",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.network.interface",
+            "title": "Interface",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.network.interface~in.bits.per.sec.avg",
+            "title": "In Traffic",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "icon": {
+                "name": "long-arrow-right",
+                "placement": "prefix",
+                "classes": [
+                  "text-neutral-light"
+                ]
+              }
+            }
+          },
+          {
+            "name": "citrix.xen.network.interface~out.bits.per.sec.avg",
+            "title": "Out Traffic",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "icon": {
+                "name": "long-arrow-left",
+                "placement": "prefix",
+                "classes": [
+                  "text-neutral-light"
+                ]
+              }
+            }
+          },
+          {
+            "name": "citrix.xen.network.interface~bits.per.sec.avg",
+            "title": "Traffic",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "icon": {
+                "name": "traffic",
+                "classes": [
+                  "text-neutral-light"
+                ]
+              },
+              "classes": [
+                "font-bold"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000000839,
+    "visualization.name": "Top 10 Datastore by Write IO Latency",
+    "visualization.description": "Top 10 Datastore By Write IO Latency Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.write.latency.ms",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~io.write.latency.ms",
+            "aggregator": "sparkline",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore",
+            "title": "Datastore",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~io.write.latency.ms.avg",
+            "title": "Value",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~io.write.latency.ms.sparkline",
+            "title": " ",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {
+              "inline.chart": {
+                "type": "sparkline"
+              }
+            }
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.write.latency.ms.avg"
+        }
+      },
+      "sparkline": "yes"
+    }
+  },
+
+
+  {
+    "id": 10000000004565,
+    "_type": "0",
+    "visualization.name": "Virtual Machine Details",
+    "visualization.description": "Virtual Machine Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~ip",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~guest.os",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~power.state",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~guest.tools",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~node.ip.address",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~vcpus",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~cpu.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~memory.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~memory.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~disk.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~disk.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~disks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.vm~uptime.date",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "citrix.xen.vm",
+            "title": "NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no",
+            "cellRender": "ip_to_monitor_drill_down",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.vm~status.last",
+            "title": "STATUS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2,
+            "type": "status",
+            "formula": {
+              "conditions": [
+                {
+                  "result": "Up",
+                  "operator": "=",
+                  "value": "up"
+                },
+                {
+                  "result": "Down",
+                  "operator": "=",
+                  "value": "down"
+                }
+              ]
+            }
+          },
+          {
+            "name": "citrix.xen.vm~ip.last",
+            "title": "IP ADDRESS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "citrix.xen.vm~guest.os.last",
+            "title": "GUEST OS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "citrix.xen.vm~power.state.last",
+            "title": "POWER STATE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "citrix.xen.vm~guest.tools.last",
+            "title": "TOOL STATUS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "citrix.xen.vm~node.ip.address.last",
+            "title": "NODE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "citrix.xen.vm~vcpus.last",
+            "title": "VCPU",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "citrix.xen.vm~cpu.percent.last",
+            "title": "CPU USED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 9
+          },
+          {
+            "name": "citrix.xen.vm~memory.bytes.last",
+            "title": "TOTAL MEMORY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 10
+          },
+          {
+            "name": "citrix.xen.vm~memory.used.bytes.last",
+            "title": "USED MEMORY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 11
+          },
+          {
+            "name": "citrix.xen.vm~disk.capacity.bytes.last",
+            "title": "DISK CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 12
+          },
+          {
+            "name": "citrix.xen.vm~disk.used.bytes.last",
+            "title": "DISK USAGE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 13
+          },
+          {
+            "name": "citrix.xen.vm~disks.last",
+            "title": "DISK",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 14
+          },
+          {
+            "name": "citrix.xen.vm~uptime.date.last",
+            "title": "UPTIME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 15
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 10000000004566,
+    "_type": "0",
+    "visualization.name": "Storage Repository Details",
+    "visualization.description": "Storage Repository Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~description",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~shared.status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~allocation.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~disks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "citrix.xen.datastore",
+            "title": "NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~description.last",
+            "title": "DESCRIPTION",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "citrix.xen.datastore~type.last",
+            "title": "TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "citrix.xen.datastore~shared.status.last",
+            "title": "SHARED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "citrix.xen.datastore~capacity.bytes.last",
+            "title": "TOTAL CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "citrix.xen.datastore~allocation.bytes.last",
+            "title": "SIZE ALLOCATED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "citrix.xen.datastore~used.bytes.last",
+            "title": "USAGE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "citrix.xen.datastore~disks.last",
+            "title": "DISK COUNT",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004567,
+    "visualization.name": "Top SR by IO Read Latency",
+    "visualization.description": "Top SR by IO Read Latency",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.datastore"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.read.latency.ms",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.datastore~io.read.latency.ms.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.datastore~io.read.latency.ms.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.read.latency.ms.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.datastore"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004568,
+    "visualization.name": "Top SR by IO Write Latency",
+    "visualization.description": "Top SR by IO Write Latency",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.datastore"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.write.latency.ms",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.datastore~io.write.latency.ms.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.datastore~io.write.latency.ms.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.write.latency.ms.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.datastore"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004569,
+    "visualization.name": "Top SR by IO Read OPS",
+    "visualization.description": "Top SR by IO Read OPS",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.datastore"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.read.ops.per.sec",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.datastore~io.read.ops.per.sec.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.datastore~io.read.ops.per.sec.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.read.ops.per.sec.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.datastore"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004570,
+    "visualization.name": "Top SR by IO Write OPS",
+    "visualization.description": "Top SR by IO Write OPS",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.datastore"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.write.ops.per.sec",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.datastore~io.write.ops.per.sec.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.datastore~io.write.ops.per.sec.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.write.ops.per.sec.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.datastore"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004571,
+    "visualization.name": "Top SR by IO Read Bits",
+    "visualization.description": "Top SR by IO Read Bits",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.datastore"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.read.bits.per.sec",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.datastore~io.read.bits.per.sec.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.datastore~io.read.bits.per.sec.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.read.bits.per.sec.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.datastore"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004572,
+    "visualization.name": "Top SR by IO Write Bits",
+    "visualization.description": "Top SR by IO Write Bits",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.datastore"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~io.write.bits.per.sec",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.datastore~io.write.bits.per.sec.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.datastore~io.write.bits.per.sec.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.datastore~io.write.bits.per.sec.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.datastore"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004573,
+    "visualization.name": "Top Virtual Machines by CPU Utilization",
+    "visualization.description": "Top Virtual Machines by CPU Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.vm"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~cpu.percent",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.vm~cpu.percent.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.vm~cpu.percent.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.vm~cpu.percent.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.vm"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004574,
+    "visualization.name": "Top Virtual Machines by Memory Utilization",
+    "visualization.description": "Top Virtual Machines by Memory Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.vm"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~memory.used.percent",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.vm~memory.used.percent.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.vm~memory.used.percent.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.vm~memory.used.percent.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.vm"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004575,
+    "visualization.name": "Top Virtual Machines by Disk Utilization",
+    "visualization.description": "Top Virtual Machines by Disk Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "citrix.xen.vm"
+        ],
+        "data.points": [
+          {
+            "data.point": "citrix.xen.vm~disk.used.percent",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "citrix.xen.vm~disk.used.percent.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "citrix.xen.vm~disk.used.percent.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "citrix.xen.vm~disk.used.percent.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "citrix.xen.vm"
+    ]
+  },
+  {
+    "id": 10000000004576,
+    "_type": "0",
+    "visualization.name": "Network Interface Details",
+    "visualization.description": "Network Interface Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.network.interface~mac.address",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~link.speed.bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~link.status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~in.bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~out.bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~bits.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~duplex",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~vendor",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~device",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~mtu",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.network.interface~pci.bus.path",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "citrix.xen.network.interface",
+            "title": "NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.network.interface~mac.address.last",
+            "title": "MAC ADDRESS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "citrix.xen.network.interface~link.speed.bits.per.sec.last",
+            "title": "SPEED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "citrix.xen.network.interface~link.status.last",
+            "title": "LINK STATUS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "citrix.xen.network.interface~in.bits.per.sec.last",
+            "title": "IN TRAFFIC",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "citrix.xen.network.interface~out.bits.per.sec.last",
+            "title": "OUT TRAFFIC",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "citrix.xen.network.interface~bits.per.sec.last",
+            "title": "TRAFFIC",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "citrix.xen.network.interface~duplex.last",
+            "title": "DUPLEX",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "citrix.xen.network.interface~vendor.last",
+            "title": "VENDOR",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "citrix.xen.network.interface~device.last",
+            "title": "DEVICE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "citrix.xen.network.interface~mtu.last",
+            "title": "MTU",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "citrix.xen.network.interface~pci.bus.path.last",
+            "title": "PCI BUS PATH",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004577,
+    "visualization.name": "CPU Utilization",
+    "visualization.description": "CPU Utilization Citrix Xen",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.disk.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.disk.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.free.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.free.percent"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.capacity.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Disk",
+          "data.points": [
+            {
+              "label": "Capacity",
+              "value": "citrix.xen.disk.capacity.bytes.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "citrix.xen.disk.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "citrix.xen.disk.used.percent"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004578,
+    "visualization.name": "Memory Utilization",
+    "visualization.description": "Memory Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.memory.installed.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.memory.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.memory.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.memory.installed.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.memory.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.memory.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Memory",
+          "data.points": [
+            {
+              "label": "Capacity",
+              "value": "citrix.xen.memory.installed.bytes.last"
+            },
+            {
+              "label": "Used",
+              "value": "citrix.xen.memory.used.bytes.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "citrix.xen.memory.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "citrix.xen.memory.used.percent"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004579,
+    "visualization.name": "Disk",
+    "visualization.description": "Disk",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.disk.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.disk.used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.disk.used.percent",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.capacity.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.used.bytes"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.disk.used.percent"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Disk",
+          "data.points": [
+            {
+              "label": "Capacity",
+              "value": "citrix.xen.disk.capacity.bytes.last"
+            },
+            {
+              "label": "Used",
+              "value": "citrix.xen.disk.used.bytes.last"
+            }
+          ],
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "citrix.xen.disk.used.percent.last",
+              "type": "gauge"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "citrix.xen.disk.used.percent"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004580,
+    "visualization.name": "Storage Repository Utilization",
+    "visualization.description": "Storage Repository Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.datastore~capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~used.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.datastore~free.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "view": "Storage Details",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore",
+            "alias": "system.disk.volume",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~capacity.bytes.last",
+            "alias": "system.disk.volume.capacity.bytes.last",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~used.bytes.last",
+            "alias": "system.disk.volume.used.bytes.last",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          },
+          {
+            "name": "citrix.xen.datastore~free.bytes.last",
+            "alias": "system.disk.volume.free.bytes.last",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004581,
+    "visualization.name": "Memory Utilization",
+    "visualization.description": "Memory Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.memory.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004582,
+    "visualization.name": "Disk Utilization",
+    "visualization.description": "Disk Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.disk.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004583,
+    "visualization.name": "Network Utilization",
+    "visualization.description": "Network Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.network.bits.per.sec",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004584,
+    "visualization.name": "API Memory Utilization",
+    "visualization.description": "API Memory Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.api.memory.used.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004597,
+    "visualization.name": "Virtual Machine",
+    "visualization.description": "Virtual Machine",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "citrix.xen.virtual.machines",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.running.virtual.machines",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "citrix.xen.halted.virtual.machines",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.virtual.machines"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.running.virtual.machines"
+          },
+          {
+            "type": "metric",
+            "data.point": "citrix.xen.halted.virtual.machines"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Virtual Machine",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "Total",
+              "value": "citrix.xen.virtual.machines.last"
+            },
+            {
+              "label": "Running",
+              "value": "citrix.xen.running.virtual.machines.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "cube"
+          },
+          "color.data.point": "citrix.xen.running.virtual.machines"
+        }
+      }
+    }
+  }
+]

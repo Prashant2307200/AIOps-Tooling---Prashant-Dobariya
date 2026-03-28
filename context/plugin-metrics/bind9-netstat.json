@@ -1,0 +1,336 @@
+{
+  "bind9.netstat": [
+    {
+      "metric": "Bind9 NsStat Ipv4 Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.ipv4.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Ipv6 Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.ipv6.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Received Edns0 Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.received.edns0.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Bad Edns Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.bad.edns.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Tsig Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.tsig.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Received Tsig0 Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.received.tsig0.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Bad Tsig Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.bad.tsig.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Tcp Requests Rate",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.tcp.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Rejected Auth Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.rejected.auth.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Rejected Recursive Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.rejected.recursive.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Rejected Zone Transfers",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.rejected.zone.transfers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Rejected Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.rejected.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Sent Responses",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sent.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Sent Truncated Responses",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sent.truncated.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Sent Edns0 Responses",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sent.edns0.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Sent Tsig Responses",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sent.tsig.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Sent Tsig0 Responses",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sent.tsig0.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Successful Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.successful.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Answered Auth Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.answered.auth.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Noanswered Auth Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.noanswered.auth.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Referral Answered Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.referral.answered.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Empty Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.empty.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Failed Served Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.failed.served.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Former Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.former.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Domain Nx Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.domain.nx.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Recursive Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.recursive.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Duplicate Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.duplicate.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Dropped Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.dropped.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Failed Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.failed.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Completed Zone Transfers",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.completed.zone.transfers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Request Forward Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.request.forward.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Forward Response Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.forward.response.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Forward Failed Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.forward.failed.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Failed Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.failed.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Bad Prerequisite Updates",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.bad.prerequisite.updates",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Recursive Clients",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.recursive.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat DNS64",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.dns64",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Rate Drops",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.rate.drops",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Rate Slips",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.rate.slips",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Policy Zone Rewrite Responses",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.policy.zone.rewrite.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Udp Queries Rate",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.udp.queries.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Tcp Queries Rate",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.tcp.queries.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Nsid Options",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.nsid.options",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Expired Options",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.expired.options",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Other Options",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.other.options",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Bind9 NsStat Sit Bad Size",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sit.bad.size",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Sit Bad Time",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sit.bad.time",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Sit Matches",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sit.matches",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Sit New Requests",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sit.new.requests",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Sit Nomatches",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sit.nomatches",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Sit Options",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.sit.options",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Redirect Nx Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.redirect.nx.queries",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Bind9 NsStat Redirect Rlookup Nx Queries",
+      "instance.metric": "no",
+      "metric.name": "bind9.nsstat.redirect.rlookup.nx.queries",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

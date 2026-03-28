@@ -1,0 +1,2438 @@
+{
+  "signature": "TopN/Grid",
+  "count": 244,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004963,
+      "visualization.name": "Top Services by CPU Utilization",
+      "visualization.description": "AWS ECS Top Services by CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.ecs.service"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.ecs.service~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "child.visualization": "Tree View",
+      "visualization.properties": {
+        "grid": {
+          "sorting.column": "aws.ecs.service~cpu.percent.avg",
+          "sorting.order": "desc",
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "aws.ecs.service~cpu.percent.avg",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.ecs.service~cpu.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.ecs.service"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004964,
+      "visualization.name": "Top Services by Memory Utilization",
+      "visualization.description": "AWS ECS Top Services by Memory Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.ecs.service"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.ecs.service~memory.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "child.visualization": "Tree View",
+      "visualization.properties": {
+        "grid": {
+          "sorting.column": "aws.ecs.service~memory.used.percent.avg",
+          "sorting.order": "desc",
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "aws.ecs.service~memory.used.percent.avg",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.ecs.service~memory.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.ecs.service"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004965,
+      "visualization.name": "Top Tasks by CPU Utilization",
+      "visualization.description": "AWS ECS Top Tasks by CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.ecs.task"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.ecs.task~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "child.visualization": "Tree View",
+      "visualization.properties": {
+        "grid": {
+          "sorting.column": "aws.ecs.task~cpu.percent.avg",
+          "sorting.order": "desc",
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "aws.ecs.task~cpu.percent.avg",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.ecs.task~cpu.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.ecs.task"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004966,
+      "visualization.name": "Top Tasks by Memory Utilization",
+      "visualization.description": "AWS ECS Top Tasks by Memory Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.ecs.task"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.ecs.task~memory.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "child.visualization": "Tree View",
+      "visualization.properties": {
+        "grid": {
+          "sorting.column": "aws.ecs.task~memory.used.percent.avg",
+          "sorting.order": "desc",
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "aws.ecs.task~memory.used.percent.avg",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.ecs.task~memory.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.ecs.task"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004967,
+      "visualization.name": "Top Containers by CPU Utilization",
+      "visualization.description": "AWS ECS Top Containers by CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.ecs.container"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.ecs.container~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "child.visualization": "Tree View",
+      "visualization.properties": {
+        "grid": {
+          "sorting.column": "aws.ecs.container~cpu.percent.avg",
+          "sorting.order": "desc",
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "aws.ecs.container~cpu.percent.avg",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.ecs.container~cpu.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.ecs.container"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004968,
+      "visualization.name": "Top Containers by Memory Utilization",
+      "visualization.description": "AWS ECS Top Containers by Memory Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.ecs.container"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.ecs.container~memory.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "child.visualization": "Tree View",
+      "visualization.properties": {
+        "grid": {
+          "sorting.column": "aws.ecs.container~memory.used.percent.avg",
+          "sorting.order": "desc",
+          "visualization.grid.properties.required": "no",
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "aws.ecs.container~memory.used.percent.avg",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.ecs.container~memory.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.ecs.container"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000002494,
+      "visualization.name": "Top 10 Interfaces by Average Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface~in.traffic.utilization.percent.avg",
+              "title": "IN (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge",
+                  "classes": [
+                    "success"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.utilization.percent.avg",
+              "title": "OUT (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~traffic.bits.per.sec.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002495,
+      "visualization.name": "Top 10 Interfaces by Average Error Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~error.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "position": 2
+            },
+            {
+              "name": "interface~error.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~error.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002496,
+      "visualization.name": "Top 10 Interfaces by Average Discard Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~discard.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "style": {}
+            },
+            {
+              "name": "interface~discard.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~discard.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002037,
+      "visualization.name": "Top 10 Interfaces by Average Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface~in.traffic.utilization.percent.avg",
+              "title": "IN (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge",
+                  "classes": [
+                    "success"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.utilization.percent.avg",
+              "title": "OUT (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~traffic.bits.per.sec.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002038,
+      "visualization.name": "Top 10 Interfaces by Average Error Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~error.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "position": 2
+            },
+            {
+              "name": "interface~error.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~error.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002039,
+      "visualization.name": "Top 10 Interfaces by Average Discard Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~discard.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "style": {}
+            },
+            {
+              "name": "interface~discard.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~discard.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002526,
+      "visualization.name": "Top 10 Interfaces by Average Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface~in.traffic.utilization.percent.avg",
+              "title": "IN (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge",
+                  "classes": [
+                    "success"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.utilization.percent.avg",
+              "title": "OUT (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~traffic.bits.per.sec.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002527,
+      "visualization.name": "Top 10 Interfaces by Average Error Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~error.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "position": 2
+            },
+            {
+              "name": "interface~error.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~error.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002528,
+      "visualization.name": "Top 10 Interfaces by Average Discard Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~discard.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "style": {}
+            },
+            {
+              "name": "interface~discard.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~discard.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002054,
+      "visualization.name": "Top 10 Interfaces by Average Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface~in.traffic.utilization.percent.avg",
+              "title": "IN (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge",
+                  "classes": [
+                    "success"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.utilization.percent.avg",
+              "title": "OUT (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~traffic.bits.per.sec.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002055,
+      "visualization.name": "Top 10 Interfaces by Average Error Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~error.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "position": 2
+            },
+            {
+              "name": "interface~error.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~error.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002056,
+      "visualization.name": "Top 10 Interfaces by Average Discard Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~discard.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "style": {}
+            },
+            {
+              "name": "interface~discard.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~discard.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001018,
+      "visualization.name": "Aruba Top Clients by Packets",
+      "visualization.description": "Aruba Top Clients By Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aruba.wireless.client~packets.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aruba.wireless.client~packets.per.sec",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.client",
+              "title": "Client",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.client~packets.per.sec.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            },
+            {
+              "name": "aruba.wireless.client~packets.per.sec.avg",
+              "title": "Packets",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "type": "number",
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "aruba.wireless.client~packets.per.sec.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001019,
+      "visualization.name": "Aruba Top Access Point Interface by Clients",
+      "visualization.description": "Aruba Top Access Point Interface By Clients",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aruba.wireless.access.point.interface~clients",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aruba.wireless.access.point.interface~clients",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.access.point.interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.access.point.interface~clients.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            },
+            {
+              "name": "aruba.wireless.access.point.interface~clients.avg",
+              "title": "Total Client",
+              "type": "number",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "aruba.wireless.access.point.interface~clients.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001020,
+      "visualization.name": "Aruba Top Wireless Clients by Traffic",
+      "visualization.description": "Aruba Top Wireless Clients By Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "state.metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aruba.wireless.client~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "aruba.wireless.client~traffic.bits.per.sec",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "small"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.client",
+              "title": "Clients",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "aruba.wireless.client~traffic.bits.per.sec.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 4,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            },
+            {
+              "name": "aruba.wireless.client~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ],
+          "sorting": {
+            "limit": "5",
+            "order": "desc",
+            "column": "aruba.wireless.client~traffic.bits.per.sec.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002478,
+      "visualization.name": "Top 10 Interfaces by Average Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface~in.traffic.utilization.percent.avg",
+              "title": "IN (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge",
+                  "classes": [
+                    "success"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.utilization.percent.avg",
+              "title": "OUT (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~traffic.bits.per.sec.avg"
+          }
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002479,
+      "visualization.name": "Top 10 Interfaces by Average Error Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~error.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~error.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "position": 2
+            },
+            {
+              "name": "interface~error.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~error.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000002480,
+      "visualization.name": "Top 10 Interfaces by Average Discard Packets",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~discard.packets",
+              "aggregator": "sparkline",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~discard.packets.avg",
+              "title": "Value",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "type": "number",
+              "style": {}
+            },
+            {
+              "name": "interface~discard.packets.sparkline",
+              "title": " ",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "sparkline"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~discard.packets.avg"
+          }
+        },
+        "sparkline": "yes"
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000001284,
+      "visualization.name": "Top 10 Interfaces by Average Traffic",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "Grid",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "interface~traffic.bits.per.sec",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~in.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "interface~out.traffic.utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "monitor",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface",
+              "title": "Interface",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {},
+              "type": "interface"
+            },
+            {
+              "name": "interface~traffic.bits.per.sec.avg",
+              "title": "Total Traffic",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {}
+            },
+            {
+              "name": "interface~in.traffic.utilization.percent.avg",
+              "title": "IN (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge",
+                  "classes": [
+                    "success"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "interface~out.traffic.utilization.percent.avg",
+              "title": "OUT (%)",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "yes",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "style": {
+                "inline.chart": {
+                  "type": "gauge"
+                }
+              }
+            }
+          ],
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "interface~traffic.bits.per.sec.avg"
+          }
+        }
+      }
+    }
+  ]
+}

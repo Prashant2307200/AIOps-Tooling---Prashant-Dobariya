@@ -1,0 +1,59 @@
+{
+  "cisco.meraki.radio" : [
+    {
+      "metric" : "Status",
+      "metric.name" : "cisco.meraki.radio.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Bands",
+      "metric.name" : "cisco.meraki.radio.bands",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Network Id",
+      "metric.name" : "cisco.meraki.radio.network.id",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "MAC Address",
+      "metric.name" : "cisco.meraki.radio.mac.address",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Model",
+      "metric.name" : "cisco.meraki.radio.model",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Public IP Address",
+      "metric.name" : "cisco.meraki.radio.public.ip.address",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Upload Data Bytes Per Sec",
+      "metric.name" : "cisco.meraki.radio.upload.data.bytes.per.sec",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Download Data Bytes Per Sec",
+      "metric.name" : "cisco.meraki.radio.download.data.bytes.per.sec",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Average Data Bytes Per Sec",
+      "metric.name" : "cisco.meraki.radio.average.data.bytes.per.sec",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric" : "Clients",
+      "metric.name" : "cisco.meraki.radio.clients",
+      "metric.type" : "Count",
+      "is.random" : "yes"
+    }
+  ]
+}

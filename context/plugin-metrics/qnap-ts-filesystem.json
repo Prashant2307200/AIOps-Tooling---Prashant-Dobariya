@@ -1,0 +1,80 @@
+{
+  "qnap.ts": [
+    {
+      "metric": "Qnap TS Drives",
+      "instance.metric": "no",
+      "metric.name": "qnap.ts.drives",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Qnap TS File Systems",
+      "instance.metric": "no",
+      "metric.name": "qnap.ts.file.systems",
+      "metric.type": "Count"
+    }
+  ],
+  "qnap.ts.file.system": [
+    {
+      "metric": "Qnap TS File System",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.file.system",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Qnap TS File System Access",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.file.system.access",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Qnap TS File System Bootable",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.file.system.bootable",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Qnap TS File System Mount Point",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.file.system.mount.point",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Qnap TS File System Storage Index",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.file.system.storage.index",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Qnap TS File System Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.file.system.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "qnap.ts.hard.drive": [
+    {
+      "metric": "Qnap TS Hard Drive",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.hard.drive",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Qnap TS Hard Drive Description",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.hard.drive.description",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Qnap TS Hard Drive Health",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.hard.drive.health",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Qnap TS Hard Drive Model",
+      "instance.metric": "yes",
+      "metric.name": "qnap.ts.hard.drive.model",
+      "metric.type": "String"
+    }
+  ]
+}

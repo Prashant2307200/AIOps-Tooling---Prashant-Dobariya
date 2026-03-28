@@ -1,0 +1,104 @@
+{
+  "prism": [
+
+    {
+      "instance.metric": "no",
+      "metric": "prism hosts",
+      "metric.name": "prism.hosts",
+      "metric.type": "Count"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "prism VMs",
+      "metric.name": "prism.vms",
+      "metric.type": "Count"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "prism powered off VMs",
+      "metric.name": "prism.powered.off.vms",
+      "metric.type": "Count"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "prism powered on VMs",
+      "metric.name": "prism.powered.on.vms",
+      "metric.type": "Count"
+    }
+  ],
+  "prism.vm": [
+
+    {
+      "instance.metric": "no",
+      "metric": "vm name",
+      "metric.name": "prism.vm",
+      "metric.type": "String"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "VM IP address",
+      "metric.name": "prism.vm.ip",
+      "metric.type": "String",
+      "is.random": "yes"
+
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "VM host name",
+      "metric.name": "prism.vm.host.name",
+      "metric.type": "String",
+      "is.random": "yes"
+
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "VM host IP address",
+      "metric.name": "prism.vm.host.ip",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "VM status",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "prism.host": [
+
+    {
+      "instance.metric": "no",
+      "metric": "host name",
+      "metric.name": "prism.host",
+      "metric.type": "String"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "pHost cluster name",
+      "metric.name": "prism.host.cluster.name",
+      "metric.type": "String"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "Host IP address",
+      "metric.name": "prism.host.ip",
+      "metric.type": "String"
+    },
+
+    {
+      "instance.metric": "no",
+      "metric": "Host state",
+      "metric.name": "prism.host.state",
+      "metric.type": "String"
+    }
+  ]
+}

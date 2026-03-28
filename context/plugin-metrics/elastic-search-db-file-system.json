@@ -1,0 +1,75 @@
+{
+  "elasticsearch": [
+    {
+      "metric": "Filesystem Read Bytes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.fs.io.read.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "metric": "Filesystem Read Operations",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.fs.io.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Filesystem Write Bytes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.fs.io.write.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "metric": "Filesystem Write Operations",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.fs.io.writes",
+      "metric.type": "Count"
+    }
+  ],
+  "elasticsearch.node.breaker": [
+    {
+      "metric": "Breaker",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.breaker",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Breaker size (bytes)",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.breaker.limit.size.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "metric": "Breaker tripped count",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.breaker.tripped",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Breaker user (bytes)",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.breaker.used.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "elasticsearch.node.cache": [
+    {
+      "metric": "Breaker",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.cache",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Breaker",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.cache.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Breaker",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.cache.evictions",
+      "metric.type": "Count"
+    }
+  ]
+}
+ 

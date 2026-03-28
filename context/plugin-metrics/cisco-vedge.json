@@ -1,0 +1,60 @@
+{
+  "cisco.vedge" : [
+    {
+      "metric" : "Health Status",
+      "metric.name" : "cisco.vedge.health.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Reachability Status",
+      "metric.name" : "cisco.vedge.reachability.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Sync Status",
+      "metric.name" : "cisco.vedge.sync.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "CPUs",
+      "metric.name" : "cisco.vedge.cpus",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "CPU Percent",
+      "metric.name" : "cisco.vedge.cpu.percent",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Memory Used Percent",
+      "metric.name" : "cisco.vedge.memory.used.percent",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Control Connections",
+      "metric.name" : "cisco.vedge.control.connections",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "BFD Sessions Up",
+      "metric.name" : "cisco.vedge.bfd.up.sessions",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "BFD Sessions Down",
+      "metric.name" : "cisco.vedge.bfd.down.sessions",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Site Id",
+      "metric.name" : "cisco.vedge.site.id",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Site Name",
+      "metric.name" : "cisco.vedge.site.name",
+      "metric.type" : "String",
+      "is.random" : "yes"
+    }
+  ]
+}

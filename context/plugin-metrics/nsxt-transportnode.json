@@ -1,0 +1,296 @@
+{
+  "nsxt.transport.node": [
+    {
+      "metric": "NSX-T Transport Node",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Status",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node IP",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Type",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Transport Zone Count",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.transport.zone",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Tunnel Endpoints",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.tunnel.endpoints",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Host Switches",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.host.switches",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Tunnel Status",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.tunnel.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Agent Status",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.agent.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Agent Up Count",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.agent.up",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Agent Down Count",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.agent.down",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Physical NICs",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.physical.nics",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Connected Router",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.connected.router",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Disk Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Disk Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Memory Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Cache Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.cache.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Swap Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.swap.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Swap Memory capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.swap.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.mem.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node CPU Cores",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Down BFD Admin Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.down.admin.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Down BFD Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.down.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Init BFD Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.init.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Up BFD Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.up.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Diagnostic BFD Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.diagnostic.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Path Down BFD Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.path.down.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Average DPDK Cpu Utilization",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.average.dpdk.cpu.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Average Non DPDK Cpu Utilization",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.average.non.dpdk.cpu.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node BFD Concatenated Path Down Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.concatenated.path.down.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node BFD Control Detection Time Expired",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.control.detection.time.expired",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node BFD Echo Function Failed",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.echo.function.failed",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node BFD Forward Plane Reset",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.forward.plane.reset",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node BFD Neighbour Signalled Down Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.neighbour.signalled.down.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node BFD Reverse Concatenated Path Down Sessions",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.bfd.reverse.concatenated.path.down.sessions",
+      "metric.type": "Count"
+    }
+  ],
+  "nsxt.transport.node.filesystem": [
+    {
+      "metric": "NSX-T Transport Node Filesystem ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Filesystem Node IP",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem.node.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Filesystem Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Filesystem Mount",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem.mount",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Filesystem Type",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Node Filesystem Total Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Node Filesystem Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.node.filesystem.used.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "nsxt.transport.zone": [
+    {
+      "metric": "NSX-T Transport Zone ID",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.zone",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Zone Name",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.zone.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Zone Type",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.zone.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NSX-T Transport Zone Node Count",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.zone.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NSX-T Transport Zone Logical Switch Count",
+      "instance.metric": "yes",
+      "metric.name": "nsxt.transport.zone.logical.switch",
+      "metric.type": "Count"
+    }
+  ]
+}

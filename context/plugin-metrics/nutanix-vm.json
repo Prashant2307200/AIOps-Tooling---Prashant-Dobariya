@@ -1,0 +1,194 @@
+{
+  "nutanix.vm": [
+    {
+      "instance.metric": "no",
+      "metric": "VM",
+      "metric.name": "nutanix.vm",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM IP",
+      "metric.name": "nutanix.vm.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Description",
+      "metric.name": "nutanix.vm.description",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Disk Capacity In Bytes",
+      "metric.name": "nutanix.vm.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Reserved Capacity Bytes",
+      "metric.name": "nutanix.vm.reserved.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Memory Capacity Bytes",
+      "metric.name": "nutanix.vm.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM CPU Percent",
+      "metric.name": "nutanix.vm.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM CPUs",
+      "metric.name": "nutanix.vm.cpus",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Virtual Disks",
+      "metric.name": "nutanix.vm.virtual.disks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Network adapters",
+      "metric.name": "nutanix.vm.network.adapters",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Cluster UUID",
+      "metric.name": "nutanix.vm.cluster.uuid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Memory Usage Percent",
+      "metric.name": "nutanix.vm.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM UUID",
+      "metric.name": "nutanix.vm.uuid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Power State",
+      "metric.name": "nutanix.vm.power.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Guest OS",
+      "metric.name": "nutanix.vm.guest.os",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Host Name",
+      "metric.name": "nutanix.vm.host.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Host UUID",
+      "metric.name": "nutanix.vm.host.uuid",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Write IOPS",
+      "metric.name": "nutanix.vm.io.write.ops.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Read IOPS",
+      "metric.name": "nutanix.vm.io.read.ops.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM IOPS",
+      "metric.name": "nutanix.vm.io.ops.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM IO Latency",
+      "metric.name": "nutanix.vm.io.latency.ms",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM IO Read Bandwidth",
+      "metric.name": "nutanix.vm.io.read.bytes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM IO Write Bandwidth",
+      "metric.name": "nutanix.vm.io.write.bytes.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Controller Write IOPS",
+      "metric.name": "nutanix.vm.controller.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Controller Read IOPS",
+      "metric.name": "nutanix.vm.controller.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Controller IOPS",
+      "metric.name": "nutanix.vm.controller.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Controller IO Latency",
+      "metric.name": "nutanix.vm.controller.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Controller IO Bandwidth",
+      "metric.name": "nutanix.vm.controller.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Cluster Name",
+      "metric.name": "nutanix.vm.cluster",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VM Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ]
+}

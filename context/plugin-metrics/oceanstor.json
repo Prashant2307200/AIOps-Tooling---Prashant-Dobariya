@@ -1,0 +1,524 @@
+{
+  "oceanstor.storage": [
+    {
+      "instance.metric": "yes",
+      "metric": "Storage",
+      "metric.name": "oceanstor.storage",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Storage Type",
+      "metric.name": "oceanstor.storage.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Storage Status",
+      "metric.name": "oceanstor.storage.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Used Capacity (bytes)",
+      "metric.name": "oceanstor.storage.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total Capacity (bytes)",
+      "metric.name": "oceanstor.storage.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Storage Version",
+      "metric.name": "oceanstor.storage.version",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.device": [
+    {
+      "instance.metric": "yes",
+      "metric": "Device",
+      "metric.name": "oceanstor.storage.device",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "System Description",
+      "metric.name": "oceanstor.storage.device.system.description",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SysObjectID",
+      "metric.name": "oceanstor.storage.device.system.object.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Uptime (seconds)",
+      "metric.name": "oceanstor.storage.device.system.uptime.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Device Type",
+      "metric.name": "oceanstor.storage.device.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "oceanstor.storage.device.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Used Capacity (bytes)",
+      "metric.name": "oceanstor.storage.device.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total Capacity (bytes)",
+      "metric.name": "oceanstor.storage.device.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Version",
+      "metric.name": "oceanstor.storage.device.version",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.host": [
+    {
+      "instance.metric": "yes",
+      "metric": "Host",
+      "metric.name": "oceanstor.storage.host",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Name",
+      "metric.name": "oceanstor.storage.host.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "oceanstor.storage.host.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Health Status",
+      "metric.name": "oceanstor.storage.host.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Running Status",
+      "metric.name": "oceanstor.storage.host.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Operating System",
+      "metric.name": "oceanstor.storage.host.operating.system",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "IP Address",
+      "metric.name": "oceanstor.storage.host.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Name",
+      "metric.name": "oceanstor.storage.host.network.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Model",
+      "metric.name": "oceanstor.storage.host.model",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.controller": [
+    {
+      "instance.metric": "yes",
+      "metric": "Controller",
+      "metric.name": "oceanstor.storage.controller",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Controller Name",
+      "metric.name": "oceanstor.storage.controller.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "oceanstor.storage.controller.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Health Status",
+      "metric.name": "oceanstor.storage.controller.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Running Status",
+      "metric.name": "oceanstor.storage.controller.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Software Version",
+      "metric.name": "oceanstor.storage.controller.software.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature (°C)",
+      "metric.name": "oceanstor.storage.controller.temperature.celsius",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Is Master",
+      "metric.name": "oceanstor.storage.controller.is.master",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Electronic Label",
+      "metric.name": "oceanstor.storage.controller.e.label",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "PCB Version",
+      "metric.name": "oceanstor.storage.controller.pcb.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "BMC Version",
+      "metric.name": "oceanstor.storage.controller.bmc.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Logic Version",
+      "metric.name": "oceanstor.storage.controller.logic.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "BIOS Version",
+      "metric.name": "oceanstor.storage.controller.bios.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Memory Size (bytes)",
+      "metric.name": "oceanstor.storage.controller.memory.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CPU Info",
+      "metric.name": "oceanstor.storage.controller.cpu.info",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Voltage (mV)",
+      "metric.name": "oceanstor.storage.controller.voltage.milli.volts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "NFSv3 ID",
+      "metric.name": "oceanstor.storage.controller.performance.nfsv3.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "NFSv3 OPS",
+      "metric.name": "oceanstor.storage.controller.performance.nfsv3.ops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "NFSv3 B/s",
+      "metric.name": "oceanstor.storage.controller.performance.nfsv3.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "NFSv4 ID",
+      "metric.name": "oceanstor.storage.controller.performance.nfsv4.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "NFSv4 OPS",
+      "metric.name": "oceanstor.storage.controller.performance.nfsv4.ops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "NFSv4 B/s",
+      "metric.name": "oceanstor.storage.controller.performance.nfsv4.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SMBv1 ID",
+      "metric.name": "oceanstor.storage.controller.performance.smbv1.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SMBv1 OPS",
+      "metric.name": "oceanstor.storage.controller.performance.smbv1.ops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SMBv1 B/s",
+      "metric.name": "oceanstor.storage.controller.performance.smbv1.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SMBv2 ID",
+      "metric.name": "oceanstor.storage.controller.performance.smbv2.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SMBv2 OPS",
+      "metric.name": "oceanstor.storage.controller.performance.smbv2.ops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SMBv2 B/s",
+      "metric.name": "oceanstor.storage.controller.performance.smbv2.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Health Status",
+      "metric.name": "oceanstor.storage.controller.info.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Running Status",
+      "metric.name": "oceanstor.storage.controller.info.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CPU",
+      "metric.name": "oceanstor.storage.controller.info.cpu",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Location",
+      "metric.name": "oceanstor.storage.controller.info.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Role",
+      "metric.name": "oceanstor.storage.controller.info.role",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CPU Usage (%)",
+      "metric.name": "oceanstor.storage.controller.info.cpu.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Memory Usage (%)",
+      "metric.name": "oceanstor.storage.controller.info.memory.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Voltage (mV)",
+      "metric.name": "oceanstor.storage.controller.info.voltage.milli.volts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Software Version",
+      "metric.name": "oceanstor.storage.controller.info.software.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info PCB Version",
+      "metric.name": "oceanstor.storage.controller.info.pcb.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SES Version",
+      "metric.name": "oceanstor.storage.controller.info.ses.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info BMC Version",
+      "metric.name": "oceanstor.storage.controller.info.bmc.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Logic Version",
+      "metric.name": "oceanstor.storage.controller.info.logic.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info BIOS Version",
+      "metric.name": "oceanstor.storage.controller.info.bios.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Info Electronic Label",
+      "metric.name": "oceanstor.storage.controller.info.e.label",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.cache": [
+    {
+      "instance.metric": "yes",
+      "metric": "Cache",
+      "metric.name": "oceanstor.storage.cache",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Capacity (bytes)",
+      "metric.name": "oceanstor.storage.cache.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "High Water Level (%)",
+      "metric.name": "oceanstor.storage.cache.high.water.level.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Low Water Level (%)",
+      "metric.name": "oceanstor.storage.cache.low.water.level.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Row Status",
+      "metric.name": "oceanstor.storage.cache.row.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Read Utilization (%)",
+      "metric.name": "oceanstor.storage.cache.perf.read.utilization.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write Utilization (%)",
+      "metric.name": "oceanstor.storage.cache.perf.write.utilization.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Mirror Write Util (%)",
+      "metric.name": "oceanstor.storage.cache.perf.mirror.write.util.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Hit Ratio (%)",
+      "metric.name": "oceanstor.storage.cache.perf.hit.ratio.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "oceanstor.storage.exp.board": [
+    {
+      "instance.metric": "yes",
+      "metric": "Expansion Board",
+      "metric.name": "oceanstor.storage.exp.board",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "oceanstor.storage.exp.board.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Health Status",
+      "metric.name": "oceanstor.storage.exp.board.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Running Status",
+      "metric.name": "oceanstor.storage.exp.board.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Model",
+      "metric.name": "oceanstor.storage.exp.board.model",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Logic Version",
+      "metric.name": "oceanstor.storage.exp.board.logic.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "PCB Version",
+      "metric.name": "oceanstor.storage.exp.board.pcb.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SES Version",
+      "metric.name": "oceanstor.storage.exp.board.ses.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Electronic Label",
+      "metric.name": "oceanstor.storage.exp.board.e.label",
+      "metric.type": "String"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "mssql.log.shipping": [
+    {
+      "metric": "MSSQL Log Shipping Database Type",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.database.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Log Shipping Database Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.database.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Log Shipping Last Backup Duration Seconds",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.last.backup.duration.seconds",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Log Shipping Last Backedup File",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.last.backedup.file",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Log Shipping Last Copy Duration Seconds",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.last.copy.duration.seconds",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Log Shipping Last Copied File",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.last.copied.file",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Log Shipping Last Restore Duration Seconds",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.last.restore.duration.seconds",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Log Shipping Last Restored File",
+      "instance.metric": "yes",
+      "metric.name": "mssql.log.shipping.last.restored.file",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "mssql.alwayson": [
+    {
+      "metric": "MSSQL Alwayson Connected State",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.connected.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson Role",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.role",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson Operational State",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.operational.state",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "MSSQL Alwayson Availability Mode",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.availability.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson Failover Mode",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.failover.mode",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson Replica Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.replica.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Alwayson Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.alwayson.endpoint.url",
+      "metric.type": "String"
+    }
+  ],
+  "mssql.cluster": [
+    {
+      "metric": "MSSQL Cluster Node Name",
+      "instance.metric": "yes",
+      "metric.name": "mssql.cluster.node.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Cluster Node State",
+      "instance.metric": "yes",
+      "metric.name": "mssql.cluster.node.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MSSQL Cluster Node Is Owner",
+      "instance.metric": "yes",
+      "metric.name": "mssql.cluster.node.is.owner",
+      "metric.type": "Boolean"
+    }
+  ]
+}

@@ -1,0 +1,2408 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000004760,
+    "visualization.name": "Memory",
+    "visualization.description": "Total Memory",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.memory.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "dell.emc.vnx.processor.memory.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Total Memory",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "dell.emc.vnx.processor.memory.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "dell.emc.vnx.processor.memory.bytes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004761,
+    "visualization.name": "Disk",
+    "visualization.description": "Disk",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "dell.emc.vnx.processor.disks"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Disks",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "dell.emc.vnx.processor.disks.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "dell.emc.vnx.processor.disks"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004762,
+    "visualization.name": "Raid Groups",
+    "visualization.description": "Raid Groups",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.raid.groups",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "dell.emc.vnx.processor.raid.groups"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Raid Groups",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "dell.emc.vnx.processor.raid.groups.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "raid-group"
+          },
+          "color.data.point": "dell.emc.vnx.processor.raid.groups"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004763,
+    "visualization.name": "Pools",
+    "visualization.description": "Pools",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.pools",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "dell.emc.vnx.processor.pools"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Pools",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "dell.emc.vnx.processor.pools.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "cpg"
+          },
+          "color.data.point": "dell.emc.vnx.processor.pools"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004764,
+    "visualization.name": "Lun",
+    "visualization.description": "Lun",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.luns",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "dell.emc.vnx.processor.luns"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Lun",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "dell.emc.vnx.processor.luns.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "luns"
+          },
+          "color.data.point": "dell.emc.vnx.processor.luns"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004765,
+    "visualization.name": "Cache Page Size",
+    "visualization.description": "Cache Page Size",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.cache.page.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "dell.emc.vnx.processor.cache.page.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Cache Page Size",
+          "style": {
+            "font.size": "medium"
+          }
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "dell.emc.vnx.processor.cache.page.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "cache-page"
+          },
+          "color.data.point": "dell.emc.vnx.processor.cache.page.bytes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004766,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Monitor Availability",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      },
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": []
+  },
+  {
+    "_type": "0",
+    "id": 10000000004767,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "monitor.uptime.percent.avg"
+        }
+      }
+    }
+  },
+  {
+    "id": 10000000004768,
+    "_type": "0",
+    "visualization.name": "Hit Ratio",
+    "visualization.description": "Hit Ratio",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.cache.read.hit.ratio",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.cache.write.hit.ratio",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000004769,
+    "_type": "0",
+    "visualization.name": "Cache Page Size",
+    "visualization.description": "Cache Page Size",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.cache.page.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000004770,
+    "_type": "0",
+    "visualization.name": "Dirty Cache Pages",
+    "visualization.description": "Dirty Cache Pages",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.cache.dirty.page.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "id": 10000000004771,
+    "_type": "0",
+    "visualization.name": "FC Port Details",
+    "visualization.description": "FC Port Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~sp.name",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~id",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~link.status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~switch.present",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~switch.uid",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.fc.port~source.id",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "no",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port",
+            "title": "",
+            "show": "no",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~sp.name.last",
+            "title": "SP NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~id.last",
+            "title": "PORT ID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~link.status.last",
+            "title": "LINK STATUS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~status.last",
+            "title": "PORT STATUS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~switch.present.last",
+            "title": "SWITCH PRESENT",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~switch.uid.last",
+            "title": "SWITCH UID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "dell.emc.vnx.processor.fc.port~source.id.last",
+            "title": "SP SOURCE ID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004772,
+    "visualization.name": "Top Disk By Current Speed",
+    "visualization.description": "Top Disk By Current Speed",
+    "visualization.timeline.preference": "no",
+    "visualization.timeline": {
+      "relative.timeline": "today",
+      "visualization.time.range.inclusive": "no"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Pie",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.disk"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~speed.bytes.per.sec",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "vertical.legend": "no",
+        "line.width": 2,
+        "chart.label": "no",
+        "data.label.enabled": "no",
+        "points.enabled": "no",
+        "point.size": 4,
+        "line.style": "solid",
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.disk~speed.bytes.per.sec.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.disk"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004773,
+    "visualization.name": "Top Disk By Read Ops",
+    "visualization.description": "Top Disk By Read Ops",
+    "visualization.timeline.preference": "no",
+    "visualization.timeline": {
+      "relative.timeline": "today",
+      "visualization.time.range.inclusive": "no"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Pie",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.disk"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~read.operations",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "vertical.legend": "no",
+        "line.width": 2,
+        "chart.label": "no",
+        "data.label.enabled": "no",
+        "points.enabled": "no",
+        "point.size": 4,
+        "line.style": "solid",
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.disk~read.operations.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.disk"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004774,
+    "visualization.name": "Top Disk By Write Ops",
+    "visualization.description": "Top Disk By Write Ops",
+    "visualization.timeline.preference": "no",
+    "visualization.timeline": {
+      "relative.timeline": "today",
+      "visualization.time.range.inclusive": "no"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Pie",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.disk"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~write.operations",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "vertical.legend": "no",
+        "line.width": 2,
+        "chart.label": "no",
+        "data.label.enabled": "no",
+        "points.enabled": "no",
+        "point.size": 4,
+        "line.style": "solid",
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.disk~write.operations.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.disk"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004775,
+    "visualization.name": "Top Disk by Read Bytes",
+    "visualization.description": "Top Disk by Read Bytes",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.disk"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~read.bytes",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "dell.emc.vnx.processor.disk~read.bytes.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "dell.emc.vnx.processor.disk~read.bytes.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.disk~read.bytes.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.disk"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004776,
+    "visualization.name": "Top Disk by Write Bytes",
+    "visualization.description": "Top Disk by Write Bytes",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.disk"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~write.bytes",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "dell.emc.vnx.processor.disk~write.bytes.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "dell.emc.vnx.processor.disk~write.bytes.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.disk~write.bytes.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.disk"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004777,
+    "visualization.name": "Top Disk by Busy Ticks",
+    "visualization.description": "Top Disk by Busy Ticks",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.disk"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~busy.ticks",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "dell.emc.vnx.processor.disk~busy.ticks.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "dell.emc.vnx.processor.disk~busy.ticks.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.disk~busy.ticks.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.disk"
+    ]
+  },
+  {
+    "id": 10000000004778,
+    "_type": "0",
+    "visualization.name": "Disk Details",
+    "visualization.description": "Dell EMC VNX Disk Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.disk~state",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~raid.group.id",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~drive.type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~luns",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~read.operations",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~write.operations",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~read.requests",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~write.requests",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~speed.bytes.per.sec",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.disk~max.speed",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk",
+            "title": "DISK",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~state.last",
+            "title": "STATE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~capacity.bytes.last",
+            "title": "CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~raid.group.id.last",
+            "title": "RAID GROUP ID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~drive.type.last",
+            "title": "DRIVE TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~luns.last",
+            "title": "LUN IDS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6,
+            "type" : "port"
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~read.operations.last",
+            "title": "READ OPS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~write.operations.last",
+            "title": "WRITE OPS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~read.requests.last",
+            "title": "READ REQUEST",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 9
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~write.requests.last",
+            "title": "WRITE REQUEST",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 10
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~speed.bytes.per.sec.last",
+            "title": "CURRENT SPEED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 11
+          },
+          {
+            "name": "dell.emc.vnx.processor.disk~max.speed.last",
+            "title": "MAXIMUM SPEED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004779,
+    "visualization.name": "Top Pools by Capacity Utilization",
+    "visualization.description": "Top Pools by Capacity Utilization",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.pool"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.pool~used.capacity.bytes",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "dell.emc.vnx.processor.pool~used.capacity.bytes.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "dell.emc.vnx.processor.pool~used.capacity.bytes.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.pool~used.capacity.bytes.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.pool"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004780,
+    "visualization.name": "Top Pools by Disk",
+    "visualization.description": "Top Pools by Disk",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.pool"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.pool~disks",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "dell.emc.vnx.processor.pool~disks.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "dell.emc.vnx.processor.pool~disks.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.pool~disks.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.pool"
+    ]
+  },
+  {
+    "_type": "0",
+    "id": 10000000004781,
+    "visualization.name": "Top Pools by Lun",
+    "visualization.description": "Top Pools by Lun",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "TopN",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {},
+          "drill.down.filter": {}
+        },
+        "visualization.result.by": [
+          "dell.emc.vnx.processor.pool"
+        ],
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.pool~luns",
+            "aggregator": "avg"
+          }
+        ]
+      }
+    ],
+    "child.visualization": "Tree View",
+    "visualization.properties": {
+      "grid": {
+        "sorting.column": "dell.emc.vnx.processor.pool~luns.avg",
+        "sorting.order": "desc",
+        "visualization.grid.properties.required": "no",
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "small"
+        },
+        "columns": [
+          {
+            "name": "dell.emc.vnx.processor.pool~luns.avg",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "style": {}
+          }
+        ],
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "dell.emc.vnx.processor.pool~luns.avg"
+        }
+      }
+    },
+    "visualization.result.by": [
+      "dell.emc.vnx.processor.pool"
+    ]
+  },
+  {
+    "id": 10000000004782,
+    "_type": "0",
+    "visualization.name": "Pool Details",
+    "visualization.description": "Dell EMC VNX Pool Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.pool~name",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~state",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~status",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~raid.type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~disk.type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~user.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~used.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~free.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~disk.names",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.pool~lun.ids",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool",
+            "title": "ID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~name.last",
+            "title": "NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~state.last",
+            "title": "STATE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~status.last",
+            "title": "STATUS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~raid.type.last",
+            "title": "RAID TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~disk.type.last",
+            "title": "DISK TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~user.capacity.bytes.last",
+            "title": "USER CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~capacity.bytes.last",
+            "title": "RAW CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~used.capacity.bytes.last",
+            "title": "USED CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 9
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~free.capacity.bytes.last",
+            "title": "FREE CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 10
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~disk.names.last",
+            "title": "DISK",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 11,
+            "type": "port"
+          },
+          {
+            "name": "dell.emc.vnx.processor.pool~lun.ids.last",
+            "title": "LUN IDs",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 12,
+            "type": "port"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 10000000004783,
+    "_type": "0",
+    "visualization.name": "Raid Group Details",
+    "visualization.description": "Dell EMC VNX Raid Group Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~drive.type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~user.capacity.blocks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~free.capacity.blocks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~used.capacity.blocks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~disks",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.raid.group~luns",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group",
+            "title": "ID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~type.last",
+            "title": "RAID TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~drive.type.last",
+            "title": "DRIVE TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~user.capacity.blocks.last",
+            "title": "USER CAPACITY BLOCKS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~free.capacity.blocks.last",
+            "title": "FREE BLOCKS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~used.capacity.blocks.last",
+            "title": "USED BLOCKS",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~disks.last",
+            "title": "DISK ASSOCIATED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7,
+            "type": "port"
+          },
+          {
+            "name": "dell.emc.vnx.processor.raid.group~luns.last",
+            "title": "LUNS CREATED",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8,
+            "type": "port"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 10000000004784,
+    "_type": "0",
+    "visualization.name": "LUN Details",
+    "visualization.description": "Dell EMC VNX LUN Details",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "Grid",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "dell.emc.vnx.processor.lun~name",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~state",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~current.owner",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~default.owner",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~user.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~used.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~is.thin",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~is.private",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~pool.name",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "dell.emc.vnx.processor.lun~raid.type",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "grid": {
+        "searchable": "yes",
+        "column.selection": "no",
+        "header": "yes",
+        "style": {
+          "header.font.size": "medium"
+        },
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "sortable": "no",
+            "disable": "yes",
+            "resizable": "no",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun",
+            "title": "ID",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "yes",
+            "resizable": "yes",
+            "selectable": "no",
+            "orderable": "no"
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~name.last",
+            "title": "NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 2
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~state.last",
+            "title": "STATE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 3
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~current.owner.last",
+            "title": "CURRENT OWNER",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 4
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~default.owner.last",
+            "title": "DEFAULT OWNER",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 5
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~user.capacity.bytes.last",
+            "title": "USER CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 6
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~used.capacity.bytes.last",
+            "title": "USED CAPACITY",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 7
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~is.thin.last",
+            "title": "IS THIN",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 8
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~is.private.last",
+            "title": "IS PRIVATE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 9
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~pool.name.last",
+            "title": "POOL NAME",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 10
+          },
+          {
+            "name": "dell.emc.vnx.processor.lun~raid.type.last",
+            "title": "RAID TYPE",
+            "show": "yes",
+            "sortable": "yes",
+            "disable": "no",
+            "resizable": "yes",
+            "selectable": "yes",
+            "orderable": "yes",
+            "position": 11
+          }
+        ]
+      }
+    }
+  }
+]

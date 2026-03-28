@@ -1,0 +1,55 @@
+{
+  "esxi.sensor": [
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.type",
+      "metric.name": "esxi.sensor.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor",
+      "metric.name": "esxi.sensor",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.health",
+      "metric.name": "esxi.sensor.health",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.last_updated.timestamp",
+      "metric.name": "esxi.sensor.last.updated.timestamp",
+      "metric.type": "String",
+      "is.random": "yes"
+    }
+  ],
+  "esxi.sensor.2": [
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.current",
+      "metric.name": "esxi.sensor.current",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.voltage",
+      "metric.name": "esxi.sensor.voltage",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.unit",
+      "metric.name": "esxi.sensor.unit",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "esxi.sensor.value",
+      "metric.name": "esxi.sensor.value",
+      "metric.type": "String"
+    }
+  ]
+}

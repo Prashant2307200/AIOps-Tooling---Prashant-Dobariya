@@ -1,0 +1,438 @@
+{
+  "ha.proxy.backend": [
+    {
+      "metric": "Ha Proxy Backend Server Name",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.server.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Backend Queue Connections",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.queue.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Queue Maximum Connections",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.queue.maximum.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Session Connections Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.session.connections.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "ha proxy backend",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Backend Session Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.session.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Ha Proxy Backend Received Bytes Rate",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Sent Bytes Rate",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Denied Requests",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.denied.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Denied Responses",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.denied.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Request Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.request.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Response Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.response.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Connection Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.connection.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Http Client Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.http.client.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Http Server Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.http.server.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Retried Connections",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.retried.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Redispatch Requests",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.redispatch.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Status",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Backend Response Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.response.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Queue Response Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.queue.response.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Pid",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.pid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Down Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.down.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Active Servers",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.active.servers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Backup Servers",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.backup.servers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Last Uptime Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.last.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Backend Last Uptime",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.last.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Backend Queue Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.backend.queue.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "ha.proxy.frontend": [
+    {
+      "metric": "Ha Proxy Frontend Server Name",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.server.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Frontend Queue Connections",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.queue.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Queue Maximum Connections",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.queue.maximum.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Session Connections Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.session.connections.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Session Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.session.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Ha Proxy Frontend Received Bytes Rate",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Sent Bytes Rate",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Denied Requests",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.denied.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Denied Responses",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.denied.responses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Request Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.request.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Response Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.response.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Connection Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.connection.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Http Client Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.http.client.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Http Server Errors",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.http.server.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Retried Connections",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.retried.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Redispatch Requests",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.redispatch.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Status",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Frontend Response Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.response.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Queue Response Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.queue.response.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Pid",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.pid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Down Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.down.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Active Servers",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.active.servers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Backup Servers",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.backup.servers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Last Uptime Sec",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.last.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Frontend Last Uptime",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.last.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Frontend",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Frontend Queue Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "ha.proxy.frontend.queue.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "ha.proxy": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "ha.proxy.queue.size",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.queue.size",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "ha.proxy.version",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Name",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Release Date",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.release.date",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Num Process",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.num.process",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Pid",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.pid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Uptime",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ha Proxy Current Connections",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.current.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Current Ssl Connections",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.current.ssl.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Used Pipes",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.used.pipes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Free Pipes",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.free.pipes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Connections Per Sec",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.connections.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Sessions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.sessions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Tasks",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ha Proxy Idle Percent",
+      "instance.metric": "no",
+      "metric.name": "ha.proxy.idle.percent",
+      "metric.type": "Count"
+    }
+  ]
+}

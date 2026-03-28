@@ -1,0 +1,755 @@
+{
+  "exchange.2010": [
+    {
+      "metric": "Exchange2010 Mailbox Role Active Client Logons",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.active.client.logons",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Client Rpc Fails Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.client.rpc.fails.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Client Rpc Server Busy Fails Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.client.rpc.server.busy.fails.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Hub Retry Servers",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.hub.retry.servers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Active Connections",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.active.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Active Users",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.active.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Information Store Rpc Backoff Clients Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.information.store.rpc.backoff.clients.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Replication Receive Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.replication.receive.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Log Copy Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.log.copy.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Search Slow Finds",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.search.slow.finds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Search Tasks Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.search.tasks.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Slow Query Processor Threads",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.slow.query.processor.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Slow Search Threads",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.slow.search.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Information Store Mailbox Queued Messages",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.information.store.mailbox.queued.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Information Store Public Queued Messages",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.information.store.public.queued.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Document Indexing Time Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.document.indexing.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Content Obtain Rpc Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.content.obtain.rpc.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Mailbox Role Index Service Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.index.service.cpu.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "exchange.mailbox.role": [
+    {
+      "metric": "Exchange2010 Mailbox Role Search Index Service Bytes",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.mailbox.role.search.index.service.bytes",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Witness Share In Use",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.witness.share.in.use",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rpc Request Sends Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rpc.request.sends.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rpc Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rpc.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rop Outstanding Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rop.outstanding.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Operational Servers",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.operational.servers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Dag",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.dag",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Calendar Attendant Failed Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.calendar.attendant.failed.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Primary Active Manager",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.primary.active.manager",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mail Succeed Submissions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.mail.succeed.submissions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Log Replay Pending Syncs Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.log.replay.pending.syncs.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rpc Outstanding Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rpc.outstanding.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Alternate Witness Server",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.alternate.witness.server",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rop Failed Request Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rop.failed.request.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Network Names",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.network.names",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mail Temporary Failed Submissions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.mail.temporary.failed.submissions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Replay Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.replay.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Alternate Witness Directory",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.alternate.witness.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailboxes",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.mailboxes",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Search Service Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.search.service.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Log Replay Generations Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.log.replay.generations.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mail Failed Submissions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.mail.failed.submissions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Resource Booking Failed Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.resource.booking.failed.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rpc Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rpc.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Interface Rpc Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.interface.rpc.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Version",
+      "instance.metric": "no",
+      "metric.name": "exchange.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Calendar Attendant Processing Time",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.calendar.attendant.processing.time",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Dag Witness Directory",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.dag.witness.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Copy Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.copy.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rpc Slow Request Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rpc.slow.request.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Witness Server",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.witness.server",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Resource Booking Attendant Processing Time",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.resource.booking.attendant.processing.time",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Information Store Rpc Slow Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.information.store.rpc.slow.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Log Copy Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.log.copy.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Search Service Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.search.service.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Replication Port",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.replication.port",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.started.time",
+      "metric.type": "Strings"
+    },
+    {
+      "metric": "uptime sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ],
+  "exchange.mailbox.role.2016": [
+    {
+      "metric": "Exchange Mailbox Role Log Write Bytes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.log.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Log Record Stalls Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.log.record.stalls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Database Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.database.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Database Page Fault Stalls Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.database.page.fault.stalls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Log Waiting Threads",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.log.waiting.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Database Write Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.database.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Database Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.database.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Io Log Write Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.io.log.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Database Version Bucket Allocations",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.database.version.bucket.allocations",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Database Read Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.database.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Io Log Read Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.mailbox.role.io.log.read.latency.ms",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.mailbox.role.mailbox.assistant.database": [
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Database",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.database",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Database Processing Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.database.processing.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Database Event Polls Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.database.event.polls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Database Event Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.database.event.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Database Processes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.database.processes.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.mailbox.role.replication.check": [
+    {
+      "metric": "Exchange Mailbox Role Replication Check",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.replication.check",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Replication Check Error",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.replication.check.error",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Replication Check Result",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.replication.check.result",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Replication Check Server",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.replication.check.server",
+      "metric.type": "String"
+    }
+  ],
+  "exchange.mailbox.role.mailbox.database": [
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database mailboxes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.mailboxes",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Server",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.server",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Status",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database White Space Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.white.space.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Replay Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.replay.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Copy Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.copy.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Content Index State",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.content.index.state",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Last Inspected Log Time",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.last.inspected.log.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database Activation Preference",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.activation.preference",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.mailbox.role.mailbox.database.2016": [
+    {
+      "metric": "Exchange Mailbox Role Mailbox Database mailbox avg size bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.database.mailbox.avg.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.mailbox.role.mailbox.assistant": [
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Event Process Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.event.process.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Mailbox Role Mailbox Assistant Event Queue Length",
+      "instance.metric": "yes",
+      "metric.name": "exchange.mailbox.role.mailbox.assistant.event.queue.length",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.2016": [
+    {
+      "metric": "Exchange2016 Referral Rpc Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.referral.rpc.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Availability Free Or Busy Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.availability.free.or.busy.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Rpc Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.rpc.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Sync Active Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.sync.active.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Web Connection Attempts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.web.connection.attempts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Owa Search Time Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.owa.search.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Nspi Rpc Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.nspi.rpc.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Nspi Rpc Browse Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.nspi.rpc.browse.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Sync Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.sync.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Rpc Client Connections",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.rpc.client.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Availability Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.availability.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Web Connections",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.web.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Request Wait Time Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.request.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Sync Pending Commands",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.sync.pending.commands",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Worker Process Restarts",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.worker.process.restarts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Control Panel Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.control.panel.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Rpc Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.rpc.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Ping Pending Commands",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.ping.pending.commands",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Control Panel Outbound Proxy Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.control.panel.outbound.proxy.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Rpc Active Users",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.rpc.active.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Auto Discovery Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.auto.discovery.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Application Restarts",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.application.restarts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Rpc Operations Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.rpc.operations.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Owa Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.owa.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Rpc Users",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.rpc.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Webservice Requests Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.webservice.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2016 Queued Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.queued.requests",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange2016 Owa Unique Users",
+      "instance.metric": "no",
+      "metric.name": "exchange2016.owa.unique.users",
+      "metric.type": "Count"
+    }
+  ]
+}

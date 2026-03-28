@@ -1,0 +1,60 @@
+{
+  "oracle.asm.disk.group": [
+    {
+      "metric": "Oracle ASM Disk Group Number",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle ASM Disk Group",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle ASM Disk Group State",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle ASM Disk Group Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle ASM Disk Group Provisioned Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.provisioned.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle ASM Disk Group Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle ASM Disk Group Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle ASM Disk Group Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.used.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    },
+    {
+      "metric": "Oracle ASM Disk Group free Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.asm.disk.group.free.percent",
+      "metric.type": "Count",
+      "is.random" : "yes"
+    }
+  ]
+}

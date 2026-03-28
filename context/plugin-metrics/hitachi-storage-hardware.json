@@ -1,0 +1,330 @@
+{
+  "hitachi.storage.bkmf": [
+    {
+      "instance.metric": "yes",
+      "metric": "BKMF",
+      "metric.name": "hitachi.storage.bkmf",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "BKMF Status",
+      "metric.name": "hitachi.storage.bkmf.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "BKMF Type",
+      "metric.name": "hitachi.storage.bkmf.type",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.bkmf.battery": [
+    {
+      "instance.metric": "yes",
+      "metric": "Battery",
+      "metric.name": "hitachi.storage.bkmf.battery",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Backup Module Location",
+      "metric.name": "hitachi.storage.bkmf.battery.backup.module.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Battery Life Percent",
+      "metric.name": "hitachi.storage.bkmf.battery.life.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Battery Status",
+      "metric.name": "hitachi.storage.bkmf.battery.status",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.cache.flash.memory": [
+    {
+      "instance.metric": "yes",
+      "metric": "Flash Memory",
+      "metric.name": "hitachi.storage.cache.flash.memory",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Flash Memory Status",
+      "metric.name": "hitachi.storage.cache.flash.memory.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Flash Memory Type",
+      "metric.name": "hitachi.storage.cache.flash.memory.type",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage": [
+    {
+      "instance.metric": "no",
+      "metric": "Power Consumption Watts",
+      "metric.name": "hitachi.storage.power.consumption.watts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "UPS Mode",
+      "metric.name": "hitachi.storage.ups.mode",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.cache.memory": [
+    {
+      "instance.metric": "no",
+      "metric": "Cache Memory",
+      "metric.name": "hitachi.storage.cache.memory",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Cache Memory Capacity Bytes",
+      "metric.name": "hitachi.storage.cache.memory.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Cache Memory Status",
+      "metric.name": "hitachi.storage.cache.memory.status",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.channel.board": [
+    {
+      "instance.metric": "yes",
+      "metric": "Channel Board",
+      "metric.name": "hitachi.storage.channel.board",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Cable Material",
+      "metric.name": "hitachi.storage.channel.board.cable.material",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Cluster Number",
+      "metric.name": "hitachi.storage.channel.board.cluster.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "hitachi.storage.channel.board.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Max Port Speed",
+      "metric.name": "hitachi.storage.channel.board.max.port.speed",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Board Number",
+      "metric.name": "hitachi.storage.channel.board.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Ports",
+      "metric.name": "hitachi.storage.channel.board.ports",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "hitachi.storage.channel.board.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Type",
+      "metric.name": "hitachi.storage.channel.board.type",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.controller": [
+    {
+      "instance.metric": "yes",
+      "metric": "Controller",
+      "metric.name": "hitachi.storage.controller",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Charge Percent",
+      "metric.name": "hitachi.storage.controller.charge.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "IP Address",
+      "metric.name": "hitachi.storage.controller.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "hitachi.storage.controller.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Celsius",
+      "metric.name": "hitachi.storage.controller.temperature.celsius",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature Status",
+      "metric.name": "hitachi.storage.controller.temperature.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Type",
+      "metric.name": "hitachi.storage.controller.type",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.dbps": [
+    {
+      "instance.metric": "yes",
+      "metric": "DBPS",
+      "metric.name": "hitachi.storage.dbps",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "DBPS Status",
+      "metric.name": "hitachi.storage.dbps.status",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.dkb": [
+    {
+      "instance.metric": "yes",
+      "metric": "DKB",
+      "metric.name": "hitachi.storage.dkb",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "DKB Status",
+      "metric.name": "hitachi.storage.dkb.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "DKB Type",
+      "metric.name": "hitachi.storage.dkb.type",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.dkcps": [
+    {
+      "instance.metric": "yes",
+      "metric": "DKCPS",
+      "metric.name": "hitachi.storage.dkcps",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "DKCPS Status",
+      "metric.name": "hitachi.storage.dkcps.status",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.drive.box": [
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Box",
+      "metric.name": "hitachi.storage.drive.box",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Box LED",
+      "metric.name": "hitachi.storage.drive.box.led",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Drive Box Type",
+      "metric.name": "hitachi.storage.drive.box.type",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.hardware.drive": [
+    {
+      "instance.metric": "yes",
+      "metric": "Hardware Drive",
+      "metric.name": "hitachi.storage.hardware.drive",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Model Code",
+      "metric.name": "hitachi.storage.hardware.drive.model.code",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Recommended Replacement",
+      "metric.name": "hitachi.storage.hardware.drive.recommend.replacement",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "hitachi.storage.hardware.drive.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Usage",
+      "metric.name": "hitachi.storage.hardware.drive.usage",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.enclosure": [
+    {
+      "instance.metric": "yes",
+      "metric": "Enclosure",
+      "metric.name": "hitachi.storage.enclosure",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Enclosure Status",
+      "metric.name": "hitachi.storage.enclosure.status",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.lan.board": [
+    {
+      "instance.metric": "yes",
+      "metric": "LAN Board",
+      "metric.name": "hitachi.storage.lan.board",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "LAN Board Status",
+      "metric.name": "hitachi.storage.lan.board.status",
+      "metric.type": "String"
+    }
+  ]
+}

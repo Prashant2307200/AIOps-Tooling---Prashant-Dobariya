@@ -1,0 +1,405 @@
+{
+  "signature": "Grid/Application Status",
+  "count": 5,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000001207,
+      "visualization.name": "Application Status",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Application Status",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "object.type": "system.process",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "application",
+              "aggregator": "last"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "instance",
+              "title": "Instance",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "type",
+              "title": "Application Name",
+              "cellRender": "application_name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "status",
+              "title": "Status",
+              "cellRender": "status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ]
+        }
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.empty.view": "no"
+    },
+    {
+      "_type": "0",
+      "id": 10000000001082,
+      "visualization.name": "Application Status",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Application Status",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "object.type": "system.process",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "application",
+              "aggregator": "last"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "instance",
+              "title": "Instance",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "type",
+              "title": "Application Name",
+              "cellRender": "application_name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "status",
+              "title": "Status",
+              "cellRender": "status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ]
+        }
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.empty.view": "no"
+    },
+    {
+      "_type": "0",
+      "id": 10000000001145,
+      "visualization.name": "Application Status",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Application Status",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "object.type": "system.process",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "application",
+              "aggregator": "last"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "instance",
+              "title": "Instance",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "type",
+              "title": "Application Name",
+              "cellRender": "application_name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "status",
+              "title": "Status",
+              "cellRender": "status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ]
+        }
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.empty.view": "no"
+    },
+    {
+      "_type": "0",
+      "id": 10000000002347,
+      "visualization.name": "Application Status",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Application Status",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "object.type": "system.process",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "application",
+              "aggregator": "last"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "instance",
+              "title": "Instance",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "type",
+              "title": "Application Name",
+              "cellRender": "application_name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "status",
+              "title": "Status",
+              "cellRender": "status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ]
+        }
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.empty.view": "no"
+    },
+    {
+      "_type": "0",
+      "id": 10000000001061,
+      "visualization.name": "Application Status",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Grid",
+      "visualization.type": "Application Status",
+      "visualization.data.sources": [
+        {
+          "type": "availability",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "application",
+              "aggregator": "last"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "grid": {
+          "searchable": "yes",
+          "column.selection": "no",
+          "header": "yes",
+          "style": {
+            "header.font.size": "medium"
+          },
+          "columns": [
+            {
+              "name": "instance",
+              "title": "Instance",
+              "show": "no",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 1,
+              "style": {}
+            },
+            {
+              "name": "type",
+              "title": "Application Name",
+              "cellRender": "application_name",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 2,
+              "style": {}
+            },
+            {
+              "name": "status",
+              "title": "Status",
+              "cellRender": "status",
+              "show": "yes",
+              "sortable": "yes",
+              "disable": "no",
+              "resizable": "yes",
+              "selectable": "yes",
+              "orderable": "yes",
+              "position": 3,
+              "style": {}
+            }
+          ]
+        }
+      },
+      "visualization.result.by": [
+        "monitor"
+      ],
+      "visualization.empty.view": "no"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "dell.emc.vnx.processor": [
+    {
+      "metric": "VNX Processor RAID Groups",
+      "instance.metric": "no",
+      "metric.name": "dell.emc.vnx.processor.raid.groups",
+      "metric.type": "Count"
+    }
+  ],
+  "dell.emc.vnx.processor.raid.group": [
+    {
+      "metric": "VNX Processor RAID Group Id",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor RAID Group Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor RAID Group Disks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.disks",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor RAID Group Drive Type",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.drive.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor RAID Group Free Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.free.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor RAID Group LUNs",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.luns",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor RAID Group Type",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "VNX Processor RAID Group Used Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.used.capacity.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "VNX Processor RAID Group User Capacity Blocks",
+      "instance.metric": "yes",
+      "metric.name": "dell.emc.vnx.processor.raid.group.user.capacity.blocks",
+      "metric.type": "Count"
+    }
+  ]
+}

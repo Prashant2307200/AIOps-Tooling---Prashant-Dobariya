@@ -1,0 +1,284 @@
+{
+  "proxmox.ve.cluster": [
+    {
+      "metric": "Proxmox Ve Cluster Cpu Percent",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Current Votes",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.current.votes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Disk Used Percent",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Offline Nodes",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.offline.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Online Nodes",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.online.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Quorate",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.quorate",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Running Vms",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.running.vms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Stopped Vms",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.stopped.vms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vms",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.vms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Votes",
+      "instance.metric": "no",
+      "metric.name": "proxmox.ve.cluster.votes",
+      "metric.type": "Count"
+    }
+  ],
+  "proxmox.ve.cluster.node": [
+    {
+      "metric": "Proxmox Ve Cluster Node",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Cpu Cores",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Cpu Percent",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Disk Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.disk.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Disk Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Disk Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Id",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Ip",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.ip",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node State",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Storage Pool Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.storage.pool.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Storage Pool Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.storage.pool.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Storage Pools",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.storage.pools",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Started time Seconds",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Started Date",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.started.date",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Node Vms",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.node.vms",
+      "metric.type": "Count"
+    }
+  ],
+  "proxmox.ve.cluster.vm": [
+    {
+      "metric": "Proxmox Ve Cluster Vm",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Cpu Cores",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Cpu Percent",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Disk Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.disk.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Disk Read Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.disk.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Disk Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Disk Write Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.disk.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Memory Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Memory Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Name",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Network In Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.network.in.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Network Out Bytes",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.network.out.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Node",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Node Ip",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.node.ip",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm State",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Vm Uptime Seconds",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.vm.uptime.seconds",
+      "metric.type": "Count"
+    }
+  ]
+}

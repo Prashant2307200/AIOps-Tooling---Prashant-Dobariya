@@ -1,0 +1,344 @@
+{
+  "hitachi.storage.mp": [
+    {
+      "instance.metric": "yes",
+      "metric": "MP 63",
+      "metric.name": "hitachi.storage.mp",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "MP CBX",
+      "metric.name": "hitachi.storage.mp.cbx",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "MP CTL",
+      "metric.name": "hitachi.storage.mp.ctl",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "MP Location ID",
+      "metric.name": "hitachi.storage.mp.location.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "MP Unit ID",
+      "metric.name": "hitachi.storage.mp.unit.id",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage.virtual.storage": [
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Storage",
+      "metric.name": "hitachi.storage.virtual.storage",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Storage Model",
+      "metric.name": "hitachi.storage.virtual.storage.model",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Storage Resource Group IDs",
+      "metric.name": "hitachi.storage.virtual.storage.resource.group.ids",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Storage Serial Number",
+      "metric.name": "hitachi.storage.virtual.storage.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Virtual Storage Type ID",
+      "metric.name": "hitachi.storage.virtual.storage.type.id",
+      "metric.type": "String"
+    }
+  ],
+  "hitachi.storage": [
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Calculation End Time",
+      "metric.name": "hitachi.storage.efficiency.calculation.end.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Calculation Start Time",
+      "metric.name": "hitachi.storage.efficiency.calculation.start.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Storage Name",
+      "metric.name": "hitachi.storage.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Allocatable Open Volumes",
+      "metric.name": "hitachi.storage.allocatable.open.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Allocated Open Volumes",
+      "metric.name": "hitachi.storage.allocated.open.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Cache Memory Bytes",
+      "metric.name": "hitachi.storage.cache.memory.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Storage Capacity Bytes",
+      "metric.name": "hitachi.storage.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Disk Boards",
+      "metric.name": "hitachi.storage.disk.boards",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Accelerated Compression Ratio",
+      "metric.name": "hitachi.storage.efficiency.accelerated.compression.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Accelerated Reclaim Ratio",
+      "metric.name": "hitachi.storage.efficiency.accelerated.reclaim.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Accelerated Total Compression Ratio",
+      "metric.name": "hitachi.storage.efficiency.accelerated.total.compression.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Compression Ratio",
+      "metric.name": "hitachi.storage.efficiency.compression.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Dedupe Compression Ratio",
+      "metric.name": "hitachi.storage.efficiency.dedupe.compression.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Dedupe Reclaim Ratio",
+      "metric.name": "hitachi.storage.efficiency.dedupe.reclaim.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Provisioning Percent",
+      "metric.name": "hitachi.storage.efficiency.provisioning.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Ratio",
+      "metric.name": "hitachi.storage.efficiency.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Snapshot Ratio",
+      "metric.name": "hitachi.storage.efficiency.snapshot.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Efficiency Total Dedupe Ratio",
+      "metric.name": "hitachi.storage.efficiency.total.dedupe.ratio",
+      "metric.type": "Ratio"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "External Bytes",
+      "metric.name": "hitachi.storage.external.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "External Free Bytes",
+      "metric.name": "hitachi.storage.external.free.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "External Used Bytes",
+      "metric.name": "hitachi.storage.external.used.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Free Bytes",
+      "metric.name": "hitachi.storage.free.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Internal Bytes",
+      "metric.name": "hitachi.storage.internal.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Internal Free Bytes",
+      "metric.name": "hitachi.storage.internal.free.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Internal Used Bytes",
+      "metric.name": "hitachi.storage.internal.used.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Largest Parity Group Free Bytes",
+      "metric.name": "hitachi.storage.largest.parity.group.free.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Mainframe Volume Allocated Bytes",
+      "metric.name": "hitachi.storage.mainframe.volume.allocated.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Mainframe Volume Capacity Bytes",
+      "metric.name": "hitachi.storage.mainframe.volume.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Mainframe Volume Reserved Bytes",
+      "metric.name": "hitachi.storage.mainframe.volume.reserved.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Open Volume Capacity Bytes",
+      "metric.name": "hitachi.storage.open.volume.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Open Volumes",
+      "metric.name": "hitachi.storage.open.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Parity Group Free Bytes",
+      "metric.name": "hitachi.storage.parity.group.free.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Allocatable Bytes",
+      "metric.name": "hitachi.storage.physical.volume.allocatable.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Allocated Bytes",
+      "metric.name": "hitachi.storage.physical.volume.allocated.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Volume Reserved Bytes",
+      "metric.name": "hitachi.storage.physical.volume.reserved.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Reserved Open Volumes",
+      "metric.name": "hitachi.storage.reserved.open.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "RMI Server Version",
+      "metric.name": "hitachi.storage.rmi.server.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Spare Drives",
+      "metric.name": "hitachi.storage.spare.drives",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SVP Micro Version",
+      "metric.name": "hitachi.storage.svp.micro.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Used Bytes",
+      "metric.name": "hitachi.storage.used.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Used Percent",
+      "metric.name": "hitachi.storage.used.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Volume Allocatable Bytes",
+      "metric.name": "hitachi.storage.volume.allocatable.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Volume Allocated Bytes",
+      "metric.name": "hitachi.storage.volume.allocated.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Volume Capacity Bytes",
+      "metric.name": "hitachi.storage.volume.capacity.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Volume Reserved Bytes",
+      "metric.name": "hitachi.storage.volume.reserved.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Volume Unallocated Bytes",
+      "metric.name": "hitachi.storage.volume.unallocated.bytes",
+      "metric.type": "Bytes"
+    }
+  ]
+}

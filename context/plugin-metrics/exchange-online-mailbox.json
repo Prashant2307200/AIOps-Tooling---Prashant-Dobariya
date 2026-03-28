@@ -1,0 +1,115 @@
+{
+  "exchange.online.mailbox": [
+    {
+      "metric": "Exchange Online Mailbox",
+      "instance.metric": "yes",
+      "metric.name": "exchange.online.mailbox",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Online Mailbox Used Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "exchange.online.mailbox.used.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Online Mailbox Unread Messages",
+      "instance.metric": "yes",
+      "metric.name": "exchange.online.mailbox.unread.messages",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Online Mailbox Items",
+      "instance.metric": "yes",
+      "metric.name": "exchange.online.mailbox.items",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Online Mailbox Folders",
+      "instance.metric": "yes",
+      "metric.name": "exchange.online.mailbox.folders",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Online Mailbox Children Folders",
+      "instance.metric": "yes",
+      "metric.name": "exchange.online.mailbox.children.folders",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Principal Name",
+      "instance.metric": "yes",
+      "metric.name": "principal.name",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "exchange.online": [
+    {
+      "metric": "exchange online mailboxes",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.mailboxes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online mailbox active mailboxes",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.active.mailboxes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online email send",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.sent.emails",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online email receive",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.received.emails",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online email read",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.read.emails",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online mailbox storage used bytes",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.mailbox.storage.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online user active",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.active.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange.online.inactive.users",
+      "instance.metric": "No",
+      "metric.name": "exchange.online.inactive.users",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.online.mailbox.quota.status": [
+    {
+      "metric": "exchange online mailbox status",
+      "instance.metric": "Yes",
+      "metric.name": "exchange.online.mailbox.quota.status",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "exchange online mailbox status Count",
+      "instance.metric": "Yes",
+      "metric.name": "exchange.online.mailbox.quota.mailboxes",
+      "metric.type": "Count"
+    }
+  ]
+}

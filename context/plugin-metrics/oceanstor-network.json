@@ -1,0 +1,258 @@
+{
+  "oceanstor.storage.fc.port": [
+    {
+      "instance.metric": "yes",
+      "metric": "FC Port",
+      "metric.name": "oceanstor.storage.fc.port",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Index",
+      "metric.name": "oceanstor.storage.fc.port.interface.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Board Interface Index",
+      "metric.name": "oceanstor.storage.fc.port.board.interface.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Port Status",
+      "metric.name": "oceanstor.storage.fc.port.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Configured Rate (Gbps)",
+      "metric.name": "oceanstor.storage.fc.port.config.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Mode",
+      "metric.name": "oceanstor.storage.fc.port.mode",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "WWN",
+      "metric.name": "oceanstor.storage.fc.port.world.wide.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Logic Type",
+      "metric.name": "oceanstor.storage.fc.port.logic.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Speed (Gbps)",
+      "metric.name": "oceanstor.storage.fc.port.speed.bytes.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "oceanstor.storage.sas.port": [
+    {
+      "instance.metric": "yes",
+      "metric": "SAS Port",
+      "metric.name": "oceanstor.storage.sas.port",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Index",
+      "metric.name": "oceanstor.storage.sas.port.interface.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Board Interface Index",
+      "metric.name": "oceanstor.storage.sas.port.board.interface.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Port Status",
+      "metric.name": "oceanstor.storage.sas.port.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Configured Rate (Gbps)",
+      "metric.name": "oceanstor.storage.sas.port.config.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "WWN",
+      "metric.name": "oceanstor.storage.sas.port.world.wide.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Logic Type",
+      "metric.name": "oceanstor.storage.sas.port.logic.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Speed (Gbps)",
+      "metric.name": "oceanstor.storage.sas.port.speed.bytes.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "oceanstor.storage.iscsi.port": [
+    {
+      "instance.metric": "yes",
+      "metric": "iSCSI Port",
+      "metric.name": "oceanstor.storage.iscsi.port",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Interface Index",
+      "metric.name": "oceanstor.storage.iscsi.port.interface.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Board Interface Index",
+      "metric.name": "oceanstor.storage.iscsi.port.board.interface.index",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Port Status",
+      "metric.name": "oceanstor.storage.iscsi.port.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "IP Address",
+      "metric.name": "oceanstor.storage.iscsi.port.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Netmask",
+      "metric.name": "oceanstor.storage.iscsi.port.netmask",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Bind Mode",
+      "metric.name": "oceanstor.storage.iscsi.port.bind.mode",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Logic Type",
+      "metric.name": "oceanstor.storage.iscsi.port.logic.type",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.fe.host.port": [
+    {
+      "instance.metric": "yes",
+      "metric": "Front End Host Port",
+      "metric.name": "oceanstor.storage.fe.host.port",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Type",
+      "metric.name": "oceanstor.storage.fe.host.port.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "oceanstor.storage.fe.host.port.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Physical Address",
+      "metric.name": "oceanstor.storage.fe.host.port.physical.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Description",
+      "metric.name": "oceanstor.storage.fe.host.port.description",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.port.performance": [
+    {
+      "instance.metric": "yes",
+      "metric": "Port Performance",
+      "metric.name": "oceanstor.storage.port.performance",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Delay (ms)",
+      "metric.name": "oceanstor.storage.port.performance.delay.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total IOPS",
+      "metric.name": "oceanstor.storage.port.performance.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Read IOPS",
+      "metric.name": "oceanstor.storage.port.performance.read.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write IOPS",
+      "metric.name": "oceanstor.storage.port.performance.write.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total Traffic (bytes)",
+      "metric.name": "oceanstor.storage.port.performance.traffic",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Read Traffic (bytes)",
+      "metric.name": "oceanstor.storage.port.performance.read.traffic",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write Traffic (bytes)",
+      "metric.name": "oceanstor.storage.port.performance.write.traffic",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Max Traffic (bytes)",
+      "metric.name": "oceanstor.storage.port.performance.max.traffic",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Max IOPS",
+      "metric.name": "oceanstor.storage.port.performance.max.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "oceanstor.storage.port.performance.location",
+      "metric.type": "String"
+    }
+  ]
+}

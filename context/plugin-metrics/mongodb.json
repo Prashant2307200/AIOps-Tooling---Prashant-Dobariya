@@ -1,0 +1,322 @@
+{
+  "mongodb": [
+    {
+      "metric": "MongoDB Version",
+      "instance.metric": "no",
+      "metric.name": "mongodb.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "MongoDB Uptime Seconds",
+      "instance.metric": "no",
+      "metric.name": "mongodb.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Commits",
+      "instance.metric": "no",
+      "metric.name": "mongodb.commits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Dirty Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.dirty.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Cache Read Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.cache.read.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Cache Write Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.cache.write.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Pages Read",
+      "instance.metric": "no",
+      "metric.name": "mongodb.pages.read",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Pages Write",
+      "instance.metric": "no",
+      "metric.name": "mongodb.pages.write",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Pages Requested",
+      "instance.metric": "no",
+      "metric.name": "mongodb.pages.requested",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Pages Evicted",
+      "instance.metric": "no",
+      "metric.name": "mongodb.pages.evicted",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Page Faults",
+      "instance.metric": "no",
+      "metric.name": "mongodb.page.faults",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Cache Configured Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.cache.configured.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Available Connections",
+      "instance.metric": "no",
+      "metric.name": "mongodb.available.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Used Connections",
+      "instance.metric": "no",
+      "metric.name": "mongodb.used.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Created Connections",
+      "instance.metric": "no",
+      "metric.name": "mongodb.created.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Network Bytes In",
+      "instance.metric": "no",
+      "metric.name": "mongodb.network.in.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Network Bytes Out",
+      "instance.metric": "no",
+      "metric.name": "mongodb.network.out.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Network Requests",
+      "instance.metric": "no",
+      "metric.name": "mongodb.network.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Read Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "mongodb.read.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Write Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "mongodb.write.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Insert Operations",
+      "instance.metric": "no",
+      "metric.name": "mongodb.insert.operations.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Query Operations",
+      "instance.metric": "no",
+      "metric.name": "mongodb.query.operations.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Update Operations",
+      "instance.metric": "no",
+      "metric.name": "mongodb.update.operations.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Delete Operations",
+      "instance.metric": "no",
+      "metric.name": "mongodb.delete.operations.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Getmore Operations",
+      "instance.metric": "no",
+      "metric.name": "mongodb.getmore.operations.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Operations",
+      "instance.metric": "no",
+      "metric.name": "mongodb.operations.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Virtual Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.virtual.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Resident Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "mongodb.resident.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Lock Queue",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.lock.queue",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Read Lock Queue",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.read.lock.queue",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Write Lock Queue",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.write.lock.queue",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Lock Active Clients",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.lock.active.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Read Lock Active Clients",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.read.lock.active.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Write Lock Active Clients",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.write.lock.active.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Regular Asserts",
+      "instance.metric": "no",
+      "metric.name": "mongodb.assert.regular",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Warning Asserts",
+      "instance.metric": "no",
+      "metric.name": "mongodb.assert.warning",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Msg Asserts",
+      "instance.metric": "no",
+      "metric.name": "mongodb.assert.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB User Asserts",
+      "instance.metric": "no",
+      "metric.name": "mongodb.assert.user",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Timed Out Cursors",
+      "instance.metric": "no",
+      "metric.name": "mongodb.timed.out.cursors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Read Lock",
+      "instance.metric": "no",
+      "metric.name": "mongodb.db.read.lock",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Write Lock",
+      "instance.metric": "no",
+      "metric.name": "mongodb.db.write.lock",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Read Lock",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.read.lock",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Global Write Lock",
+      "instance.metric": "no",
+      "metric.name": "mongodb.global.write.lock",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Write Conflicts",
+      "instance.metric": "no",
+      "metric.name": "mongodb.db.write.conflicts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Database Operation Scan",
+      "instance.metric": "no",
+      "metric.name": "mongodb.db.operation.scan",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Col Scan Queries",
+      "instance.metric": "no",
+      "metric.name": "mongodb.colscan.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Examined Documents",
+      "instance.metric": "no",
+      "metric.name": "mongodb.examined.documents",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Examined Index Keys",
+      "instance.metric": "no",
+      "metric.name": "mongodb.examined.index",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Documents matched",
+      "instance.metric": "no",
+      "metric.name":  "mongodb.matched.documents",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Documents Returned",
+      "instance.metric": "no",
+      "metric.name":  "mongodb.returned.documents",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Documents Deleted",
+      "instance.metric": "no",
+      "metric.name":  "mongodb.deleted.documents",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "MongoDB Documents inserted",
+      "instance.metric": "no",
+      "metric.name":  "mongodb.inserted.documents",
+      "metric.type": "Count"
+    }
+  ]
+}

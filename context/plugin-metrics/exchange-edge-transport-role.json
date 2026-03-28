@@ -1,0 +1,294 @@
+{
+  "exchange.edge.transport.role": [
+    {
+      "metric": "Exchange Edge Transport Role Log Waiting Threads",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.log.waiting.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Database Version Bucket Allocations",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.database.version.bucket.allocations",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Retry Mailbox Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.retry.mailbox.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Log Record Stalls Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.log.record.stalls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Unreachable Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.unreachable.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Sent Messages Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.sent.messages.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Database Writes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.database.writes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Retry Non Smtp Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.retry.non.smtp.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Active Mailbox Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.active.mailbox.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Message Bytes Per Message",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.message.bytes.per.message",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Version",
+      "instance.metric": "no",
+      "metric.name": "exchange.version",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Poison Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.poison.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Log Writes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.log.writes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Database Reads Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.database.reads.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Received Messages Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.received.messages.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Message Deliveries Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.message.deliveries.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Submission Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.submission.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Log Reads Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.log.reads.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Message Submissions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.message.submissions.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Log Checkpoint Depth",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.log.checkpoint.depth",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Active Non Smtp Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.active.non.smtp.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Message Queue Deliveries Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.message.queue.deliveries.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Message Resubmission Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.message.resubmission.latency.ms",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Shadow Safety Net Message Resubmissions",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.shadow.safety.net.message.resubmissions",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Safety Net Message Resubmissions",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.safety.net.message.resubmissions",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Safety Net Resubmit Requests",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.safety.net.resubmit.requests",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "uptime sec",
+      "instance.metric": "no",
+      "metric.name": "exchange.edge.transport.role.started.time.seconds",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.edge.transport.role.2010": [
+    {
+      "metric": "Exchange2010 Edge Transport Role Dumpster Inserts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.dumpster.inserts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Dumpster Deletes Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.dumpster.deletes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Dumpster Items",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.dumpster.items",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Dumpster Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.dumpster.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Message Local Deliveries Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.message.local.deliveries.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Mail Submissions Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.mail.submissions.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Message Delivery Attempts Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.message.delivery.attempts.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Recipient Deliveries Per Sec",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.recipient.deliveries.per.sec",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Retry Remote Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.retry.remote.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Active Remote Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.active.remote.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Aggregate Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.aggregate.delivery.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange2010 Edge Transport Role Largest Delivery Queue Length",
+      "instance.metric": "no",
+      "metric.name": "exchange2010.edge.transport.role.largest.delivery.queue.length",
+      "metric.type": "Count"
+    }
+  ],
+  "exchange.edge.transport.role.mailbox.queue": [
+    {
+      "metric": "Exchange Edge Transport Role Mailbox Queue Status",
+      "instance.metric": "yes",
+      "metric.name": "exchange.edge.transport.role.mailbox.queue.status",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Mailbox Queue Outgoing Messages",
+      "instance.metric": "yes",
+      "metric.name": "exchange.edge.transport.role.mailbox.queue.outgoing.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Mailbox Queue Incoming Messages",
+      "instance.metric": "yes",
+      "metric.name": "exchange.edge.transport.role.mailbox.queue.incoming.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Mailbox Queue",
+      "instance.metric": "yes",
+      "metric.name": "exchange.edge.transport.role.mailbox.queue",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Exchange Edge Transport Role Mailbox Queue Messages",
+      "instance.metric": "yes",
+      "metric.name": "exchange.edge.transport.role.mailbox.queue.messages",
+      "metric.type": "Count"
+    }
+  ]
+}

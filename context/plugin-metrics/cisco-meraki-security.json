@@ -1,0 +1,71 @@
+{
+  "cisco.meraki.security": [
+    {
+      "metric" : "Status",
+      "metric.name" : "cisco.meraki.security.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Performance",
+      "metric.name": "cisco.meraki.security.performance.score",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Power Supply Slots",
+      "metric.name" : "cisco.meraki.security.power.supply.slots",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Uplinks",
+      "metric.name" : "cisco.meraki.security.uplinks",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "MAC Address",
+      "metric.name" : "cisco.meraki.security.mac.address",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Public IP Address",
+      "metric.name" : "cisco.meraki.security.public.ip.address",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Network Id",
+      "metric.name" : "cisco.meraki.security.network.id",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Model",
+      "metric.name" : "cisco.meraki.security.model",
+      "metric.type" : "String"
+    }
+  ],
+  "cisco.meraki.security.power.supply" : [
+    {
+      "metric" : "Power Supply",
+      "metric.name" : "cisco.meraki.security.power.supply",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Power Supply Status",
+      "metric.name" : "cisco.meraki.security.power.supply.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Power Supply Usage",
+      "metric.name" : "cisco.meraki.security.power.supply.usage.watts",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Power Supply Serial No",
+      "metric.name" : "cisco.meraki.security.power.supply.serial.no",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Power Supply Model",
+      "metric.name" : "cisco.meraki.security.power.supply.model",
+      "metric.type" : "Count"
+    }
+  ]
+}

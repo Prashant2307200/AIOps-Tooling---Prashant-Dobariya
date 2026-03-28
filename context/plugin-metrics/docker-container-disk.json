@@ -1,0 +1,69 @@
+{
+  "docker.container.disk": [
+    {
+      "metric": "Docker Container Disk",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Disk Name",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.name",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Disk Mount Source",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.mount.source",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Disk Mount Destination",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.mount.destination",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Disk Driver",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.driver",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Disk Mode",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.mode",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Docker Container Disk Read Write Access",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.read.write.access",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Disk Propagation",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.disk.propagation",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Object Name",
+      "instance.metric": "yes",
+      "metric.name": "object.name",
+      "metric.type": "String"
+    }
+  ]
+}

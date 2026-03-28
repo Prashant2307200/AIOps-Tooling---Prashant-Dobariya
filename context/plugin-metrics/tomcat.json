@@ -1,0 +1,253 @@
+{
+  "tomcat.7": [
+    {
+      "metric": "Tomcat Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "tomcat.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Non Heap Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "tomcat.non.heap.memory.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "tomcat": [
+    {
+      "metric": "Tomcat Cache Hits",
+      "instance.metric": "no",
+      "metric.name": "tomcat.cache.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Cache Accesses",
+      "instance.metric": "no",
+      "metric.name": "tomcat.cache.accesses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Jsp Accesses",
+      "instance.metric": "no",
+      "metric.name": "tomcat.jsp.accesses",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Jsp Reloads",
+      "instance.metric": "no",
+      "metric.name": "tomcat.jsp.reloads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Jsp Unloads",
+      "instance.metric": "no",
+      "metric.name": "tomcat.jsp.unloads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Active Sessions",
+      "instance.metric": "no",
+      "metric.name": "tomcat.active.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Expired Sessions",
+      "instance.metric": "no",
+      "metric.name": "tomcat.expired.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Rejected Sessions",
+      "instance.metric": "no",
+      "metric.name": "tomcat.rejected.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Created Sessions",
+      "instance.metric": "no",
+      "metric.name": "tomcat.created.sessions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Installation Dir",
+      "instance.metric": "no",
+      "metric.name": "tomcat.installation.dir",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Tomcat Version",
+      "instance.metric": "no",
+      "metric.name": "tomcat.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Tomcat Connections",
+      "instance.metric": "no",
+      "metric.name": "tomcat.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Max Threads",
+      "instance.metric": "no",
+      "metric.name": "tomcat.max.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Thread Used Percent",
+      "instance.metric": "no",
+      "metric.name": "tomcat.overall.thread.pool.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat JDBC Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.overall.jdbc.pool.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Tomcat Busy Threads",
+      "instance.metric": "no",
+      "metric.name": "tomcat.busy.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Threads",
+      "instance.metric": "no",
+      "metric.name": "tomcat.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Requests Rate",
+      "instance.metric": "no",
+      "metric.name": "tomcat.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Request Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "tomcat.request.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Request Max Latency Ms",
+      "instance.metric": "no",
+      "metric.name": "tomcat.request.max.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Errors",
+      "instance.metric": "no",
+      "metric.name": "tomcat.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Received Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "tomcat.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Sent Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "tomcat.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Non Heap Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "tomcat.non.heap.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Heap Memory Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "tomcat.heap.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Heap Memory Used Percent",
+      "instance.metric": "no",
+      "metric.name": "tomcat.heap.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "tomcat.started.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "tomcat.started.time",
+      "metric.type": "String"
+    }
+  ],
+  "tomcat.thread.pool": [
+    {
+      "metric": "Tomcat Thread Pool Threads",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.thread.pool.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Thread Pool Busy Threads",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.thread.pool.busy.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Thread Pool Max Threads",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.thread.pool.max.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Thread Pool Connections",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.thread.pool.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat Thread Pool",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.thread.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Tomcat Thread Pool Used Percent",
+      "instance.metric": "no",
+      "metric.name": "tomcat.thread.pool.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "tomcat.jdbc.pool": [
+    {
+      "metric": "Tomcat JDBC Pool Active Connections",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.jdbc.pool.active.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat JDBC Pool Idle Connections",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.jdbc.pool.idle.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Tomcat JDBC Pool",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.jdbc.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Tomcat JDBC Pool Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "tomcat.jdbc.pool.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

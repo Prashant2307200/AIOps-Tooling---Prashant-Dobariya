@@ -1,0 +1,174 @@
+{
+  "ruckus.wireless": [
+    {
+      "metric": "Ruckus Active Wlans",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.active.wlans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Rogue Access Points",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.rogue.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Licensed Access Points",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.licensed.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Inactive Wlans",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.inactive.wlans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wireless Wlans",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.wlans",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wireless Access Points",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Access Point Reboots",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.access.point.reboots",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Disconnected Access Points",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.disconnected.access.points",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Healthy Clients",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.healthy.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Excellent Clients",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.excellent.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Wireless Clients",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Warning Clients",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.warning.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Ruckus Model",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ruckus System Name",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.system.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ruckus Serial No",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.serial.no",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wireless Version",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "started.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "started.time.seconds",
+      "metric.type": "Count"
+    }
+  ],
+  "interface": [
+    {
+      "metric": "Interface",
+      "instance.metric": "yes",
+      "metric.name": "interface",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Name",
+      "instance.metric": "yes",
+      "metric.name": "interface.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Interface Operational Status",
+      "instance.metric": "yes",
+      "metric.name": "interface.operational.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Interface Status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Interface Speed Bytes Per Sec",
+      "instance.metric": "yes",
+      "metric.name": "interface.speed.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Address",
+      "instance.metric": "yes",
+      "metric.name": "interface.address",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Interface Out Packets",
+      "instance.metric": "yes",
+      "metric.name": "interface.out.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Sent Octets",
+      "instance.metric": "yes",
+      "metric.name": "interface.sent.octets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Received Octets",
+      "instance.metric": "yes",
+      "metric.name": "interface.received.octets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface In Packets",
+      "instance.metric": "yes",
+      "metric.name": "interface.in.packets",
+      "metric.type": "Count"
+    }
+  ]
+}

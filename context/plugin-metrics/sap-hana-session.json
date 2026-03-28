@@ -1,0 +1,133 @@
+{
+  "sap.hana.session": [
+    {
+      "metric": "Sap Hana Session Host",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.host",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session Port",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.port",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Connection Id",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.connection.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Connection Status",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.connection.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session Connection Type",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.connection.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session Transaction Id",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.transaction.id",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Idle Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.idle.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Auto Commit",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.auto.commit",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session User Name",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.user.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session Fetched Records",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.fetched.records",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Current Schema Name",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.current.schema.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session Sent Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.sent.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Sent Messages",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.sent.messages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Remote Client",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.remote.client",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sap Hana Session Client Pid",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.client.pid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session Query",
+      "instance.metric": "yes",
+      "metric.name": "sap.hana.session.query",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "sap.hana": [
+    {
+      "metric": "Sap Hana Active Connections",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.active.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Idle Connections",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.idle.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Queued Connections",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.queued.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sap Hana Session",
+      "instance.metric": "no",
+      "metric.name": "sap.hana.session",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Correlation Metrics",
+      "instance.metric": "no",
+      "metric.name": "correlation.metrics",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "fibrenetix.storage.drive": [
+    {
+      "metric": "Fibrenetix Drive Index",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Drive Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Drive Firmware Revision",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.firmware.revision",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Drive Model",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Drive Role",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.role",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Drive Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Drive Slot Name",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.slot.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Drive Status",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.drive.status",
+      "metric.type": "String"
+    }
+  ],
+  "fibrenetix.storage": [
+    {
+      "metric": "Fibrenetix Drives",
+      "instance.metric": "no",
+      "metric.name": "fibrenetix.storage.drives",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volumes",
+      "instance.metric": "no",
+      "metric.name": "fibrenetix.storage.volumes",
+      "metric.type": "Count"
+    }
+  ],
+  "fibrenetix.storage.volume": [
+    {
+      "metric": "Fibrenetix Volume Index",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volume Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volume Name",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Volume RAID Level Code",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.raid.level.code",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volume RAID Level Name",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.raid.level.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Volume RAID Set Index",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.raid.set.index",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volume RAID Set Name",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.raid.set.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Volume Rebuild Percent",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.rebuild.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volume Status",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Fibrenetix Volume Status Flag",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.status.flag",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Fibrenetix Volume Used Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "fibrenetix.storage.volume.used.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

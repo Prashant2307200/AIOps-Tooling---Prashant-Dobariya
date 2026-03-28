@@ -1,0 +1,36 @@
+{
+  "weblogic.jms.server": [
+    {
+      "metric": "Weblogic JMS Server Name",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.jms.server",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Weblogic JMS Server Connected Servers",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.jms.server.connected.servers",
+      "metric.type": "Count"
+    }
+  ],
+  "weblogic.jms.connection.factory": [
+    {
+      "metric": "Weblogic JMS Connection Name",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.jms.connection",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Weblogic JMS Connection Active Connections",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.jms.connection.active.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Weblogic JMS Connection Created Connections",
+      "instance.metric": "yes",
+      "metric.name": "weblogic.jms.connection.created.connections",
+      "metric.type": "Count"
+    }
+  ]
+}

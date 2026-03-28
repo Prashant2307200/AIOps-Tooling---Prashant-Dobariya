@@ -1,0 +1,66 @@
+{
+  "ruckus.wireless": [
+    {
+      "metric": "Ruckus Model",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ruckus System Name",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.system.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Ruckus Serial No",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.serial.no",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Wireless Version",
+      "instance.metric": "no",
+      "metric.name": "ruckus.wireless.version",
+      "metric.type": "String"
+    }
+  ],
+  "interface": [
+    {
+      "metric": "Interface",
+      "instance.metric": "yes",
+      "metric.name": "interface",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Name",
+      "instance.metric": "yes",
+      "metric.name": "interface.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Interface Out Packets",
+      "instance.metric": "yes",
+      "metric.name": "interface.out.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Sent Octets",
+      "instance.metric": "yes",
+      "metric.name": "interface.sent.octets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface Received Octets",
+      "instance.metric": "yes",
+      "metric.name": "interface.received.octets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Interface In Packets",
+      "instance.metric": "yes",
+      "metric.name": "interface.in.packets",
+      "metric.type": "Count"
+    }
+  ]
+}

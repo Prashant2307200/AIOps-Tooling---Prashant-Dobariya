@@ -1,0 +1,133 @@
+{
+  "aws.autoscaling": [
+    {
+      "instance.metric": "no",
+      "metric": "Instance Creation Time",
+      "metric.name": "aws.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instance Creation Time Seconds",
+      "metric.name": "aws.instance.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availability Group",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Health Check Type",
+      "metric.name": "aws.autoscaling.health.check.type",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "GroupMinSize",
+      "metric.name": "aws.autoscaling.group.min.size",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupMaxSize",
+      "metric.name": "aws.autoscaling.group.max.size",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupDesiredCapacity",
+      "metric.name": "aws.autoscaling.group.desired.capacity",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupInServiceInstances",
+      "metric.name": "aws.autoscaling.group.in.service.instances",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupPendingInstances",
+      "metric.name": "aws.autoscaling.group.pending.instances",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupStandbyInstances",
+      "metric.name": "aws.autoscaling.group.standby.instances",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupTerminatingInstances",
+      "metric.name": "aws.autoscaling.group.terminating.instances",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupTotalInstances",
+      "metric.name": "aws.autoscaling.group.instances",
+      "metric.statistic": "Average",
+      "metric.unit": "None",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupPendingCapacity",
+      "metric.name": "aws.autoscaling.group.pending.capacity.units",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupInServiceCapacity",
+      "metric.name": "aws.autoscaling.group.in.service.capacity.units",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupStandbyCapacity",
+      "metric.name": "aws.autoscaling.group.standby.capacity.units",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupTerminatingCapacity",
+      "metric.name": "aws.autoscaling.group.terminating.capacity.units",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "GroupTotalCapacity",
+      "metric.name": "aws.autoscaling.group.provisioned.capacity.units",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    }
+  ]
+}

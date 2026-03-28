@@ -1,0 +1,132 @@
+{
+  "oracle.rollback.segment": [
+    {
+      "metric": "Oracle Rollback Segment Current Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.current.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Shrinks",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.shrinks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Rollback Segment Next Extent Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.next.extent.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Wraps",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.wraps",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Table Space",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.table.space",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Rollback Segment Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Rollback Segment Initial Extent Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.initial.extent.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Extends",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.extends",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Water Mark Size",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.water.mark.size",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Hit Ratio Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Minimum Extent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.min.extent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Rollback Segment Maximum Extent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.rollback.segment.max.extent",
+      "metric.type": "Count"
+    }
+  ],
+    "oracle.segment" : [
+      {
+        "metric": "Oracle Segment",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment",
+        "metric.type": "String"
+      },
+      {
+        "metric": "Oracle Segment Name",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.name",
+        "metric.type": "String"
+      },
+      {
+        "metric": "Oracle Segment Tablespace",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.tablespace",
+        "metric.type": "String"
+      },
+      {
+        "metric": "Oracle Segment Owner",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.owner",
+        "metric.type": "String"
+      },
+      {
+        "metric": "Oracle Segment Type",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.type",
+        "metric.type": "String"
+      },
+      {
+        "metric": "Oracle Segment Extent",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.extent",
+        "metric.type": "Count"
+      },
+      {
+        "metric": "Oracle Segment Next Extent",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.next.extent",
+        "metric.type": "Count"
+      },
+      {
+        "metric": "Oracle Segment Maximum Extent",
+        "instance.metric": "yes",
+        "metric.name": "oracle.segment.max.extent",
+        "metric.type": "Count"
+      }
+    ]
+}

@@ -1,0 +1,276 @@
+{
+  "aws.rds": [
+    {
+      "instance.metric": "no",
+      "metric": "Storage Encrypted",
+      "metric.name": "aws.rds.storage.encrypted",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Storage Type",
+      "metric.name": "aws.rds.storage.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Engine Version",
+      "metric.name": "aws.rds.engine.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "aws.rds.db.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "License Model",
+      "metric.name": "aws.rds.license.model",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Backup Retention Period",
+      "metric.name": "aws.rds.backup.retention.period",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Latest Restore Time",
+      "metric.name": "aws.rds.latest.restore.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Region",
+      "metric.name": "aws.rds.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instance ID",
+      "metric.name": "aws.rds.instance.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Engine",
+      "metric.name": "aws.rds.engine",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Endpoint Port",
+      "metric.name": "aws.rds.endpoint.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instance Creation Time Seconds",
+      "metric.name": "aws.rds.instance.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instance Arn",
+      "metric.name": "aws.rds.db.instance.arn",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Publicly Accessible",
+      "metric.name": "aws.rds.publicly.accessible",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Master Username",
+      "metric.name": "aws.rds.master.username",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocated Storage Type",
+      "metric.name": "aws.rds.allocated.storage.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instance Creation Time",
+      "metric.name": "aws.rds.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Endpoint Address",
+      "metric.name": "aws.rds.endpoint.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Preferred BackUp Window",
+      "metric.name": "aws.rds.preferred.backup.window",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Multi Deployment",
+      "metric.name": "aws.rds.multi(a-z).deployment",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Preferred Maintenance Windows",
+      "metric.name": "aws.rds.preferred.maintenance.window",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk Latency Io ms",
+      "metric.name": "aws.rds.disk.io.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk Io Ops Per Sec",
+      "metric.name": "aws.rds.disk.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Disk IO Bytes Per Sec",
+      "metric.name": "aws.rds.disk.io.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Traffic Bytes Per Sec ",
+      "metric.name": "aws.rds.network.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUUtilization",
+      "metric.name": "aws.rds.cpu.percent",
+      "metric.unit": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DatabaseConnections",
+      "metric.name": "aws.rds.database.connections",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NetworkReceiveThroughput",
+      "metric.name": "aws.rds.network.in.traffic.bytes.per.sec",
+      "metric.unit": "Bytes/Second"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "NetworkTransmitThroughput",
+      "metric.name": "aws.rds.network.out.traffic.bytes.per.sec",
+      "metric.unit": "Bytes/Second"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ReadThroughput",
+      "metric.name": "aws.rds.disk.io.read.bytes.per.sec",
+      "metric.unit": "Bytes/Second"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "WriteThroughput",
+      "metric.name": "aws.rds.disk.io.write.bytes.per.sec",
+      "metric.unit": "Bytes/Second"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ReadLatency",
+      "metric.name": "aws.rds.disk.io.read.latency.ms",
+      "metric.unit": "Seconds"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "WriteLatency",
+      "metric.name": "aws.rds.disk.io.write.latency.ms",
+      "metric.unit": "Seconds"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ReadIOPS",
+      "metric.name": "aws.rds.disk.io.read.ops.per.sec",
+      "metric.unit": "Count/Second"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "FreeStorageSpace",
+      "metric.name": "aws.rds.storage.free.bytes",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "WriteIOPS",
+      "metric.name": "aws.rds.disk.io.write.ops.per.sec",
+      "metric.unit": "Count/Second"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "FreeableMemory",
+      "metric.name": "aws.rds.memory.free.bytes",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SwapUsage",
+      "metric.name": "aws.rds.swap.memory.used.bytes",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUCreditBalance",
+      "metric.name": "aws.rds.cpu.credit.balance",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUCreditUsage",
+      "metric.name": "aws.rds.cpu.credit.usage",
+      "metric.unit": "Count"
+    }
+  ]
+}

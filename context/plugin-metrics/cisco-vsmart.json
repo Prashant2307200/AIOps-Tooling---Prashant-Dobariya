@@ -1,0 +1,102 @@
+{
+  "cisco.vsmart": [
+    {
+      "instance.metric": "no",
+      "metric": "Up TLOCs",
+      "metric.name": "cisco.vsmart.up.tlocs",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Down TLOCs",
+      "metric.name": "cisco.vsmart.down.tlocs",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Health Status",
+      "metric.name": "cisco.vsmart.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Reachability Status",
+      "metric.name": "cisco.vsmart.reachability.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sync Status",
+      "metric.name": "cisco.vsmart.sync.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPUs",
+      "metric.name": "cisco.vsmart.cpus",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Percent",
+      "metric.name": "cisco.vsmart.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Used Percent",
+      "metric.name": "cisco.vsmart.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connections",
+      "metric.name": "cisco.vsmart.control.connections",
+      "metric.type": "Count"
+    }
+  ],
+  "control.connection": [
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection",
+      "metric.name": "cisco.vsmart.control.connection",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Peer Type",
+      "metric.name": "cisco.vsmart.control.connection.peer.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Peer",
+      "metric.name": "cisco.vsmart.control.connection.peer",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Peer Protocol",
+      "metric.name": "cisco.vsmart.control.connection.peer.protocol",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Private Port",
+      "metric.name": "cisco.vsmart.control.connection.private.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Public Port",
+      "metric.name": "cisco.vsmart.control.connection.public.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Control Connection Last Updated Time",
+      "metric.name": "cisco.vsmart.control.connection.last.updated.time",
+      "metric.type": "String"
+    }
+  ]
+}

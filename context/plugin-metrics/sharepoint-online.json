@@ -1,0 +1,186 @@
+{
+  "sharepoint": [
+    {
+      "metric": "sharepoint online shared external files",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.shared.external.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint online shared Internal files",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.shared.internal.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint site total",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.sites",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint site active",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.active.sites",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint file total",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint file active",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.active.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint user active",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.active.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint user inactive",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.inactive.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "sharepoint storage used bytes",
+      "instance.metric": "No",
+      "metric.name": "sharepoint.online.storage.used.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "sharepoint.online.site": [
+    {
+      "metric": "Sharepoint Online Site",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Status",
+      "instance.metric": "yes",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sharepoint Online Site Status",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sharepoint Online Site Last Modified",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.last.modified",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sharepoint Online Site Files",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online Site Active Files",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.active.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online Site Storage Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.storage.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online Site Storage Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.storage.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online Site Storage Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.storage.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online Site Storage Used Percent",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.storage.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online Site Storage Free Percent",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.site.storage.free.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "sharepoint.online.user": [
+    {
+      "metric": "Sharepoint Online User",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sharepoint Online User Is Deleted",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user.is.deleted",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Sharepoint Online User Deleted Date",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user.deleted.date",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sharepoint Online User Last Activity Date",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user.last.activity.date",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Sharepoint Online User Shared Internal Files",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user.shared.internal.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online User Shared External Files",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user.shared.external.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Sharepoint Online User Visited Pages",
+      "instance.metric": "yes",
+      "metric.name": "sharepoint.online.user.visited.pages",
+      "metric.type": "Count"
+    }
+  ],
+  "sharepoint.online.file.activity": [
+    {
+      "metric": "sharepoint file activity",
+      "instance.metric": "Yes",
+      "metric.name": "sharepoint.online.file.activity",
+      "metric.type": "String"
+    },
+    {
+      "metric": "sharepoint file activity count",
+      "instance.metric": "Yes",
+      "metric.name": "sharepoint.online.file.activity.events",
+      "metric.type": "Count"
+    }
+  ]
+}

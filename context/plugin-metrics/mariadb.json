@@ -1,0 +1,370 @@
+{
+  "mariadb": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Mariadb Connections",
+      "instance.metric": "no",
+      "metric.name": "mariadb.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Query Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "mariadb.query.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Aborted Clients",
+      "instance.metric": "no",
+      "metric.name": "mariadb.aborted.clients",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Aborted Connections",
+      "instance.metric": "no",
+      "metric.name": "mariadb.aborted.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Opened Connections",
+      "instance.metric": "no",
+      "metric.name": "mariadb.opened.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Update Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.update.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Buffer Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.buffer.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Used Blocks",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.used.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Installation Directory",
+      "instance.metric": "no",
+      "metric.name": "mariadb.installation.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Mariadb Data Directory",
+      "instance.metric": "no",
+      "metric.name": "mariadb.data.directory",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Mariadb Version",
+      "instance.metric": "no",
+      "metric.name": "mariadb.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Mariadb Received Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.received.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Sent Bytes Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.sent.bytes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Questions",
+      "instance.metric": "no",
+      "metric.name": "mariadb.questions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Delayed Errors",
+      "instance.metric": "no",
+      "metric.name": "mariadb.delayed.errors",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Delayed Writes",
+      "instance.metric": "no",
+      "metric.name": "mariadb.delayed.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Flushes Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.flushes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Read Requests Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.read.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Writes Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.writes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Write Requests Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.write.requests.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Not Flushed Delayed Rows",
+      "instance.metric": "no",
+      "metric.name": "mariadb.not.flushed.delayed.rows",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Deleted Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.deleted.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Inserted Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.inserted.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Next Row Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.next.row.reads.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Read Keys Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.read.keys.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Updated Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.updated.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Delayed Insert Threads",
+      "instance.metric": "no",
+      "metric.name": "mariadb.delayed.insert.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Slow Launch Threads",
+      "instance.metric": "no",
+      "metric.name": "mariadb.slow.launch.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Cached Threads",
+      "instance.metric": "no",
+      "metric.name": "mariadb.cached.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Connected Threads",
+      "instance.metric": "no",
+      "metric.name": "mariadb.connected.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Created Threads",
+      "instance.metric": "no",
+      "metric.name": "mariadb.created.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Running Threads",
+      "instance.metric": "no",
+      "metric.name": "mariadb.running.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Thread Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mariadb.thread.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Open Tables",
+      "instance.metric": "no",
+      "metric.name": "mariadb.open.tables",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Open Files",
+      "instance.metric": "no",
+      "metric.name": "mariadb.open.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Open Streams",
+      "instance.metric": "no",
+      "metric.name": "mariadb.open.streams",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Select Full Joins Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.select.full.joins.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Select Ranges Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.select.ranges.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Select Range Checks Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.select.range.checks.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Select Scans Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.select.scans.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Slave Opened Temp Tables",
+      "instance.metric": "no",
+      "metric.name": "mariadb.slave.opened.temp.tables",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Slow Queries",
+      "instance.metric": "no",
+      "metric.name": "mariadb.slow.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Sort Merge Passes Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.sort.merge.passes.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Sort Ranges Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.sort.ranges.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Table Lock Waits",
+      "instance.metric": "no",
+      "metric.name": "mariadb.table.lock.waits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Table Immediate Locks",
+      "instance.metric": "no",
+      "metric.name": "mariadb.table.immediate.locks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Created Temp Disk Tables Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.created.temp.disk.tables.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Created Temp Files Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.created.temp.files.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Created Temp Tables Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.created.temp.tables.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Query Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "mariadb.query.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Query Cache Hits",
+      "instance.metric": "no",
+      "metric.name": "mariadb.query.cache.hits",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Query Cache Inserts",
+      "instance.metric": "no",
+      "metric.name": "mariadb.query.cache.inserts",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Delete Multi Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.delete.multi.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Select Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.select.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Delete Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.delete.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Insert Commands Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.insert.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Mariadb Key Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "mariadb.key.reads.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime",
+      "instance.metric": "no",
+      "metric.name": "mariadb.started.time",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Uptime Sec",
+      "instance.metric": "no",
+      "metric.name": "mariadb.started.time.seconds",
+      "metric.type": "Count"
+    }
+  ]
+}

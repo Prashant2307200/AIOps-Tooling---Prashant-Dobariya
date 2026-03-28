@@ -1,0 +1,576 @@
+{
+  "azure.vm.disk": [
+    {
+      "instance.metric": "yes",
+      "metric": "Azure Vm Disk",
+      "metric.name": "azure.vm.disk",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Azure Vm Disk Size Bytes",
+      "metric.name": "azure.vm.disk.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "azure.vm": [
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Resource Id",
+      "metric.name": "azure.vm.resource.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Handles",
+      "metric.name": "azure.vm.handles",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm OS Type",
+      "metric.name": "azure.vm.os.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure SKU Name",
+      "metric.name": "azure.sku.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure VM ASP NET Request Execution Time Ms",
+      "metric.name": "azure.vm.asp.net.request.execution.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Size",
+      "metric.name": "azure.vm.size",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR GC Time Percent",
+      "metric.name": "azure.vm.clr.gc.time.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Pool Paged Bytes",
+      "metric.name": "azure.vm.memory.pool.paged.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Publisher",
+      "metric.name": "azure.vm.publisher",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Rejected Requests",
+      "metric.name": "azure.vm.asp.net.rejected.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk Idle Time Percent",
+      "metric.name": "azure.vm.disk.idle.time.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Application Requests Per Sec",
+      "metric.name": "azure.vm.asp.net.application.requests.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Threads",
+      "metric.name": "azure.vm.threads",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Cache Memory Bytes",
+      "metric.name": "azure.vm.cache.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR GEN1 Collections",
+      "metric.name": "azure.vm.clr.gen1.collections",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Provisioning State",
+      "metric.name": "azure.provisioning.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Computer Name",
+      "metric.name": "azure.vm.computer.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Resource Name",
+      "metric.name": "azure.vm.resource.name",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Application Errors Per Sec",
+      "metric.name": "azure.vm.asp.net.application.errors.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Application Unauthorized Requests",
+      "metric.name": "azure.vm.asp.net.application.unauthorized.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Storage URI",
+      "metric.name": "azure.vm.storage.uri",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Request Wait Time Ms",
+      "metric.name": "azure.vm.asp.net.request.wait.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR Marshallings",
+      "metric.name": "azure.vm.clr.marshallings",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR Queue Depth",
+      "metric.name": "azure.vm.clr.queue.depth",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Public IP Address",
+      "metric.name": "azure.vm.public.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Bytes Per Sec",
+      "metric.name": "azure.vm.disk.io.bytes.per.sec",
+      "metric.type": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Id",
+      "metric.name": "azure.vm.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Sent Bytes Per Sec",
+      "metric.name": "azure.vm.network.sent.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Committed Bytes",
+      "metric.name": "azure.vm.memory.committed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR GEN0 Collections",
+      "metric.name": "azure.vm.clr.gen0.collections",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Running Applications",
+      "metric.name": "azure.vm.asp.net.running.applications",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Application Pipeline Instances",
+      "metric.name": "azure.vm.asp.net.application.pipeline.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Page Faults Per Sec",
+      "metric.name": "azure.vm.memory.page.faults.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Private IP Address",
+      "metric.name": "azure.vm.private.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Sent Bytes Packets Per Sec",
+      "metric.name": "azure.vm.network.sent.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Packets Per Sec",
+      "metric.name": "azure.vm.network.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR JIT Time Percent",
+      "metric.name": "azure.vm.clr.jit.time.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Application Queued Requests",
+      "metric.name": "azure.vm.asp.net.application.queued.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Traffic Bytes Rate",
+      "metric.name": "azure.vm.network.traffic.bytes",
+      "metric.type": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Read Time Percent",
+      "metric.name": "azure.vm.disk.io.read.time.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR GEN2 Collections",
+      "metric.name": "azure.vm.clr.gen2.collections",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Pool Non Paged Bytes",
+      "metric.name": "azure.vm.memory.pool.non.paged.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Received Bytes Per Sec",
+      "metric.name": "azure.vm.network.received.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Received Packets Per Sec",
+      "metric.name": "azure.vm.network.received.packets.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Context Switched Per Sec",
+      "metric.name": "azure.vm.context.switches.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Free Bytes",
+      "metric.name": "azure.vm.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Processor Queue Length",
+      "metric.name": "azure.vm.processor.queue.length",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Errors",
+      "metric.name": "azure.vm.network.errors",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm ASP NET Application Active Requests",
+      "metric.name": "azure.vm.asp.net.application.active.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm OS Disk",
+      "metric.name": "azure.vm.os.disk",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Storage Name",
+      "metric.name": "azure.vm.storage.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR Heap Bytes",
+      "metric.name": "azure.vm.clr.in.heap.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CLR Remote Calls Per Sec",
+      "metric.name": "azure.vm.clr.remote.calls.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Swap Memory Free Bytes",
+      "metric.name": "azure.vm.swap.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Page Reads Per Sec",
+      "metric.name": "azure.vm.memory.page.reads.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Page Writes Per Sec",
+      "metric.name": "azure.vm.memory.page.writes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Free Percent",
+      "metric.name": "azure.vm.memory.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Swap Memory Free percent",
+      "metric.name": "azure.vm.swap.memory.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Used Percent",
+      "metric.name": "azure.vm.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Swap Memory Used Percent",
+      "metric.name": "azure.vm.swap.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Used Bytes",
+      "metric.name": "azure.vm.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Memory Pages Per Sec",
+      "metric.name": "azure.vm.memory.pages.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Swap Memory Used Bytes",
+      "metric.name": "azure.vm.swap.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Received Packets Rate",
+      "metric.name": "azure.vm.network.received.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Sent Packets Rate",
+      "metric.name": "azure.vm.network.sent.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Received Bytes Rate",
+      "metric.name": "azure.vm.network.received.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Packets Rate",
+      "metric.name": "azure.vm.network.packets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Sent Bytes Rate",
+      "metric.name": "azure.vm.network.sent.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CPU Percent",
+      "metric.name": "azure.vm.cpu.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network In Bytes Per Sec",
+      "metric.name": "azure.vm.network.in.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Network Out Bytes Rate",
+      "metric.name": "azure.vm.network.out.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Read Bytes",
+      "metric.name": "azure.vm.disk.io.read.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm DISK IO Write Bytes",
+      "metric.name": "azure.vm.disk.io.write.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Operation Reads Per Sec",
+      "metric.name": "azure.vm.disk.io.ops.reads.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Operation Writes Per Sec",
+      "metric.name": "azure.vm.disk.io.ops.writes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Read Bytes Per Sec",
+      "metric.name": "azure.vm.disk.io.read.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Write Bytes Per Sec",
+      "metric.name": "azure.vm.disk.io.write.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm OS Disk IO Cache Read Hit Percent",
+      "metric.name": "azure.vm.os.disk.io.cache.read.hit.percent",
+      "metric.type": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Disk IO Cache Read Miss Percent",
+      "metric.name": "azure.vm.os.disk.io.cache.read.miss.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm OS Disk Depth",
+      "metric.name": "azure.vm.os.disk.depth",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CPU Remaining Credits",
+      "metric.name": "azure.vm.cpu.remaining.credits",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm CPU Consumed Credits",
+      "metric.name": "azure.vm.cpu.consumed.credits",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Inbound Flows",
+      "metric.name": "azure.vm.inbound.flows",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Outbound Flows",
+      "metric.name": "azure.vm.outbound.flows",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Data Disk IO Cache Read Hit Percent",
+      "metric.name": "azure.vm.data.disk.io.cache.read.hit.percent",
+      "metric.type": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Vm Data Disk IO Cache Read Hit Percent",
+      "metric.name": "azure.vm.data.disk.io.cache.read.miss.percent",
+      "metric.type": "Percent",
+      "is.random": "yes"
+    }
+  ]
+}

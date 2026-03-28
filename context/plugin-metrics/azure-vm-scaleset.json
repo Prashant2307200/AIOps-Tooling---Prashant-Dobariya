@@ -1,0 +1,206 @@
+{
+  "azure.vmscaleset": [
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SKU Name",
+      "metric.name": "azure.sku.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VMScaleset",
+      "metric.name": "azure.vmscaleset",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "VMScaleset VMs",
+      "metric.name": "azure.vmscaleset.vms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "CPU Credits Consumed",
+      "metric.name": "azure.vmscaleset.cpu.consumed.credits",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Credits Remaining",
+      "metric.name": "azure.vmscaleset.cpu.remaining.credits",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Data Disk Bandwidth Consumed Percentage",
+      "metric.name": "azure.vmscaleset.data.disk.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Data Disk IOPS Consumed Percentage",
+      "metric.name": "azure.vmscaleset.data.disk.io.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "OS Disk Queue Depth",
+      "metric.name": "azure.vmscaleset.disk.queue.length",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "OS Disk Read Bytes/sec",
+      "metric.name": "azure.vmscaleset.disk.read.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "OS Disk Read Operations/Sec",
+      "metric.name": "azure.vmscaleset.disk.read.ops.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "CountPerSecond"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "OS Disk Write Bytes/sec",
+      "metric.name": "azure.vmscaleset.disk.write.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "OS Disk Write Operations/Sec",
+      "metric.name": "azure.vmscaleset.disk.write.ops.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "CountPerSecond"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Inbound Flows",
+      "metric.name": "azure.vmscaleset.inbound.flows",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Inbound Flows Maximum Creation Rate",
+      "metric.name": "azure.vmscaleset.maximum.inbound.flows.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "CountPerSecond"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Outbound Flows",
+      "metric.name": "azure.vmscaleset.outbound.flows",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Outbound Flows Maximum Creation Rate",
+      "metric.name": "azure.vmscaleset.maximum.outbound.flows.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "CountPerSecond"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network In Total",
+      "metric.name": "azure.vmscaleset.network.in.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Out Total",
+      "metric.name": "azure.vmscaleset.network.out.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Percentage CPU",
+      "metric.name": "azure.vmscaleset.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Premium Data Disk Cache Read Hit",
+      "metric.name": "azure.vmscaleset.data.disk.io.cache.read.hit.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Premium Data Disk Cache Read Miss",
+      "metric.name": "azure.vmscaleset.data.disk.io.cache.read.miss.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Premium OS Disk Cache Read Hit",
+      "metric.name": "azure.vmscaleset.disk.io.cache.read.hit.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Premium OS Disk Cache Read Miss",
+      "metric.name": "azure.vmscaleset.disk.io.cache.read.miss.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

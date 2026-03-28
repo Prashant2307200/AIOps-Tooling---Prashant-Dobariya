@@ -1,0 +1,144 @@
+{
+  "hpe.3par.node": [
+    {
+      "metric": "HPE 3PAR Node",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Node User CPU Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.cpu.user.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node System CPU Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.cpu.system.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Idle CPU Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.cpu.idle.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Interrupts Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.cpu.interrupts.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Context Switches Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.cpu.context.switches.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Hit Read IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.hit.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Hit Write IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.hit.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Miss Read IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.miss.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Miss Write IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.miss.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Access Read IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.access.io.read.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Access Write IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.access.io.write.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Hit Read IO Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.hit.io.read.ops.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Hit Write IO Percent",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.hit.io.write.ops.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Total Access IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.total.io.access.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Lock Bulk IO Per Second",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.lock.bulk.io.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "hpe.3par.node.page": [
+    {
+      "metric": "HPE 3PAR Node Page",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page",
+      "metric.type": "String"
+    },
+    {
+      "metric": "HPE 3PAR Node Page Free Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page.free.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Page Clean Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page.clean.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Page Write Once Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page.write.once.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Page Multiple Write Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page.multiple.write.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Page Scheduled Write Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page.scheduled.write.pages",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "HPE 3PAR Node Page Deferred COW Pending Pages",
+      "instance.metric": "yes",
+      "metric.name": "hpe.3par.node.page.deferred.cow.pending.pages",
+      "metric.type": "Count"
+    }
+  ]
+}

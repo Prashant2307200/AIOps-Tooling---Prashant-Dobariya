@@ -1,0 +1,52 @@
+{
+  "docker.container.process": [
+    {
+      "metric": "Docker Container Process",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Docker Container Process PID",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process.pid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Process PPID",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process.ppid",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Process CPU Percent",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Process Memory Percent",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process.memory.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Process RSS Memory Bytes",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process.rss.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Docker Container Process Command",
+      "instance.metric": "yes",
+      "metric.name": "docker.container.process.command",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Object Name",
+      "instance.metric": "yes",
+      "metric.name": "object.name",
+      "metric.type": "String"
+    }
+  ]
+}

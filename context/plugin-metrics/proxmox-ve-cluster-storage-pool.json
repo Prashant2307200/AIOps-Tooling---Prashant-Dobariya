@@ -1,0 +1,28 @@
+{
+  "proxmox.ve.cluster.storage": [
+    {
+      "metric": "Proxmox Ve Cluster Storage",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.storage",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Storage Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.storage.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Storage Free Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.storage.free.octet",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Proxmox Ve Cluster Storage Used Octet",
+      "instance.metric": "yes",
+      "metric.name": "proxmox.ve.cluster.storage.used.octet",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "azure.billing.service": [
+    {
+      "instance.metric": "yes",
+      "metric": "Azure Billing Service",
+      "metric.name": "azure.billing.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Azure Billing Service Usage Amount ",
+      "metric.name": "azure.billing.service.usage.amount",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Azure Billing Service Used Units",
+      "metric.name": "azure.billing.service.used.units",
+      "metric.type": "String"
+    }
+  ],
+  "azure.billing": [
+    {
+      "instance.metric": "no",
+      "metric": "Azure Billing Amount",
+      "metric.name": "azure.billing.amount",
+      "metric.type": "Count"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "azure.webapp": [
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Provisioning State",
+      "metric.name": "azure.provisioning.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Webapp",
+      "metric.name": "azure.webapp",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Config Workers",
+      "metric.name": "azure.webapp.config.workers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Config Target Workers",
+      "metric.name": "azure.webapp.configured.target.workers",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "WebApp Default Host",
+      "metric.name": "azure.webapp.default.host",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ResourceGroup",
+      "metric.name": "azure.webapp.resource.group",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sites",
+      "metric.name": "azure.webapp.sites",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Configured Web Jobs",
+      "metric.name": "azure.webapp.configured.web.jobs",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "DiskQueueLength",
+      "metric.name": "azure.webapp.disk.queue.length",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "HttpQueueLength",
+      "metric.name": "azure.webapp.http.queue.length",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "MemoryPercentage",
+      "metric.name": "azure.webapp.memory.percentage",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "AverageResponseTime",
+      "metric.name": "azure.webapp.avg.response.time",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds"
+    },
+    {
+      "metric": "AverageMemoryWorkingSet",
+      "metric.name": "azure.webapp.avg.memory.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "TotalAppDomains",
+      "metric.name": "azure.webapp.app.domains",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "TotalAppDomainsUnloaded",
+      "metric.name": "azure.webapp.unloaded.app.domains",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Threads",
+      "metric.name": "azure.webapp.threads.count",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "RequestsInApplicationQueue",
+      "metric.name": "azure.webapp.queued.requests",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Requests",
+      "metric.name": "azure.webapp.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "PrivateBytes",
+      "metric.name": "azure.webapp.private.memory.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "MemoryWorkingSet",
+      "metric.name": "azure.webapp.memory.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "BytesReceived",
+      "metric.name": "azure.webapp.received.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "BytesSent",
+      "metric.name": "azure.webapp.sent.bytes",
+      "metric.statistic": "Average",
+      "metric.unit": "Bytes"
+    },
+    {
+      "metric": "AppConnections",
+      "metric.name": "azure.webapp.connections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "CpuTime",
+      "metric.name": "azure.webapp.cpu.time.seconds",
+      "metric.statistic": "Average",
+      "metric.unit": "Seconds"
+    },
+    {
+      "metric": "CurrentAssemblies",
+      "metric.name": "azure.webapp.current.assemblies",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Gen0Collections",
+      "metric.name": "azure.webapp.gen0.garbage.collections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Gen1Collections",
+      "metric.name": "azure.webapp.gen1.garbage.collections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Gen2Collections",
+      "metric.name": "azure.webapp.gen2.garbage.collections",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Handles",
+      "metric.name": "azure.webapp.handles",
+      "metric.statistic": "Average",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http101",
+      "metric.name": "azure.webapp.http101.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http2xx",
+      "metric.name": "azure.webapp.http2xx.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http3xx",
+      "metric.name": "azure.webapp.http3xx.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http401",
+      "metric.name": "azure.webapp.http401.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http403",
+      "metric.name": "azure.webapp.http403.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http404",
+      "metric.name": "azure.webapp.http404.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http406",
+      "metric.name": "azure.webapp.http406.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http4xx",
+      "metric.name": "azure.webapp.http4xx.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Http5xx",
+      "metric.name": "azure.webapp.http5xx.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "IoOtherBytesPerSecond",
+      "metric.name": "azure.webapp.io.other.bytes.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "metric": "IoOtherOperationsPerSecond",
+      "metric.name": "azure.webapp.io.other.ops.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "metric": "IoReadBytesPerSecond",
+      "metric.name": "azure.webapp.io.read.bytes.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "metric": "IoReadOperationsPerSecond",
+      "metric.name": "azure.webapp.io.read.ops.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "metric": "IoWriteBytesPerSecond",
+      "metric.name": "azure.webapp.io.write.bytes.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "metric": "IoWriteOperationsPerSecond",
+      "metric.name": "azure.webapp.io.write.ops.per.sec",
+      "metric.statistic": "Total",
+      "metric.unit": "BytesPerSecond"
+    },
+    {
+      "metric": "HealthCheckStatus",
+      "metric.name": "azure.webapp.health.check.status",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

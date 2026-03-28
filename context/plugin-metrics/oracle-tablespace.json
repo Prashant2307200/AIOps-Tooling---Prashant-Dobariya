@@ -1,0 +1,243 @@
+{
+  "oracle": [
+    {
+      "metric": "Oracle Data Files",
+      "instance.metric": "no",
+      "metric.name": "oracle.data.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Table Spaces",
+      "instance.metric": "no",
+      "metric.name": "oracle.table.spaces",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Temp Table Space Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.temp.table.space.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Temp Table Space Used Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.temp.table.space.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Temp Table Space Free Bytes",
+      "instance.metric": "no",
+      "metric.name": "oracle.temp.table.space.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Temp Table Space Used Percent",
+      "instance.metric": "no",
+      "metric.name": "oracle.temp.table.space.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "oracle.data.file": [
+    {
+      "metric": "Oracle Data File",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Data File Read Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.read.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data File Tablespace",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.tablespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Data File Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data File Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.status",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Data File Write Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.write.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data File Physical Writes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.physical.writes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data File Physical Reads",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.physical.reads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Data File Corruption Type",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.corruption.type",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Data File Corrupted Block",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.corrupted.block",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Data File Corrupted",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.corrupted",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Data File ID",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Data File Corrupted Blocks",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.corrupted.blocks",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Data File Auto Extend",
+      "instance.metric": "yes",
+      "metric.name": "oracle.data.file.auto.extend",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.table.space": [
+    {
+      "metric": "Oracle Table Space",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Table Space Utilization Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.used.percent",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Space Blocks",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.blocks",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Space Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Table Space Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Table Space Write Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.write.time.ms",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Space Data Files",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.data.files",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Space Read Time Ms",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.read.time.ms",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Space Free Blocks",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.free.blocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Table Space Free Percent",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.free.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Oracle Table Space Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.status",
+      "metric.type": "String"
+    }
+  ],
+  "oracle.table": [
+    {
+      "metric": "Oracle Table",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Table Space Name",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.space.name",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Status",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Table partitioned",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.partitioned",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Oracle Table Rows",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.rows",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Oracle Table Size Bytes",
+      "instance.metric": "yes",
+      "metric.name": "oracle.table.size.bytes",
+      "metric.type": "Count"
+    }
+  ]
+}

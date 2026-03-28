@@ -1,0 +1,76 @@
+{
+  "cisco.meraki.switch" : [
+    {
+      "metric" : "Status",
+      "metric.name" : "cisco.meraki.switch.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Uplinks",
+      "metric.name" : "cisco.meraki.switch.uplinks",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Ports",
+      "metric.name" : "cisco.meraki.switch.ports",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Power Supply Slots",
+      "metric.name" : "cisco.meraki.switch.power.supply.slots",
+      "metric.type" : "Count"
+
+    },
+    {
+      "metric" : "Network Id",
+      "metric.name" : "cisco.meraki.switch.network.id",
+      "metric.type" : "String"
+
+    },
+    {
+      "metric" : "MAC Address",
+      "metric.name" : "cisco.meraki.switch.mac.address",
+      "metric.type" : "String"
+
+    },
+    {
+      "metric" : "Public IP Address",
+      "metric.name" : "cisco.meraki.switch.public.ip.address",
+      "metric.type" : "String"
+
+    },
+    {
+      "metric" : "Public Model",
+      "metric.name" : "cisco.meraki.switch.model",
+      "metric.type" : "String"
+
+    }
+  ],
+  "cisco.meraki.switch.power.supply" : [
+    {
+      "metric" : "Power Supply",
+      "metric.name" : "cisco.meraki.switch.power.supply",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Power Supply Status",
+      "metric.name" : "cisco.meraki.switch.power.supply.status",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Power Supply Usage",
+      "metric.name" : "cisco.meraki.switch.power.supply.usage.watts",
+      "metric.type" : "Count"
+    },
+    {
+      "metric" : "Power Supply Serial No",
+      "metric.name" : "cisco.meraki.switch.power.supply.serial.no",
+      "metric.type" : "String"
+    },
+    {
+      "metric" : "Power Supply Model",
+      "metric.name" : "cisco.meraki.switch.power.supply.model",
+      "metric.type" : "String"
+    }
+  ]
+}

@@ -1,0 +1,1989 @@
+[
+  {
+    "_type": "0",
+    "id": 10000000004700,
+    "visualization.name": "CPU Clock Speed",
+    "visualization.description": "CPU Clock Speed",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.cpu.clock.speed.hz",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "fibrenetix.storage.raid.cpu.clock.speed.hz"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "CPU Clock Speed",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "fibrenetix.storage.raid.cpu.clock.speed.hz.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "cpu"
+          },
+          "color.data.point": "fibrenetix.storage.raid.cpu.clock.speed.hz"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004701,
+    "visualization.name": "Memory Size",
+    "visualization.description": "Memory Capacity",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.memory.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "fibrenetix.storage.raid.memory.capacity.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Memory Size",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "fibrenetix.storage.raid.memory.capacity.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "fibrenetix.storage.raid.memory.capacity.bytes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004702,
+    "visualization.name": "Secondary Cache Memory Size",
+    "visualization.description": "Secondary Cache Memory Capacity",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.secondary.cache.memory.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "fibrenetix.storage.raid.secondary.cache.memory.capacity.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Secondary Cache",
+          "style": {
+            "font.size": "small"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "fibrenetix.storage.raid.secondary.cache.memory.capacity.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "fibrenetix.storage.raid.secondary.cache.memory.capacity.bytes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004703,
+    "visualization.name": "Logical Volume",
+    "visualization.description": "Number of Logical Volumes",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.volumes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "fibrenetix.storage.volumes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Logical Volume",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "fibrenetix.storage.volumes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "fibrenetix.storage.volumes"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004704,
+    "visualization.name": "Physical Drive",
+    "visualization.description": "Number of Physical Drives",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.drives",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "fibrenetix.storage.drives"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Physical Drive",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "fibrenetix.storage.drives.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "disk"
+          },
+          "color.data.point": "fibrenetix.storage.drives"
+        }
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004711,
+    "visualization.name": "Internal Cache",
+    "visualization.description": "Internal Cache",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.category": "Grid",
+    "visualization.type": "KPI Gauge",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.internal.cache.memory.capacity.bytes",
+            "aggregator": "last",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "fibrenetix.storage.raid.internal.cache.memory.capacity.bytes"
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "gauge": {
+        "header": {
+          "title": "Internal Cache",
+          "style": {
+            "font.size": "medium"
+          },
+          "data.points": []
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "label": "",
+              "value": "fibrenetix.storage.raid.internal.cache.memory.capacity.bytes.last"
+            }
+          ]
+        },
+        "style": {
+          "icon": {
+            "name": "memory"
+          },
+          "color.data.point": "fibrenetix.storage.raid.internal.cache.memory.capacity.bytes"
+        }
+      }
+    }
+  },
+
+  {
+    "_type": "0",
+    "id": 10000000004705,
+    "visualization.name": "Today's Availability",
+    "visualization.category": "Custom",
+    "visualization.type": "Monitor Availability",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": [
+      "monitor"
+    ],
+    "visualization.data.sources": [
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "join.type": "all",
+        "join.result": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      },
+      {
+        "visualization.result.by": [
+          "monitor"
+        ],
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.seconds",
+            "aggregator": "sum",
+            "entity.type": "Monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "no",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {
+          "plotOptions": {
+            "pie": {
+              "innerSize": "70%"
+            }
+          }
+        }
+      }
+    },
+    "join.type": "all",
+    "join.columns": [
+      "monitor"
+    ],
+    "entity.type": "Monitor",
+    "container.type": "Template",
+    "entities": []
+  },
+  {
+    "_type": "0",
+    "id": 10000000004706,
+    "visualization.name": "Availability Statistics",
+    "visualization.category": "Grid",
+    "visualization.type": "Availability Time Series",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.data.sources": [
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-1d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-7d"
+        }
+      },
+      {
+        "type": "availability",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "monitor.uptime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.downtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.suspendtime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unknowntime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.maintenancetime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.disabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          },
+          {
+            "data.point": "monitor.unreachabletime.percent",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ],
+        "visualization.timeline": {
+          "relative.timeline": "-15d"
+        }
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "rotation.angle": 0,
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "axis.titles": {},
+        "highchart.settings": {},
+        "sorting": {
+          "limit": 10,
+          "order": "desc",
+          "column": "monitor.uptime.percent.avg"
+        }
+      }
+    }
+  },
+
+
+  {
+    "_type": "0",
+    "id": 10000000004707,
+    "visualization.name": "CPU Clock Speed",
+    "visualization.description": "CPU Clock Speed in MHz",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.cpu.clock.speed.hz",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004708,
+    "visualization.name": "Memory Size",
+    "visualization.description": "Memory size",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.memory.capacity.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004709,
+    "visualization.name": "Secondary Cache Size",
+    "visualization.description": "Secondary cache Memory size",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.secondary.cache.memory.capacity.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+  {
+    "_type": "0",
+    "id": 10000000004710,
+    "visualization.name": "Internal Cache Size",
+    "visualization.description": "Secondary cache Memory size",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.category": "Chart",
+    "visualization.type": "Line",
+    "visualization.result.by": ["monitor"],
+
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "data.point": "fibrenetix.storage.raid.internal.cache.memory.capacity.bytes",
+            "aggregator": "avg",
+            "entity.type": "monitor",
+            "entities": []
+          }
+        ]
+      }
+    ],
+    "visualization.properties": {
+      "chart": {
+        "chart.legend": "yes",
+        "chart.label": "no",
+        "highchart.settings": {}
+      }
+    }
+  },
+
+
+  {
+    "id": 10000000004713,
+    "visualization.name": "Logical Volume Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Logical Volume Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.volume",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~capacity.bytes.last",
+            "show": "yes",
+            "title": "Capacity",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~used.capacity.bytes.last",
+            "show": "yes",
+            "title": "Used capacity",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~status.flag.last",
+            "show": "yes",
+            "title": "Status flag",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~raid.set.index.last",
+            "show": "yes",
+            "title": "Raid Set Index",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~rebuild.percent.last",
+            "show": "yes",
+            "title": "Rebuild Percent",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~raid.set.name.last",
+            "show": "yes",
+            "title": "Raid set name",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~raid.level.code.last",
+            "show": "yes",
+            "title": "Raid Level Code",
+            "disable": "no",
+            "position": 9,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.volume~raid.level.name.last",
+            "show": "yes",
+            "title": "Raid level name",
+            "disable": "no",
+            "position": 10,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~used.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~status.flag",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~raid.set.index",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~rebuild.percent",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~raid.set.name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~raid.level.code",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.volume~raid.level.name",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+
+
+  {
+    "id": 10000000004714,
+    "visualization.name": "Physical Drive Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Physical Drive Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.drive",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~slot.name.last",
+            "show": "yes",
+            "title": "Slot Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~model.last",
+            "show": "yes",
+            "title": "Model Name",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~serial.number.last",
+            "show": "yes",
+            "title": "Serial Number",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~firmware.revision.last",
+            "show": "yes",
+            "title": "Firmware Revision",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~capacity.bytes.last",
+            "show": "yes",
+            "title": "Capacity",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~rebuild.percent.last",
+            "show": "yes",
+            "title": "Rebuild Percent",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.drive~role.last",
+            "show": "yes",
+            "title": "Role",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~slot.name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~model",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~serial.number",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~firmware.revision",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~rebuild.percent",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.drive~role",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+
+
+  {
+    "id": 10000000004715,
+    "visualization.name": "Controller Environment Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Controller Environment Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.controller",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller~power.supply.units.last",
+            "show": "yes",
+            "title": "Number of PSUs",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller~voltage.sensors.last",
+            "show": "yes",
+            "title": "Number of voltage sensors",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller~fan.sensors.last",
+            "show": "yes",
+            "title": "Number of fan sensors",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller~temperature.sensors.last",
+            "show": "yes",
+            "title": "Number of temperature sensors",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller~power.supply.units",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller~voltage.sensors",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller~fan.sensors",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller~temperature.sensors",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller~status",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004716,
+    "visualization.name": "Backplane Voltage Sensor Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Backplane Voltage Sensor Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.controller1.voltage.sensor",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller1.voltage.sensor~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller1.voltage.sensor~milli.volts.last",
+            "show": "yes",
+            "title": "Voltage (mV)",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller1.voltage.sensor~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller1.voltage.sensor~milli.volts",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004717,
+    "visualization.name": "Controller2 Voltage Sensor Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Controller2 Voltage Sensor Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.controller2.voltage.sensor",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller2.voltage.sensor~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller2.voltage.sensor~milli.volts.last",
+            "show": "yes",
+            "title": "Voltage (mV)",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller2.voltage.sensor~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller2.voltage.sensor~milli.volts",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004718,
+    "visualization.name": "Backplane Temperature Sensor Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Backplane Temperature Sensor Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.controller1.temperature.sensor",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller1.temperature.sensor~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller1.temperature.sensor~celsius.last",
+            "show": "yes",
+            "title": "Temperature (°C)",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller1.temperature.sensor~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller1.temperature.sensor~celsius",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004719,
+    "visualization.name": "Controller2 Temperature Sensor Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Controller2 Temperature Sensor Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.controller2.temperature.sensor",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller2.temperature.sensor~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.controller2.temperature.sensor~celsius.last",
+            "show": "yes",
+            "title": "Temperature (°C)",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller2.temperature.sensor~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.controller2.temperature.sensor~celsius",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004720,
+    "visualization.name": "Power Supply Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Power Supply Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.power.supply",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.power.supply~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.power.supply~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.power.supply~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.power.supply~status",
+            "entity.type": "status"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004721,
+    "visualization.name": "Fan Info",
+    "visualization.type": "Grid",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Fan Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "fibrenetix.storage.fan",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.fan~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "fibrenetix.storage.fan~speed.rpm.last",
+            "show": "yes",
+            "title": "Speed",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.fan~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "fibrenetix.storage.fan~speed.rpm",
+            "entity.type": "status"
+          }
+        ]
+      }
+    ]
+  }
+]

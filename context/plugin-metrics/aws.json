@@ -1,0 +1,828 @@
+{
+  "aws.autoscaling": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Autoscaling",
+      "metric.name": "aws.autoscaling",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Created Time",
+      "metric.name": "aws.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Created Time Seconds",
+      "metric.name": "aws.instance.creation.time.seconds",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Autoscaling health Check Type",
+      "metric.name": "aws.autoscaling.health.check.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    }
+  ],
+  "aws.cloudfront": [
+    {
+      "instance.metric": "yes",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CloudFront Http Version",
+      "metric.name": "aws.cloudfront.http.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CloudFront Ipv6 Enabled",
+      "metric.name": "aws.cloudfront.ipv6.enabled",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CloudFront",
+      "metric.name": "aws.cloudfront",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CloudFront Domain Name",
+      "metric.name": "aws.cloudfront.domain.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CloudFront Last Modified Time",
+      "metric.name": "aws.cloudfront.last.modified.time",
+      "metric.type": "String"
+    }
+  ],
+  "aws.dynamodb": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Dynamodb Table Size Bytes",
+      "metric.name": "aws.dynamodb.table.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Dynamodb",
+      "metric.name": "aws.dynamodb",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Dynamodb DB Name",
+      "metric.name": "aws.dynamodb.db.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Created Time",
+      "metric.name": "aws.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Created Time Seconds",
+      "metric.name": "aws.instance.creation.time.seconds",
+      "metric.type": "String"
+    }
+  ],
+  "aws.ebs": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS",
+      "metric.name": "aws.ebs",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Attachment Status",
+      "metric.name": "aws.ebs.volume.attachment.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Type",
+      "metric.name": "aws.ebs.volume.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "State",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Snapshot Id",
+      "metric.name": "aws.ebs.volume.snapshot.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Size Bytes",
+      "metric.name": "aws.ebs.volume.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Creation Time",
+      "metric.name": "aws.ebs.volume.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Creation Time Seconds",
+      "metric.name": "aws.ebs.volume.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume EC2 Instance ID",
+      "metric.name": "aws.ebs.volume.ec2.instance.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Attached Time",
+      "metric.name": "aws.ebs.volume.attached.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EBS Volume Attached Time Sec",
+      "metric.name": "aws.ebs.volume.attached.time.seconds",
+      "metric.type": "Count"
+    }
+  ],
+  "aws.ec2": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "State",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Availablity Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EC2 Instance Type",
+      "metric.name": "aws.ec2.instance.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EC2 Instance Id",
+      "metric.name": "aws.ec2.instance.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EC2",
+      "metric.name": "aws.ec2",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EC2 Monitoring",
+      "metric.name": "aws.ec2.monitoring",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EC2 Public Ip Address",
+      "metric.name": "aws.ec2.public.ip.address",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "EC2 DNS Name",
+      "metric.name": "aws.ec2.public.dns.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    }
+  ],
+  "aws.elasticbeanstalk": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic Bean Stalk State",
+      "metric.name": "aws.elasticbeanstalk.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic Bean Stalk Enviorment health Status",
+      "metric.name": "aws.elasticbeanstalk.environment.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic Bean Stalk Enviorment Id",
+      "metric.name": "aws.elasticbeanstalk.environment.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic Bean Stalk Solution Stack",
+      "metric.name": "aws.elasticbeanstalk.solution.stack",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic Bean Stalk Creation Time",
+      "metric.name": "aws.elasticbeanstalk.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic Bean Stalk Creation Time Seconds",
+      "metric.name": "aws.elasticbeanstalk.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elastic BeanStalk",
+      "metric.name": "aws.elasticbeanstalk",
+      "metric.type": "Count"
+    }
+  ],
+  "aws.elb": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elb",
+      "metric.name": "aws.elb",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Vpc Id",
+      "metric.name": "aws.elb.vpc.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Availablility Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Creation Time",
+      "metric.name": "aws.elb.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Creation Time Seconds",
+      "metric.name": "aws.elb.instance.creation.time.seconds",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "State",
+      "metric.name": "aws.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Elb Type",
+      "metric.name": "aws.elb.type",
+      "metric.type": "String"
+    }
+  ],
+  "aws.lambda": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "AWS Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Revision Id",
+      "metric.name": "aws.lambda.revision.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Runtime Enviroment",
+      "metric.name": "aws.lambda.runtime.environment",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lambda",
+      "metric.name": "aws.lambda",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lambda role",
+      "metric.name": "aws.lambda.role",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lambda version",
+      "metric.name": "aws.lambda.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lambda Memory Bytes",
+      "metric.name": "aws.lambda.memory.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Lambda code size Bytes",
+      "metric.name": "aws.lambda.code.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "aws": [
+    {
+      "instance.metric": "no",
+      "metric": "S3 Buckets",
+      "metric.name": "aws.s3.buckets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Elastic Bean Stalk Environments",
+      "metric.name": "aws.elasticbeanstalk.environments",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Application Elb Instances",
+      "metric.name": "aws.application.elb.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Stopped Ec2 Instances",
+      "metric.name": "aws.stopped.ec2.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Lambda Function",
+      "metric.name": "aws.lambda.functions",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CloudFront Services",
+      "metric.name": "aws.cloudfront.services",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AutoScaling Groups",
+      "metric.name": "aws.autoscaling.groups",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Vpc Instances",
+      "metric.name": "aws.vpc.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "rds Instances",
+      "metric.name": "aws.rds.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "DynamoDB Tables",
+      "metric.name": "aws.dynamodb.tables",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SQS Queues",
+      "metric.name": "aws.sqs.queues",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Elb Instances",
+      "metric.name": "aws.elb.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ec2 instances",
+      "metric.name": "aws.ec2.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "ebs Volumes",
+      "metric.name": "aws.ebs.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Running Ec2 Instances",
+      "metric.name": "aws.running.ec2.instances",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "SNS Topics",
+      "metric.name": "aws.sns.topics",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Elb Instances",
+      "metric.name": "aws.network.elb.instances",
+      "metric.type": "Count"
+    }
+  ],
+  "aws.rds": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Instance Id",
+      "metric.name": "aws.rds.instance.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Engine Name",
+      "metric.name": "aws.rds.db.engine.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Allocated Storage Bytes",
+      "metric.name": "aws.rds.allocated.storage.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "AWS Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "RDS",
+      "metric.name": "aws.rds",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Availability Zone",
+      "metric.name": "aws.availability.zone",
+      "metric.type": "String"
+    }
+  ],
+  "aws.s3": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "S3",
+      "metric.name": "aws.s3",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "S3 Bucket Creation Time ",
+      "metric.name": "aws.s3.bucket.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "S3 Bucket Creation Time Seconds",
+      "metric.name": "aws.s3.bucket.creation.time.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "aws.location",
+      "metric.type": "String"
+    }
+  ],
+  "aws.sns": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SNS",
+      "metric.name": "aws.sns",
+      "metric.type": "String"
+    }
+  ],
+  "aws.sqs": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "SQS",
+      "metric.name": "aws.sqs",
+      "metric.type": "String"
+    }
+  ],
+  "aws.vpc": [
+    {
+      "instance.metric": "yes",
+      "metric": "Service Type",
+      "metric.name": "aws.service.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Region",
+      "metric.name": "aws.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Service",
+      "metric.name": "aws.service",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "VPC",
+      "metric.name": "aws.vpc",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "VPC Dhcp Options ID",
+      "metric.name": "aws.vpc.dhcp.options.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "VPC Is Default",
+      "metric.name": "aws.vpc.is.default",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "VPC State",
+      "metric.name": "aws.vpc.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "VPC Instance Tenancy",
+      "metric.name": "aws.vpc.instance.tenancy",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "VPC CIDR Block",
+      "metric.name": "aws.vpc.cidr.block",
+      "metric.type": "String"
+    }
+  ]
+}

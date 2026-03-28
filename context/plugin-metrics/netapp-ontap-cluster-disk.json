@@ -1,0 +1,218 @@
+{
+  "netapp.ontap.cluster.disk": [
+    {
+      "metric": "NetApp ONTAP Cluster Disk",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Name",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Aggregate",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.aggregate",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Model",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Type",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk State",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Node",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Home Node",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.home.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Disk Usable Bytes",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.disk.usable.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "netapp.ontap.cluster.shelf": [
+    {
+      "metric": "NetApp ONTAP Cluster Shelf",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelves",
+      "instance.metric": "no",
+      "metric.name": "netapp.ontap.cluster.shelves",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf Name",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf Model",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.model",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf Disks",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.disks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf State",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf Serial Number",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf Serial Module Type",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.module.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Shelf Serial Connection Type",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.shelf.connection.type",
+      "metric.type": "String"
+    }
+  ],
+  "netapp.ontap.cluster.aggregate": [
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Name",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Type",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate State",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.state",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Node",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Home Node",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.home.node",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Capacity Bytes",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Used Bytes",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Free Bytes",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Disks",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.disks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Volumes",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.volumes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate RAID Type",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.raid.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate IO Operations Per Second",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.io.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Latency (ms)",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.latency.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Throughput (Bytes/sec)",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.throughput.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "NetApp ONTAP Cluster Aggregate Created Time",
+      "instance.metric": "yes",
+      "metric.name": "netapp.ontap.cluster.aggregate.created.time",
+      "metric.type": "String"
+    }
+  ]
+}

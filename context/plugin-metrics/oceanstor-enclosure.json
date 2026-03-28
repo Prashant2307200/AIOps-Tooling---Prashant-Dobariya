@@ -1,0 +1,156 @@
+{
+  "oceanstor.storage.enclosure": [
+    {
+      "instance.metric": "yes",
+      "metric": "Enclosure",
+      "metric.name": "oceanstor.storage.enclosure",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Name",
+      "metric.name": "oceanstor.storage.enclosure.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Logic Type",
+      "metric.name": "oceanstor.storage.enclosure.logic.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Health Status",
+      "metric.name": "oceanstor.storage.enclosure.health.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Running Status",
+      "metric.name": "oceanstor.storage.enclosure.running.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Location",
+      "metric.name": "oceanstor.storage.enclosure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Type",
+      "metric.name": "oceanstor.storage.enclosure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Temperature (°C)",
+      "metric.name": "oceanstor.storage.enclosure.temperature.celsius",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Serial Number",
+      "metric.name": "oceanstor.storage.enclosure.serial.number",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "MAC",
+      "metric.name": "oceanstor.storage.enclosure.mac",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Height",
+      "metric.name": "oceanstor.storage.enclosure.height",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Expansion Depth",
+      "metric.name": "oceanstor.storage.enclosure.expansion.depth",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Electronic Label",
+      "metric.name": "oceanstor.storage.enclosure.electronic.label",
+      "metric.type": "String"
+    }
+  ],
+  "oceanstor.storage.node": [
+    {
+      "instance.metric": "yes",
+      "metric": "Node",
+      "metric.name": "oceanstor.storage.node",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "CPU Usage (%)",
+      "metric.name": "oceanstor.storage.node.cpu.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Average Cache Usage (%)",
+      "metric.name": "oceanstor.storage.node.avg.cache.utilized.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Delay (ms)",
+      "metric.name": "oceanstor.storage.node.delay.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total IOPS",
+      "metric.name": "oceanstor.storage.node.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Read IOPS",
+      "metric.name": "oceanstor.storage.node.read.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write IOPS",
+      "metric.name": "oceanstor.storage.node.write.iops",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Total Traffic (B/s)",
+      "metric.name": "oceanstor.storage.node.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Read Traffic (B/s)",
+      "metric.name": "oceanstor.storage.node.read.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Write Traffic (B/s)",
+      "metric.name": "oceanstor.storage.node.write.traffic.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "File Bandwidth (B/s)",
+      "metric.name": "oceanstor.storage.node.file.bandwidth.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "File Operations/sec",
+      "metric.name": "oceanstor.storage.node.file.operation.per.sec",
+      "metric.type": "Count"
+    }
+  ]
+}

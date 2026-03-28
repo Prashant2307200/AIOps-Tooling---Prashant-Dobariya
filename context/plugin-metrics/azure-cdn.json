@@ -1,0 +1,76 @@
+{
+  "azure.cdn": [
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CDN Endpoints",
+      "metric.name": "azure.cdn.endpoints",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Location",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tag",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "ByteHitRatio",
+      "metric.name": "azure.cdn.byte.hit.ratio.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "RequestCount",
+      "metric.name": "azure.cdn.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ResponseSize",
+      "metric.name": "azure.cdn.response.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TotalLatency",
+      "metric.name": "azure.cdn.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

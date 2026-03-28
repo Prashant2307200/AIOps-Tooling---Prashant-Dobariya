@@ -1,0 +1,148 @@
+{
+  "aws.lambda": [
+    {
+      "instance.metric": "no",
+      "metric": "aws lambda runtime environment",
+      "metric.name": "aws.lambda.runtime.environment",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws lambda last modified",
+      "metric.name": "aws.lambda.last.modified",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "system tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws lambda version",
+      "metric.name": "aws.lambda.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "aws lambda code size bytes",
+      "metric.name": "aws.lambda.code.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Lambda Memory Size Bytes",
+      "metric.name": "aws.lambda.memory.size.bytes",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "Invocations",
+      "metric.name": "aws.lambda.invocations",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Errors",
+      "metric.name": "aws.lambda.errors",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DeadLetterErrors",
+      "metric.name": "aws.lambda.dead.letter.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "DestinationDeliveryFailures",
+      "metric.name": "aws.lambda.destination.delivery.failures",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Throttles",
+      "metric.name": "aws.lambda.throttles",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ProvisionedConcurrencyInvocations",
+      "metric.name": "aws.lambda.provisioned.concurrency.invocations",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ProvisionedConcurrencySpilloverInvocations",
+      "metric.name": "aws.lambda.provisioned.concurrency.spillover.invocations",
+      "metric.statistic": "Sum",
+      "metric.unit": "Seconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "Duration",
+      "metric.name": "aws.lambda.duration.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "IteratorAge",
+      "metric.name": "aws.lambda.iterator.age.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ConcurrentExecutions",
+      "metric.name": "aws.lambda.concurrent.executions",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "UnreservedConcurrentExecutions",
+      "metric.name": "aws.lambda.unreserved.concurrent.executions",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ProvisionedConcurrentExecutions",
+      "metric.name": "aws.lambda.provisioned.concurrent.executions",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ProvisionedConcurrencyUtilization",
+      "metric.name": "aws.lambda.provisioned.concurrency.utilization.percent",
+      "metric.statistic": "Maximum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    }
+  ]
+}

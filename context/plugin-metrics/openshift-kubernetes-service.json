@@ -1,0 +1,55 @@
+{
+  "kubernetes.service": [
+    {
+      "metric": " Kubernetes Service",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Service Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Service Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Service Application",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.application",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Service Type",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.type",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Service Cluster IP Address",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.cluster.ip.address",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Service Ports",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.ports",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Service Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.service.creation.time",
+      "metric.type": "String"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "kubernetes.daemon.set": [
+    {
+      "metric": " Kubernetes Daemon Set",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Node Selector",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.node.selector",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Ready Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.ready.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Desired Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.desired.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Available Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.available.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Daemon Set Current Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.current.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Daemon Set updated Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.daemon.set.updated.replicas",
+      "metric.type": "Count"
+    }
+  ],
+  "kubernetes.stateful.set": [
+    {
+      "metric": " Kubernetes Stateful Set",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Ready Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.ready.replicas",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Current Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.current.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Updated Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.updated.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Service",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.service",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Stateful Set Creation Time",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.stateful.set.creation.time",
+      "metric.type": "String"
+    }
+  ],
+  "kubernetes.replica.set": [
+    {
+      "metric": " Kubernetes Replica Set",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.replica.set",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Replica Set Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.replica.set.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Replica Set Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.replica.set.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Replica Set Desired Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.replica.set.desired.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Replica Set Current Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.replica.set.current.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Replica Set Ready Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.replica.set.ready.replicas",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ],
+  "kubernetes.deployment": [
+    {
+      "metric": " Kubernetes Deployment",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.deployment",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Deployment Name",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.deployment.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Deployment Namespace",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.deployment.namespace",
+      "metric.type": "String"
+    },
+    {
+      "metric": " Kubernetes Deployment Total Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.deployment.replicas",
+      "metric.type": "Count"
+    },
+    {
+      "metric": " Kubernetes Deployment Available Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.deployment.available.replicas",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": " Kubernetes Deployment Ready Replicas",
+      "instance.metric": "yes",
+      "metric.name": "kubernetes.deployment.ready.replicas",
+      "metric.type": "Count",
+      "is.random": "yes"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "signature": "TopN/HorizontalBar",
+  "count": 6,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004944,
+      "visualization.name": "Top Nodes by CPU Utilization",
+      "visualization.description": "EKS Top Nodes by CPU Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "HorizontalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.eks.kubernetes.node"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.eks.kubernetes.node~cpu.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 5,
+            "order": "desc",
+            "column": "aws.eks.kubernetes.node~cpu.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.eks.kubernetes.node"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004945,
+      "visualization.name": "Top Nodes by Memory Utilization",
+      "visualization.description": "Top Nodes by Memory Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "HorizontalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.eks.kubernetes.node"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.eks.kubernetes.node~memory.used.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "line.width": 2,
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.eks.kubernetes.node~memory.used.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.eks.kubernetes.node"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000004948,
+      "visualization.name": "Top Pods by Restart Count",
+      "visualization.description": "EKS Top Pods by Restart Count",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "HorizontalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "visualization.result.by": [
+            "aws.eks.kubernetes.pod"
+          ],
+          "data.points": [
+            {
+              "data.point": "aws.eks.kubernetes.pod~restarts",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "aws.eks.kubernetes.pod~restarts.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "aws.eks.kubernetes.pod"
+      ]
+    },
+    {
+      "_type": "0",
+      "id": 10000000000657,
+      "visualization.name": "Tablespaces Utilization",
+      "visualization.description": "Oracle Tablespaces Utilization",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "HorizontalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "oracle.table.space~utilization.percent",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": "10",
+            "order": "desc",
+            "column": "oracle.table.space~utilization.percent.avg"
+          }
+        }
+      }
+    },
+    {
+      "id": 10000000001921,
+      "visualization.name": "Top 5 Hit Rates",
+      "visualization.description": "Top 5 Hit Rates SAP MaxDB",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "HorizontalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "visualization.result.by": [
+            "sap.maxdb.cache"
+          ],
+          "data.points": [
+            {
+              "data.point": "sap.maxdb.cache~hit.ratio.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "sap.maxdb.cache~hit.ratio.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "sap.maxdb.cache"
+      ]
+    },
+    {
+      "id": 10000000001922,
+      "visualization.name": "Top 5 Miss Rates",
+      "visualization.description": "Top 5 Miss Rates SAP MaxDB",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "TopN",
+      "visualization.type": "HorizontalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "visualization.result.by": [
+            "sap.maxdb.cache"
+          ],
+          "data.points": [
+            {
+              "data.point": "sap.maxdb.cache~hit.ratio.percent",
+              "aggregator": "avg"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {},
+          "sorting": {
+            "limit": 10,
+            "order": "desc",
+            "column": "sap.maxdb.cache~hit.ratio.percent.avg"
+          }
+        }
+      },
+      "visualization.result.by": [
+        "sap.maxdb.cache"
+      ]
+    }
+  ]
+}

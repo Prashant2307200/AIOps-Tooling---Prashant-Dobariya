@@ -1,0 +1,3883 @@
+[
+  {
+    "id": 10000000004650,
+    "visualization.name": "Capacity",
+    "visualization.type": "KPI Gauge",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "cpu"
+          },
+          "color.data.point": "hitachi.storage.capacity.bytes"
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "hitachi.storage.capacity.bytes.last"
+            }
+          ]
+        },
+        "header": {
+          "style": {
+            "font.size": "medium"
+          },
+          "title": "Capacity"
+        }
+      }
+    },
+    "visualization.description": "Capacity Hitachi Storage",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.capacity.bytes",
+            "entity.type": "monitor"
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "hitachi.storage.capacity.bytes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004651,
+    "visualization.name": "Parity Group",
+    "visualization.type": "KPI Gauge",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "vm"
+          },
+          "color.data.point": "hitachi.storage.parity.groups"
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "hitachi.storage.parity.groups.last"
+            }
+          ]
+        },
+        "header": {
+          "style": {
+            "font.size": "medium"
+          },
+          "title": "Parity Groups"
+        }
+      }
+    },
+    "visualization.description": "Parity Group Hitachi Storage",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.parity.groups",
+            "entity.type": "monitor"
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "hitachi.storage.parity.groups"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004652,
+    "visualization.name": "Volume",
+    "visualization.type": "KPI Gauge",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "vm"
+          },
+          "color.data.point": "hitachi.storage.volumes"
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "hitachi.storage.volumes.last"
+            }
+          ]
+        },
+        "header": {
+          "style": {
+            "font.size": "medium"
+          },
+          "title": "Volumes"
+        }
+      }
+    },
+    "visualization.description": "Volume Hitachi Storage",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.volumes",
+            "entity.type": "monitor"
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "hitachi.storage.volumes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004653,
+    "visualization.name": "Drive",
+    "visualization.type": "KPI Gauge",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "vm"
+          },
+          "color.data.point": "hitachi.storage.drives"
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "hitachi.storage.drives.last"
+            }
+          ]
+        },
+        "header": {
+          "style": {
+            "font.size": "medium"
+          },
+          "title": "Drive"
+        }
+      }
+    },
+    "visualization.description": "Drive Hitachi Storage",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drives",
+            "entity.type": "monitor"
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "hitachi.storage.drives"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004654,
+    "visualization.name": "Pool",
+    "visualization.type": "KPI Gauge",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "vm"
+          },
+          "color.data.point": "hitachi.storage.pools"
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "hitachi.storage.pools.last"
+            }
+          ]
+        },
+        "header": {
+          "style": {
+            "font.size": "medium"
+          },
+          "title": "Pool"
+        }
+      }
+    },
+    "visualization.description": "Pools Hitachi Storage",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pools",
+            "entity.type": "monitor"
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "hitachi.storage.pools"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004655,
+    "visualization.name": "LU Path",
+    "visualization.type": "KPI Gauge",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "gauge": {
+        "style": {
+          "icon": {
+            "name": "vm"
+          },
+          "color.data.point": "hitachi.storage.luns"
+        },
+        "footer": {
+          "style": {
+            "font.size": "large"
+          },
+          "data.points": [
+            {
+              "value": "hitachi.storage.luns.last"
+            }
+          ]
+        },
+        "header": {
+          "style": {
+            "font.size": "medium"
+          },
+          "title": "LU Path"
+        }
+      }
+    },
+    "visualization.description": "LU Path Hitachi Storage",
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.luns",
+            "entity.type": "monitor"
+          }
+        ],
+        "correlated.data.points": [
+          {
+            "type": "metric",
+            "data.point": "hitachi.storage.luns"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004656,
+    "visualization.name": "Controller Info",
+    "visualization.type": "Controller Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Controller Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.controller",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.controller~ip.address.last",
+            "show": "yes",
+            "title": "IP address",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.controller~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.controller~temperature.celsius.last",
+            "show": "yes",
+            "title": "Temperature",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.controller~temperature.status.last",
+            "show": "yes",
+            "title": "Temperature Status",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.controller~charge.percent.last",
+            "show": "yes",
+            "title": "Charge",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.controller~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.controller~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.controller~ip.address",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.controller~temperature.celsius",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.controller~temperature.status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.controller~charge.percent",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.controller~type",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004657,
+    "visualization.name": "Capacity Utilization",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.result.by": ["monitor"],
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.free.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.used.bytes",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004659,
+    "visualization.name": "External Capacity Utilization",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.external.free.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.external.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.external.used.bytes",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004658,
+    "visualization.name": "Internal Capacity Utilization",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.internal.free.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.internal.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.internal.used.bytes",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004660,
+    "visualization.name": "Efficiency Total Ratio",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.ratio",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004661,
+    "visualization.name": "Efficiency Compression Ratio",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.compression.ratio",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004662,
+    "visualization.name": "Provisioning Rate",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.provisioning.percent",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004663,
+    "visualization.name": "Dedup Compression Ratio",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.total.dedupe.ratio",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.dedupe.compression.ratio",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.dedupe.ratio",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.dedupe.reclaim.ratio",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004664,
+    "visualization.name": "Accelerated Compression Ratio",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.accelerated.total.compression.ratio",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.accelerated.compression.ratio",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.efficiency.accelerated.reclaim.ratio",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004665,
+    "visualization.name": "Virtual Storage Machine Info",
+    "visualization.type": "Virtual Storage Machine Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Virtual Storage Machine Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.virtual.storage",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.storage~model.last",
+            "show": "yes",
+            "title": "Model",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.storage~serial.number.last",
+            "show": "yes",
+            "title": "Serial No",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.storage~resource.group.ids.last",
+            "show": "yes",
+            "title": "Resource Group ID",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.storage~type.id.last",
+            "show": "yes",
+            "title": "Type ID",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.storage~type.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.storage~resource.group.ids",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.storage~model",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.storage~serial.number",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004666,
+    "visualization.name": "MP Blade Info",
+    "visualization.type": "MP Blade Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "MP Blade Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.mp",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.mp~location.id.last",
+            "show": "yes",
+            "title": "Location ID",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.mp~unit.id.last",
+            "show": "yes",
+            "title": "Unit ID",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.mp~ctl.last",
+            "show": "yes",
+            "title": "Controller",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.mp~cbx.last",
+            "show": "yes",
+            "title": "CBX",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.mp~location.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.mp~unit.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.mp~ctl",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.mp~cbx",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+
+
+  {
+    "id": 10000000004667,
+    "visualization.name": "Volume Info",
+    "visualization.type": "Volume Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Volume Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.physical.volume",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~capacity.blocks.last",
+            "show": "yes",
+            "title": "CAPACITY BLOCKS",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~drive.capacity.blocks.last",
+            "show": "yes",
+            "title": "DRIVE CAPACITY BLOCKS",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~drive.type.last",
+            "show": "yes",
+            "title": "DRIVE TYPE",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~drive.capacity.blocks.last",
+            "show": "yes",
+            "title": "DRIVE CAPACITY BLOCKS",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~label.last",
+            "show": "yes",
+            "title": "LABEL",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~status.last",
+            "show": "yes",
+            "title": "STATUS",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~ssid.last",
+            "show": "yes",
+            "title": "SSID",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~resource.group.id.last",
+            "show": "yes",
+            "title": "RESOURCE GROUP ID",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.physical.volume~drive.capacity.bytes.last",
+            "show": "yes",
+            "title": "DRIVE FORMAT CAPACITY BYTES",
+            "disable": "no",
+            "position": 9,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~capacity.blocks",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~drive.capacity.blocks",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~drive.type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~drive.capacity.blocks",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~label",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~ssid",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~resource.group.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.physical.volume~drive.capacity.bytes",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004668,
+    "visualization.name": "Virtual Volume Info",
+    "visualization.type": "Virtual Volume Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Virtual Volume Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~clpr.id.last",
+            "show": "yes",
+            "title": "CLPR ID",
+            "disable": "no",
+            "position": 10,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~emulation.type.last",
+            "show": "yes",
+            "title": "EMULATION TYPE",
+            "disable": "no",
+            "position": 11,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~capacity.bytes.last",
+            "show": "yes",
+            "title": "FORMAT CAPACITY BYTES",
+            "disable": "no",
+            "position": 12,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~capacity.blocks.last",
+            "show": "yes",
+            "title": "BLOCK CAPACITY BLOCKS",
+            "disable": "no",
+            "position": 13,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~composing.pool.id.last",
+            "show": "yes",
+            "title": "COMPOSING POOL ID",
+            "disable": "no",
+            "position": 14,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~raid.level.last",
+            "show": "yes",
+            "title": "RAID LEVEL",
+            "disable": "no",
+            "position": 15,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~raid.type.last",
+            "show": "yes",
+            "title": "RAID TYPE",
+            "disable": "no",
+            "position": 16,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~status.last",
+            "show": "yes",
+            "title": "STATUS",
+            "disable": "no",
+            "position": 17,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~resource.group.id.last",
+            "show": "yes",
+            "title": "RESOURCE GROUP ID",
+            "disable": "no",
+            "position": 18,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.virtual.volume~alua.enabled.last",
+            "show": "yes",
+            "title": "ALUA ENABLED",
+            "disable": "no",
+            "position": 19,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~clpr.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~emulation.type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~capacity.blocks",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~composing.pool.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~raid.level",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~raid.type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~resource.group.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.virtual.volume~alua.enabled",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004669,
+    "visualization.name": "Pool Info",
+    "visualization.type": "Pool Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Pool Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.pool",
+            "show": "no",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~name.last",
+            "show": "yes",
+            "title": "Pool Name",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~capacity.bytes.last",
+            "show": "yes",
+            "title": "Total Capacity",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~reserved.capacity.bytes.last",
+            "show": "yes",
+            "title": "Reserved Capacity",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~snapshot.used.bytes.last",
+            "show": "yes",
+            "title": "Snapshot Used Capacity",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~used.percent.last",
+            "show": "yes",
+            "title": "Used Capacity %",
+            "disable": "no",
+            "position": 10,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 11,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.pool~ldevs.last",
+            "show": "yes",
+            "title": "LDEVs",
+            "disable": "no",
+            "position": 12,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~reserved.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~snapshot.used.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~used.percent",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.pool~ldevs",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004670,
+    "visualization.name": "Parity Group Info",
+    "visualization.type": "Parity Group Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Parity Group Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.parity.group",
+            "show": "no",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.parity.group~raid.level.last",
+            "show": "yes",
+            "title": "Raid Level",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.parity.group~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.parity.group~drive.type.last",
+            "show": "yes",
+            "title": "Drive Type",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.parity.group~capacity.bytes.last",
+            "show": "yes",
+            "title": "Capacity",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.parity.group~raid.level",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.parity.group~type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.parity.group~drive.type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.parity.group~capacity.bytes",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+
+
+  {
+    "id": 10000000004671,
+    "visualization.name": "Drive Info",
+    "visualization.type": "Drive Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Drive Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.drive",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive~location.id.last",
+            "show": "yes",
+            "title": "LOCATION ID",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive~capacity.bytes.last",
+            "show": "yes",
+            "title": "Capacity",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive~speed.rpm.last",
+            "show": "yes",
+            "title": "Speed",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive~parity.group.id.last",
+            "show": "yes",
+            "title": "Parity Group",
+            "disable": "no",
+            "position": 9,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive~location.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive~type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive~capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive~speed.rpm",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive~parity.group.id",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004672,
+    "visualization.name": "CLPR Info",
+    "visualization.type": "CLPR Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "CLPR Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.clpr",
+            "show": "no",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~cache.memory.capacity.bytes.last",
+            "show": "yes",
+            "title": "Cache Size",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~cache.memory.used.bytes.last",
+            "show": "yes",
+            "title": "Used Cache",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~write.pending.bytes.last",
+            "show": "yes",
+            "title": "Pending Write Data",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~side.files.capacity.bytes.last",
+            "show": "yes",
+            "title": "Side File Size",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~cache.utilized.percent.last",
+            "show": "yes",
+            "title": "Cache Usage",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~write.pending.percent.last",
+            "show": "yes",
+            "title": "Pending Write Data",
+            "disable": "no",
+            "position": 9,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.clpr~side.files.utilized.percent.last",
+            "show": "yes",
+            "title": "Side File Usage",
+            "disable": "no",
+            "position": 10,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~cache.memory.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~cache.memory.used.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~write.pending.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~side.files.capacity.bytes",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~cache.utilized.percent",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~write.pending.percent",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.clpr~side.files.utilized.percent",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+
+
+  {
+    "id": 10000000004673,
+    "visualization.name": "System Power Consumption",
+    "visualization.type": "Line",
+    "visualization.category": "Chart",
+    "visualization.result.by": ["monitor"],
+    "visualization.timeline": {
+      "relative.timeline": "today"
+    },
+    "visualization.properties": {
+      "chart": {
+        "chart.label": "no",
+        "chart.legend": "yes",
+        "rotation.angle": 0,
+        "highchart.settings": {}
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "avg",
+            "data.point": "hitachi.storage.power.consumption.watts",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004674,
+    "visualization.name": "Channel Board Info",
+    "visualization.type": "Chanel Board Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Channel Board Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.channel.board",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~location.last",
+            "show": "yes",
+            "title": "Location",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~cluster.number.last",
+            "show": "yes",
+            "title": "Cluster No",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~number.last",
+            "show": "yes",
+            "title": "Number",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~ports.last",
+            "show": "yes",
+            "title": "Ports",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~max.port.speed.last",
+            "show": "yes",
+            "title": "Max Port Speed",
+            "disable": "no",
+            "position": 9,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.channel.board~cable.material.last",
+            "show": "yes",
+            "title": "Cable material",
+            "disable": "no",
+            "position": 10,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~location",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~cluster.number",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~number",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~ports",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~max.port.speed",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.channel.board~cable.material",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004675,
+    "visualization.name": "SFP Info",
+    "visualization.type": "SFP Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "SFP Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.sfp",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.sfp~speed.last",
+            "show": "yes",
+            "title": "Max Speed",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.sfp~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.sfp~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.sfp~port.condition.last",
+            "show": "yes",
+            "title": "Port Condition",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.sfp~speed",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.sfp~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.sfp~type",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.sfp~port.condition",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004676,
+    "visualization.name": "LAN Board Info",
+    "visualization.type": "LAN Board Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "LAN Board Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.lan.board",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lan.board~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lan.board~status",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004677,
+    "visualization.name": "Disk Board Info",
+    "visualization.type": "Disk Board Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Disk Board Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.dkb",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dkb~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dkb~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dkb~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dkb~type",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004678,
+    "visualization.name": "Cache Memory Info",
+    "visualization.type": "Cache Memory Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Cache Memory Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.cache.memory",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.cache.memory~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.cache.memory~capacity.bytes.last",
+            "show": "yes",
+            "title": "Size",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.cache.memory~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.cache.memory~capacity.bytes",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004679,
+    "visualization.name": "Cache Memory Flash Info",
+    "visualization.type": "Cache Memory Flash Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Cache Memory Flash Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.cache.flash.memory",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.cache.flash.memory~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.cache.flash.memory~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.cache.flash.memory~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.cache.flash.memory~type",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004680,
+    "visualization.name": "Backup Module Info",
+    "visualization.type": "Backup Module Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Backup Module Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.bkmf",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.bkmf~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.bkmf~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.bkmf~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.bkmf~type",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004681,
+    "visualization.name": "Disk controller Power Supply Info",
+    "visualization.type": "Disk controller Power Supply Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Disk controller Power Supply Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.dkcps",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dkcps~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dkcps~status",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004682,
+    "visualization.name": "Drive Box Info",
+    "visualization.type": "Drive Box Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Drive Box Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.drive.box",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive.box~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.drive.box~type.last",
+            "show": "yes",
+            "title": "Type",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive.box~status",
+            "entity.type": "monitor"
+          },{
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.drive.box~type",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004683,
+    "visualization.name": "Drive Hardware Info",
+    "visualization.type": "Drive Hardware Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Drive Hardware Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.hardware.drive",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.hardware.drive~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.hardware.drive~usage.last",
+            "show": "yes",
+            "title": "Usage",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.hardware.drive~model.code.last",
+            "show": "yes",
+            "title": "Model Code",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.hardware.drive~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.hardware.drive~usage",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.hardware.drive~model.code",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004684,
+    "visualization.name": "Enclosure Info",
+    "visualization.type": "Enclosure Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Enclosure Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.enclosure",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.enclosure~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.enclosure~status",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004685,
+    "visualization.name": "Power Supply Info",
+    "visualization.type": "Power Supply Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Power Supply Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.dbps",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dbps~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dbps~box.last",
+            "show": "yes",
+            "title": "Box",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dbps~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dbps~box",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004685,
+    "visualization.name": "Power Supply Info",
+    "visualization.type": "Power Supply Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Power Supply Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.dbps",
+            "show": "yes",
+            "title": "Location",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dbps~status.last",
+            "show": "yes",
+            "title": "Status",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.dbps~box.last",
+            "show": "yes",
+            "title": "Box",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {},
+          "result.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dbps~status",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.dbps~box",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004687,
+    "visualization.name": "Host Group Info",
+    "visualization.type": "Host Group Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "Host Group Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.host.group",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.host.group~name.last",
+            "show": "yes",
+            "title": "Name",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.host.group~number.last",
+            "show": "yes",
+            "title": "Group Number",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.host.group~port.id.last",
+            "show": "yes",
+            "title": "Port ID",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.host.group~host.mode.last",
+            "show": "yes",
+            "title": "Host Mode",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.host.group~name",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.host.group~number",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.host.group~port.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.host.group~host.mode",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10000000004688,
+    "visualization.name": "LU Path Info",
+    "visualization.type": "LU Path Info",
+    "visualization.category": "Grid",
+    "visualization.timeline": {
+      "relative.timeline": "-3h"
+    },
+    "visualization.properties": {
+      "grid": {
+        "view": "LU Path Info",
+        "style": {
+          "css.classes": [
+            "stripped-grid"
+          ],
+          "row.height.px": 50,
+          "header.font.size": "medium"
+        },
+        "header": "yes",
+        "columns": [
+          {
+            "name": "monitor",
+            "show": "no",
+            "disable": "yes",
+            "position": 2,
+            "sortable": "no",
+            "orderable": "no",
+            "resizable": "no",
+            "selectable": "no"
+          },
+          {
+            "name": "hitachi.storage.lun",
+            "show": "yes",
+            "title": "Id",
+            "disable": "yes",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~composite.id.last",
+            "show": "yes",
+            "title": "Composite Id",
+            "disable": "no",
+            "position": 1,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~device.id.last",
+            "show": "yes",
+            "title": "Device Id",
+            "disable": "no",
+            "position": 2,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~host.group.number.last",
+            "show": "yes",
+            "title": "Host Group Number",
+            "disable": "no",
+            "position": 3,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~host.mode.last",
+            "show": "yes",
+            "title": "Host Mode",
+            "disable": "no",
+            "position": 4,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~host.mode.options.last",
+            "show": "yes",
+            "title": "Host Mode Options",
+            "disable": "no",
+            "position": 5,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~host.reserve.aca.last",
+            "show": "yes",
+            "title": "Host Reserve Aca",
+            "disable": "no",
+            "position": 6,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~host.reserve.mainframe.last",
+            "show": "yes",
+            "title": "Host Reserve Mainframe",
+            "disable": "no",
+            "position": 7,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~host.reserve.pgr.key.last",
+            "show": "yes",
+            "title": "Host Reserve Pgr Key",
+            "disable": "no",
+            "position": 8,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~is.command.device.last",
+            "show": "yes",
+            "title": "Is Command Device",
+            "disable": "no",
+            "position": 9,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          },
+          {
+            "name": "hitachi.storage.lun~port.id.last",
+            "show": "yes",
+            "title": "Port Id",
+            "disable": "no",
+            "position": 10,
+            "sortable": "yes",
+            "orderable": "yes",
+            "resizable": "yes",
+            "selectable": "yes"
+          }
+        ],
+        "searchable": "yes",
+        "column.selection": "no"
+      }
+    },
+    "visualization.data.sources": [
+      {
+        "type": "metric",
+        "filters": {
+          "data.filter": {}
+        },
+        "data.points": [
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~composite.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~device.id",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~host.group.number",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~host.mode",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~host.mode.options",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~host.reserve.aca",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~host.reserve.mainframe",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~host.reserve.pgr.key",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~is.command.device",
+            "entity.type": "monitor"
+          },
+          {
+            "entities": [],
+            "aggregator": "last",
+            "data.point": "hitachi.storage.lun~port.id",
+            "entity.type": "monitor"
+          }
+        ]
+      }
+    ]
+  }
+]

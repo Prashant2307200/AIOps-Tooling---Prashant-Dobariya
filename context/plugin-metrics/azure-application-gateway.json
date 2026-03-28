@@ -1,0 +1,236 @@
+{
+  "azure.application.gateway": [
+    {
+      "instance.metric": "no",
+      "metric": "Locations",
+      "metric.name": "azure.location",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Etag",
+      "metric.name": "azure.etag",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Type",
+      "metric.name": "azure.type",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Azure Status",
+      "metric.name": "azure.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sku Name",
+      "metric.name": "azure.sku.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "azure.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "metric": "BackendConnectTime",
+      "metric.name": "azure.application.gateway.backend.connect.time.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BackendFirstByteResponseTime",
+      "metric.name": "azure.application.gateway.backend.first.byte.response.time.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BackendLastByteResponseTime",
+      "metric.name": "azure.application.gateway.backend.last.byte.response.time.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ApplicationGatewayTotalTime",
+      "metric.name": "azure.application.gateway.backend.time.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ClientRtt",
+      "metric.name": "azure.application.gateway.client.rtt.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Milliseconds",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "NewConnectionsPerSecond",
+      "metric.name": "azure.application.gateway.new.connections.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "CountPerSecond",
+      "env.metric.dev": "no",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "CpuUtilization",
+      "metric.name": "azure.application.gateway.cpu.percent",
+      "metric.statistic": "Average",
+      "metric.unit": "Percent",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "ResponseStatus",
+      "metric.name": "azure.application.gateway.response",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Throughput",
+      "metric.name": "azure.application.gateway.throughput.bytes.per.sec",
+      "metric.statistic": "Average",
+      "metric.unit": "BytesPerSecond",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "TotalRequests",
+      "metric.name": "azure.application.gateway.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "CurrentConnections",
+      "metric.name": "azure.application.gateway.active.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "FailedRequests",
+      "metric.name": "azure.application.gateway.failed.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "HealthyHostCount",
+      "metric.name": "azure.application.gateway.healthy.hosts",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "UnhealthyHostCount",
+      "metric.name": "azure.application.gateway.unhealthy.hosts",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "AvgRequestCountPerHealthyHost",
+      "metric.name": "azure.application.gateway.requests.per.healthy.host",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "instance.metric": "no"
+    },
+    {
+      "metric": "BytesReceived",
+      "metric.name": "azure.application.gateway.received.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "BytesSent",
+      "metric.name": "azure.application.gateway.sent.bytes",
+      "metric.statistic": "Total",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "TlsProtocol",
+      "metric.name": "azure.application.gateway.tls.protocol.connections",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ComputeUnits",
+      "metric.name": "azure.application.gateway.compute.units",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "CapacityUnits",
+      "metric.name": "azure.application.gateway.capacity.units",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "MatchedCount",
+      "metric.name": "azure.application.gateway.firewall.rules",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "EstimatedBilledCapacityUnits",
+      "metric.name": "azure.application.gateway.estimated.billed.capacity.units",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "FixedBillableCapacityUnits",
+      "metric.name": "azure.application.gateway.fixed.capacity.units",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "BlockedCount",
+      "metric.name": "azure.application.gateway.firewall.blocked.request.rules",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "BlockedReqCount",
+      "metric.name": "azure.application.gateway.firewall.blocked.requests",
+      "metric.statistic": "Total",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    }
+  ]
+}

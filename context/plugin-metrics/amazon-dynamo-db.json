@@ -1,0 +1,488 @@
+{
+  "aws.dynamodb": [
+    {
+      "metric": "ConsumedWriteCapacityUnits",
+      "metric.name": "aws.dynamodb.index.consumed.writes.per.sec",
+      "metric.unit": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Region",
+      "metric.name": "aws.dynamodb.region",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Stream Status",
+      "metric.name": "aws.dynamodb.stream.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Creation Time Seconds",
+      "metric.name": "aws.instance.creation.time.seconds",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Last Decreased Time",
+      "metric.name": "aws.dynamodb.last.decreased.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Amazon Response Name",
+      "metric.name": "aws.dynamodb.amazon.resource.name",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Items",
+      "metric.name": "aws.dynamodb.items",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Table Size Bytes",
+      "metric.name": "aws.dynamodb.table.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Name",
+      "metric.name": "aws.dynamodb.db.name",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Creation Time",
+      "metric.name": "aws.instance.creation.time",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Decreased ThroughPut",
+      "metric.name": "aws.dynamodb.decreased.throughput",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AWS Status",
+      "metric.name": "aws.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "metric": "ConsumedReadCapacityUnits",
+      "metric.name": "aws.dynamodb.consumed.reads.per.sec",
+      "metric.unit": "Count"
+    }
+  ],
+  "aws.dynamodb.index": [
+    {
+      "instance.metric": "yes",
+      "metric": "Index",
+      "metric.name": "aws.dynamodb.index",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Index Status",
+      "metric.name": "aws.dynamodb.index.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Index Items",
+      "metric.name": "aws.dynamodb.index.items",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Index Arn",
+      "metric.name": "aws.dynamodb.index.arn",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Index Decreased Throughput",
+      "metric.name": "aws.dynamodb.index.decreased.throughput",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Index Reads Per Sec",
+      "metric.name": "aws.dynamodb.index.reads.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "IndexWritesPerSec",
+      "metric.name": "aws.dynamodb.index.writes.per.sec",
+      "metric.type": "Count"
+    }
+  ],
+  "cloud.metrics": [
+    {
+      "instance.metric": "no",
+      "metric": "Write Throttled Request",
+      "metric.name": "aws.dynamodb.write.throttled.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Read Throttled Request",
+      "metric.name": "aws.dynamodb.read.throttled.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Throttled Requests",
+      "metric.name": "aws.dynamodb.throttled.requests",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Event TimeStamp",
+      "metric.name": "event.timestamp",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ConditionalCheckFailedRequests",
+      "metric.name": "aws.dynamodb.failed.requests",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "UserErrors",
+      "metric.name": "aws.dynamodb.user.errors",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ConsumedWriteCapacityUnits",
+      "metric.name": "aws.dynamodb.writes.per.sec",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ConsumedReadCapacityUnits",
+      "metric.name": "aws.dynamodb.reads.per.sec",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ProvisionedReadCapacityUnits",
+      "metric.name": "aws.dynamodb.provisioned.reads.per.sec",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "ProvisionedWriteCapacityUnits",
+      "metric.name": "aws.dynamodb.provisioned.writes.per.sec",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "CPUUtilization",
+      "metric.name": "aws.dynamodb.cpu.percent",
+      "metric.unit": "Percent",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ClientConnections",
+      "metric.name": "aws.dynamodb.client.connections",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ErrorRequestCount",
+      "metric.name": "aws.dynamodb.errors",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "EstimatedDBSize",
+      "metric.name": "aws.dynamodb.estimated.db.size.bytes",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "EvictedSize",
+      "metric.name": "aws.dynamodb.evicted.size.bytes",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "FaultRequestCount",
+      "metric.name": "aws.dynamodb.fault.requests",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ItemCacheHits",
+      "metric.name": "aws.dynamodb.item.cache.hits",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ItemCacheMisses",
+      "metric.name": "aws.dynamodb.item.cache.misses",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NetworkBytesIn",
+      "metric.name": "aws.dynamodb.network.in.bytes",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NetworkBytesOut",
+      "metric.name": "aws.dynamodb.network.out.bytes",
+      "metric.unit": "Bytes",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NetworkPacketsIn",
+      "metric.name": "aws.dynamodb.network.in.packets",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "NetworkPacketsOut",
+      "metric.name": "aws.dynamodb.network.out.packets",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "QueryCacheHits",
+      "metric.name": "aws.dynamodb.query.cache.hits",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "QueryCacheMisses",
+      "metric.name": "aws.dynamodb.query.cache.misses",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ScanCacheHits",
+      "metric.name": "aws.dynamodb.scan.cache.hits",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "ScanCacheMisses",
+      "metric.name": "aws.dynamodb.scan.cache.misses",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "TotalRequestCount",
+      "metric.name": "aws.dynamodb.requests",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "TransactGetItemsCount",
+      "metric.name": "aws.dynamodb.transact.get.item.requests",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "TransactWriteItemsCount",
+      "metric.name": "aws.dynamodb.transact.write.item.requests",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "OnlineIndexPercentageProgress",
+      "metric.name": "aws.dynamodb.online.index.progress.percent",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "OnlineIndexThrottleEvents",
+      "metric.name": "aws.dynamodb.online.index.throttle.events",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "metric": "AccountMaxTableLevelWrites",
+      "metric.name": "aws.dynamodb.account.max.table.writes",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "AccountMaxTableLevelReads",
+      "metric.name": "aws.dynamodb.account.max.table.reads",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "AccountMaxReads",
+      "metric.name": "aws.dynamodb.account.max.reads",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "AccountMaxWrites",
+      "metric.name": "aws.dynamodb.account.max.writes",
+      "metric.unit": "Count"
+    },
+    {
+      "metric": "AccountProvisionedReadCapacityUtilization",
+      "metric.name": "aws.dynamodb.provisioned.read.used.percent",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "AccountProvisionedWriteCapacityUtilization",
+      "metric.name": "aws.dynamodb.provisioned.write.used.percent",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "MaxProvisionedTableWriteCapacityUtilization",
+      "metric.name": "aws.dynamodb.provisioned.table.write.used.percent",
+      "metric.unit": "Percent"
+    },
+    {
+      "metric": "MaxProvisionedTableReadCapacityUtilization",
+      "metric.name": "aws.dynamodb.provisioned.table.read.used.percent",
+      "metric.unit": "Percent"
+    },
+    {
+      "Operation": "Query",
+      "metric": "ReturnedItemCount",
+      "metric.name": "aws.dynamodb.query.returned.items",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Scan",
+      "metric": "ReturnedItemCount",
+      "metric.name": "aws.dynamodb.scan.returned.items",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "PutItem",
+      "metric": "SuccessfulRequestLatency",
+      "metric.name": "aws.dynamodb.put.request.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Query",
+      "metric": "SuccessfulRequestLatency",
+      "metric.name": "aws.dynamodb.query.request.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Scan",
+      "metric": "SuccessfulRequestLatency",
+      "metric.name": "aws.dynamodb.scan.request.latency.ms",
+      "metric.statistic": "Average",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Scan",
+      "metric": "SystemErrors",
+      "metric.name": "aws.dynamodb.scan.system.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Query",
+      "metric": "SystemErrors",
+      "metric.name": "aws.dynamodb.query.system.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "PutItem",
+      "metric": "SystemErrors",
+      "metric.name": "aws.dynamodb.put.system.errors",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Scan",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.scan.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "Query",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.query.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "GetItem",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.get.item.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "BatchGetItem",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.batch.get.item.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "PutItem",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.put.item.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "UpdateItem",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.update.item.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "DeleteItem",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.delete.item.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    },
+    {
+      "Operation": "BatchWriteItem",
+      "metric": "ThrottledRequests",
+      "metric.name": "aws.dynamodb.batch.write.item.throttled.requests",
+      "metric.statistic": "Sum",
+      "metric.unit": "Count",
+      "env.metric.dev": "no"
+    }
+  ]
+}

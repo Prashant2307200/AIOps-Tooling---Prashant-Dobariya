@@ -1,0 +1,52 @@
+{
+  "cisco.meraki.ssid" : [
+    {
+      "metric" : "SSID",
+      "metric.name" : "cisco.meraki.ssid",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Name",
+      "metric.name" : "cisco.meraki.ssid.name",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Enabled",
+      "metric.name" : "cisco.meraki.ssid.enabled",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Advertised",
+      "metric.name" : "cisco.meraki.ssid.advertised",
+      "metric.type" : "String",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Band",
+      "metric.name" : "cisco.meraki.ssid.bands",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Channel",
+      "metric.name" : "cisco.meraki.ssid.channels",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Channel Width",
+      "metric.name" : "cisco.meraki.ssid.channel.width.hz",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    },
+    {
+      "metric" : "SSID Power",
+      "metric.name" : "cisco.meraki.ssid.power.dbm",
+      "metric.type" : "Count",
+      "instance.metric": "yes"
+    }
+  ]
+}

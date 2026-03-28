@@ -1,0 +1,357 @@
+{
+  "postgresql": [
+    {
+      "metric": "System Tags",
+      "instance.metric": "no",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Connection Used Percent",
+      "instance.metric": "no",
+      "metric.name": "postgresql.connection.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Active Connections",
+      "instance.metric": "no",
+      "metric.name": "postgresql.active.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Users",
+      "instance.metric": "no",
+      "metric.name": "postgresql.users",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Held Locks",
+      "instance.metric": "no",
+      "metric.name": "postgresql.held.locks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Wait Locks",
+      "instance.metric": "no",
+      "metric.name": "postgresql.wait.locks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Active Queries",
+      "instance.metric": "no",
+      "metric.name": "postgresql.active.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Block Hits Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.block.hits.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Block Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.block.reads.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Cache Hit Ratio Percent",
+      "instance.metric": "no",
+      "metric.name": "postgresql.cache.hit.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Commits Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.commits.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Rollbacks Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.rollbacks.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Inserted Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.inserted.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Updated Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.updated.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Deleted Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.deleted.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Data Directory",
+      "instance.metric": "no",
+      "metric.name": "postgresql.data.directory",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Configuration Directory",
+      "instance.metric": "no",
+      "metric.name": "postgresql.configuration.directory",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Ident Map Directory",
+      "instance.metric": "no",
+      "metric.name": "postgresql.ident.map.directory",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Hba Directory",
+      "instance.metric": "no",
+      "metric.name": "postgresql.hba.directory",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql External Pid Directory",
+      "instance.metric": "no",
+      "metric.name": "postgresql.external.pid.directory",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Sequential Scans Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.sequential.scans.rate",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Sequential Row Reads Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.sequential.read.rows.rate",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Indexes Scan Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.index.scans.rate",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Indexes Fetched Row Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.index.fetched.rows.rate",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Indexes Row Read Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.index.read.rows.rate",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Hot Updated Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.hot.updated.rows.rate",
+      "metric.type": "Count",
+      "is.random": "yes"
+    },
+    {
+      "metric": "Postgresql Version",
+      "instance.metric": "no",
+      "metric.name": "postgresql.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Maintenance Work Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.maintenance.work.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Shared Buffer Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.shared.buffer.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Effective Cache Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.effective.cache.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Auto Vacuum",
+      "instance.metric": "no",
+      "metric.name": "postgresql.auto.vacuum",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Postgresql Work Memory Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.work.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Maximum Connections",
+      "instance.metric": "no",
+      "metric.name": "postgresql.maximum.connections",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Wal Buffer Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.wal.buffer.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Procedures",
+      "instance.metric": "no",
+      "metric.name": "postgresql.procedures",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Triggers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.triggers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Tables",
+      "instance.metric": "no",
+      "metric.name": "postgresql.tables",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Index Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.index.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Data Size Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.data.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Max Clean Buffers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.max.clean.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Clean Buffers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.clean.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Requested Checkpoints",
+      "instance.metric": "no",
+      "metric.name": "postgresql.requested.checkpoints",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Waiting Queries",
+      "instance.metric": "no",
+      "metric.name": "postgresql.waiting.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Checkpoint Buffers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.checkpoint.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Fetched Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.fetched.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Allocated Buffers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.allocated.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Backend Fsync Buffers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.backend.fsync.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Ideal Transactions",
+      "instance.metric": "no",
+      "metric.name": "postgresql.ideal.transactions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Checkpoint Write Time Ms",
+      "instance.metric": "no",
+      "metric.name": "postgresql.checkpoint.write.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Checkpoint Sync Time Ms",
+      "instance.metric": "no",
+      "metric.name": "postgresql.checkpoint.sync.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Returned Rows Rate",
+      "instance.metric": "no",
+      "metric.name": "postgresql.returned.rows.rate",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Deadlocks",
+      "instance.metric": "no",
+      "metric.name": "postgresql.deadlocks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Backend Buffers",
+      "instance.metric": "no",
+      "metric.name": "postgresql.backend.buffers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Scheduled Checkpoints",
+      "instance.metric": "no",
+      "metric.name": "postgresql.scheduled.checkpoints",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Temporary Bytes",
+      "instance.metric": "no",
+      "metric.name": "postgresql.temporary.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Temporary Files",
+      "instance.metric": "no",
+      "metric.name": "postgresql.temporary.files",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Postgresql Before Xid Wraparound Transactions",
+      "instance.metric": "no",
+      "metric.name": "postgresql.before.xid.wraparound.transactions",
+      "metric.type": "Count"
+    }
+  ]
+}

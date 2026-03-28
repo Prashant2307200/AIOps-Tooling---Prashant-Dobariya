@@ -1,0 +1,264 @@
+{
+  "elasticsearch": [
+    {
+      "metric": "Node ID",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.id",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Node Name",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.name",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Node Version",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.version",
+      "metric.type": "String"
+    },
+    {
+      "metric": "CPU Utilization",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.cpu.utilized.percent",
+      "metric.type": "Percentage"
+    },
+    {
+      "metric": "Indices Get Requests",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.current.get.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Indices Warmers",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.current.warmers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "External Refreshes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.external.refreshes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "External Refreshes Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.external.refreshes.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Flushes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.flushes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Flushes Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.flushes.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Get Exists",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.get.exists",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Get Exists Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.get.exists.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Get Requests",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.get.requests",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Get Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.get.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Indexing Delete Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.indexing.delete.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Indexing Index Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.indexing.index.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Indexing Throttle Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.indexing.throttle.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Merges",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.merges",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Merges Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.merges.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Periodic Flushes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.periodic.flushes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Refreshes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.refreshes",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Refreshes Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.refreshes.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Fetches",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.fetches",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Fetches Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.fetches.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Queries",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.queries",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Queries Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.queries.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Scrolls",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.scrolls",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Scrolls Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.scrolls.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Suggestions",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.suggestions",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Search Suggestions Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.search.suggestions.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Warmers",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.warmers",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Warmers Time Millis",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.indices.warmers.time.ms",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Transport Received Bytes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.transport.received.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "metric": "Transport Received Packets",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.transport.received.packets",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Transport Sent Bytes",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.transport.sent.bytes",
+      "metric.type": "Bytes"
+    },
+    {
+      "metric": "Transport Sent Packets",
+      "instance.metric": "no",
+      "metric.name": "elasticsearch.node.transport.sent.packets",
+      "metric.type": "Count"
+    }
+  ],
+  "elasticsearch.node.thread.pool": [
+    {
+      "metric": "Elasticsearch Node Thread Pool unique ID",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool",
+      "metric.type": "String"
+    },
+    {
+      "metric": "Elasticsearch Node Thread Pool Active Tasks",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool.active.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Elasticsearch Node Thread Pool Completed Tasks",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool.completed.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Elasticsearch Node Thread Pool Max Threads",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool.max.threads",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Elasticsearch Node Thread Pool Queue Tasks",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool.queue.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Elasticsearch Node Thread Pool Rejected Tasks",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool.rejected.tasks",
+      "metric.type": "Count"
+    },
+    {
+      "metric": "Elasticsearch Node Thread Pool Threads",
+      "instance.metric": "yes",
+      "metric.name": "elasticsearch.node.thread.pool.threads",
+      "metric.type": "Count"
+    }
+  ]
+}

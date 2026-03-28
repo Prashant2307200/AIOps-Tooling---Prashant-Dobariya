@@ -1,0 +1,107 @@
+{
+  "signature": "Chart/StackedVerticalBar",
+  "count": 2,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000000346,
+      "visualization.name": "HTTP Requests",
+      "visualization.description": "AppService HTTP Requests",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "StackedVerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "azure.webapp.http2xx.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "azure.webapp.http3xx.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "azure.webapp.http4xx.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            },
+            {
+              "data.point": "azure.webapp.http5xx.requests",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "rotation.angle": 0,
+          "chart.legend": "yes",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    },
+    {
+      "_type": "0",
+      "id": 10000000100002,
+      "visualization.timeline": {
+        "relative.timeline": "today",
+        "visualization.time.range.inclusive": "no"
+      },
+      "visualization.category": "Chart",
+      "visualization.name": "Trap Overview",
+      "visualization.type": "StackedVerticalBar",
+      "visualization.data.sources": [
+        {
+          "type": "trap",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {},
+            "drill.down.filter": {}
+          },
+          "visualization.result.by": [],
+          "data.points": [
+            {
+              "data.point": "trap.message",
+              "aggregator": "count",
+              "entities": [],
+              "entity.type": "event.source"
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "vertical.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {
+            "yAxis": {
+              "allowDecimal": false
+            }
+          },
+          "sorting": {
+            "limit": 10,
+            "order": "desc"
+          }
+        }
+      },
+      "visualization.result.by": []
+    }
+  ]
+}

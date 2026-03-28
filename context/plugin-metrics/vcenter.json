@@ -1,0 +1,364 @@
+{
+  "vcenter": [
+    {
+      "instance.metric": "no",
+      "metric": "System Tags",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter.connected.nodes",
+      "metric.name": "vcenter.connected.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter offline datastores",
+      "metric.name": "vcenter.offline.datastores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter datacenters",
+      "metric.name": "vcenter.datacenters",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter nodes",
+      "metric.name": "vcenter.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter virtual machines",
+      "metric.name": "vcenter.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter running virtual machines",
+      "metric.name": "vcenter.running.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter networks",
+      "metric.name": "vcenter.networks",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter memory installed bytes",
+      "metric.name": "vcenter.memory.installed.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter.memory.used.bytes",
+      "metric.name": "vcenter.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter disconnected nodes",
+      "metric.name": "vcenter.disconnected.nodes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter datastore",
+      "metric.name": "vcenter.datastores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter cpu hz",
+      "metric.name": "vcenter.cpu.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter.cpu.used.hz",
+      "metric.name": "vcenter.cpu.used.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter clusters",
+      "metric.name": "vcenter.clusters",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter resource pools",
+      "metric.name": "vcenter.resource.pools",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter version",
+      "metric.name": "vcenter.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter build version",
+      "metric.name": "vcenter.build.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter memory free bytes",
+      "metric.name": "vcenter.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter cpu percent",
+      "metric.name": "vcenter.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "vcenter memory used percent",
+      "metric.name": "vcenter.memory.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "vcenter.node": [
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.node",
+      "metric.name": "vcenter.node",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node cluster name",
+      "metric.name": "vcenter.node.cluster.name",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.node.cpu.used.hz",
+      "metric.name": "vcenter.node.cpu.used.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.node.power.state",
+      "metric.name": "vcenter.node.power.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.node.ip",
+      "metric.name": "vcenter.node.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node memory bytes",
+      "metric.name": "vcenter.node.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node memory used bytes",
+      "metric.name": "vcenter.node.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.node.memory.free.bytes",
+      "metric.name": "vcenter.node.memory.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node virtual machines",
+      "metric.name": "vcenter.node.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node running virtual machines",
+      "metric.name": "vcenter.node.running.virtual.machines",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node cpu cores",
+      "metric.name": "vcenter.node.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node cpu capacity hz",
+      "metric.name": "vcenter.node.cpu.capacity.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node datastores",
+      "metric.name": "vcenter.node.datastores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node nics",
+      "metric.name": "vcenter.node.nics",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node status",
+      "metric.name": "status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node status",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node uptime seconds",
+      "metric.name": "vcenter.node.uptime.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node uptime date",
+      "metric.name": "vcenter.node.uptime.date",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node version",
+      "metric.name": "vcenter.node.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node cpu percent",
+      "metric.name": "vcenter.node.cpu.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node memory used percent",
+      "metric.name": "vcenter.node.memory.used.percent",
+      "metric.type": "Count"
+    }
+  ],
+  "vcenter.vm": [
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.vm",
+      "metric.name": "vcenter.vm",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.vm.server",
+      "metric.name": "vcenter.vm.server",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm ip",
+      "metric.name": "vcenter.vm.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter.vm.power.state",
+      "metric.name": "vcenter.vm.power.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm memory used percent",
+      "metric.name": "vcenter.vm.memory.used.percent",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm cpu percent",
+      "metric.name": "vcenter.vm.cpu.percent",
+      "metric.type": "String",
+      "is.random": "yes"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm tool installation status",
+      "metric.name": "vcenter.vm.tool.installation.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm cpu cores",
+      "metric.name": "vcenter.vm.cpu.cores",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm uptime seconds",
+      "metric.name": "vcenter.vm.uptime.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm uptime date",
+      "metric.name": "vcenter.vm.uptime.date",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm guest os",
+      "metric.name": "vcenter.vm.guest.os",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm memory bytes",
+      "metric.name": "vcenter.vm.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm disk capacity bytes",
+      "metric.name": "vcenter.vm.disk.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm disk free bytes",
+      "metric.name": "vcenter.vm.disk.free.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm disk used bytes",
+      "metric.name": "vcenter.vm.disk.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter vm disk used percent",
+      "metric.name": "vcenter.vm.disk.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "vcenter node status",
+      "metric.name": "system.tags",
+      "metric.type": "String"
+    }
+  ]
+}

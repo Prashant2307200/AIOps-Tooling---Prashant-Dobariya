@@ -1,0 +1,41 @@
+{
+  "signature": "Chart/line",
+  "count": 1,
+  "examples": [
+    {
+      "_type": "0",
+      "id": 10000000004993,
+      "visualization.name": "Access Points",
+      "visualization.description": "EFS Acsess Points",
+      "visualization.timeline": {
+        "relative.timeline": "today"
+      },
+      "visualization.category": "Chart",
+      "visualization.type": "line ",
+      "visualization.data.sources": [
+        {
+          "type": "metric",
+          "filters": {
+            "data.filter": {},
+            "result.filter": {}
+          },
+          "data.points": [
+            {
+              "data.point": "aws.efs.access.points",
+              "aggregator": "avg",
+              "entity.type": "monitor",
+              "entities": []
+            }
+          ]
+        }
+      ],
+      "visualization.properties": {
+        "chart": {
+          "chart.legend": "no",
+          "chart.label": "no",
+          "highchart.settings": {}
+        }
+      }
+    }
+  ]
+}

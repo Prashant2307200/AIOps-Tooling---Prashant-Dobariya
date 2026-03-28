@@ -1,0 +1,765 @@
+{
+  "redis": [
+    {
+      "instance.metric": "no",
+      "metric": "Memory Percent Usage",
+      "metric.name": "redis.memory.used.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Redis Version",
+      "metric.name": "redis.version",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Git Dirty",
+      "metric.name": "redis.git.dirty",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Build ID",
+      "metric.name": "redis.build.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Mode",
+      "metric.name": "redis.mode",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "OS",
+      "metric.name": "redis.os",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Architecture",
+      "metric.name": "redis.architecture",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Process ID",
+      "metric.name": "redis.process.id",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Run ID",
+      "metric.name": "redis.run.id",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "TCP Port",
+      "metric.name": "redis.tcp.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Uptime Seconds",
+      "metric.name": "redis.uptime.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Uptime Days",
+      "metric.name": "redis.uptime.days",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "HZ",
+      "metric.name": "redis.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Configured HZ",
+      "metric.name": "redis.configured.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "LRU Clock",
+      "metric.name": "redis.lru.clock.hz",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Active IO Threads",
+      "metric.name": "redis.active.io.threads",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Connected Clients",
+      "metric.name": "redis.connected.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Client Recent Max Input Buf",
+      "metric.name": "redis.client.recent.max.input.buffer.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Client Recent Max Output Buf",
+      "metric.name": "redis.client.recent.max.output.buffer.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Blocked Clients",
+      "metric.name": "redis.blocked.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tracking Clients",
+      "metric.name": "redis.tracking.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Clients In Timeout Table",
+      "metric.name": "redis.time.out.clients",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory",
+      "metric.name": "redis.memory.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory RSS",
+      "metric.name": "redis.memory.used.rss.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Peak",
+      "metric.name": "redis.memory.used.peak.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Peak Percent",
+      "metric.name": "redis.memory.used.peak.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Overhead",
+      "metric.name": "redis.memory.used.overhead.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Startup",
+      "metric.name": "redis.memory.used.startup.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Dataset",
+      "metric.name": "redis.memory.used.dataset.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Dataset Percent",
+      "metric.name": "redis.memory.used.dataset.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator Allocated",
+      "metric.name": "redis.allocator.allocated.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator Active",
+      "metric.name": "redis.allocator.active.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator Resident",
+      "metric.name": "redis.allocator.resident.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Total System Memory",
+      "metric.name": "redis.system.memory.capacity.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Lua",
+      "metric.name": "redis.memory.used.lua.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Used Memory Scripts",
+      "metric.name": "redis.memory.used.scripts.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Cached Scripts",
+      "metric.name": "redis.cached.scripts",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Max Memory",
+      "metric.name": "redis.max.memory.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Max Memory Policy",
+      "metric.name": "redis.max.memory.policy",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator Frag Ratio",
+      "metric.name": "redis.allocator.frag.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator Frag Bytes",
+      "metric.name": "redis.allocator.frag.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator RSS Ratio",
+      "metric.name": "redis.allocator.rss.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Allocator RSS Bytes",
+      "metric.name": "redis.allocator.rss.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RSS Overhead Ratio",
+      "metric.name": "redis.rss.overhead.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RSS Overhead Bytes",
+      "metric.name": "redis.rss.overhead.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Fragmentation Ratio",
+      "metric.name": "redis.memory.fragmentation.ratio.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Fragmentation Bytes",
+      "metric.name": "redis.memory.fragmentation.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Not Counted For Evict",
+      "metric.name": "redis.memory.non.evict.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Replication Backlog",
+      "metric.name": "redis.memory.replication.backlog.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Clients Slaves",
+      "metric.name": "redis.memory.clients.slaves.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Clients Normal",
+      "metric.name": "redis.memory.clients.normal.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Buffer Memory",
+      "metric.name": "redis.memory.aof.buffer.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Memory Allocator",
+      "metric.name": "redis.memory.allocator",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Active Defrag Running",
+      "metric.name": "redis.active.defrag.running",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Lazyfree Pending Objects",
+      "metric.name": "redis.lazyfree.pending.objects",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Loading",
+      "metric.name": "redis.loading",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RDB Changes Since Last Save",
+      "metric.name": "redis.rdb.unsaved.changes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "BGSAVE In Progress",
+      "metric.name": "redis.rdb.bg.save.in.progress",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Last Save Time",
+      "metric.name": "redis.rdb.last.save.time",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Last BGSAVE Status",
+      "metric.name": "redis.rdb.last.bg.save.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Last BGSAVE Time Sec",
+      "metric.name": "redis.rdb.last.bg.save.time.seconds",
+      "is.random": "yes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Current BGSAVE Time Sec",
+      "metric.name": "redis.rdb.current.bg.save.time.seconds",
+      "is.random": "yes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "RDB Last COW Size",
+      "metric.name": "redis.rdb.last.cow.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Enabled",
+      "metric.name": "redis.aof.enabled",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Rewrite In Progress",
+      "metric.name": "redis.aof.rewrite.in.progress",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Rewrite Scheduled",
+      "metric.name": "redis.aof.rewrite.scheduled",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Last Rewrite Time Sec",
+      "metric.name": "redis.aof.last.rewrite.time.seconds",
+      "is.random": "yes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Current Rewrite Time Sec",
+      "metric.name": "redis.aof.current.rewrite.time.seconds",
+      "is.random": "yes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Last BGRewrite Status",
+      "metric.name": "redis.aof.last.bg.rewrite.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Last Write Status",
+      "metric.name": "redis.aof.last.write.status",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "AOF Last COW Size",
+      "metric.name": "redis.aof.last.cow.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Module Fork In Progress",
+      "metric.name": "redis.module.fork.in.progress",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Module Fork Last COW Size",
+      "metric.name": "redis.module.fork.last.cow.size.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Total Connections Received",
+      "metric.name": "redis.received.connections.rate",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Total Commands Processed",
+      "metric.name": "redis.processed.commands.rate",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instantaneous Ops Per Sec",
+      "metric.name": "redis.instantaneous.ops.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Total Net Input Bytes",
+      "metric.name": "redis.total.net.input.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Total Net Output Bytes",
+      "metric.name": "redis.total.net.output.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instantaneous In Bytes",
+      "metric.name": "redis.instantaneous.input.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Instantaneous Out Bytes",
+      "metric.name": "redis.instantaneous.output.bytes.per.sec",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Rejected Connections",
+      "metric.name": "redis.rejected.connections.rate",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sync Full",
+      "metric.name": "redis.sync.full",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sync Partial OK",
+      "metric.name": "redis.sync.partial.ok",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Sync Partial Err",
+      "metric.name": "redis.sync.partial.err",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Expired Keys",
+      "metric.name": "redis.expired.keys",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Expired Stale Percent",
+      "metric.name": "redis.expired.stale.percent",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Expire Time Cap Reached",
+      "metric.name": "redis.expire.time.cap.reached",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Expire Cycle CPU ms",
+      "metric.name": "redis.expire.cycle.cpu.ms",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Evicted Keys",
+      "metric.name": "redis.evicted.keys",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Keyspace Hits",
+      "metric.name": "redis.keyspace.hits",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Keyspace Misses",
+      "metric.name": "redis.keyspace.misses",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Pub/Sub Channels",
+      "metric.name": "redis.pubsub.channels",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Pub/Sub Patterns",
+      "metric.name": "redis.pubsub.patterns",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Latest Fork usec",
+      "metric.name": "redis.latest.fork.micro.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Migrate Cached Sockets",
+      "metric.name": "redis.migrate.cached.sockets",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Slave Expires Tracked Keys",
+      "metric.name": "redis.slave.expires.tracked.keys",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Active Defrag Hits",
+      "metric.name": "redis.active.defrag.hits",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Active Defrag Misses",
+      "metric.name": "redis.active.defrag.misses",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Active Defrag Key Hits",
+      "metric.name": "redis.active.defrag.key.hits",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Active Defrag Key Misses",
+      "metric.name": "redis.active.defrag.key.misses",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tracking Keys",
+      "metric.name": "redis.tracking.keys",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tracking Items",
+      "metric.name": "redis.tracking.items",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Tracking Prefixes",
+      "metric.name": "redis.tracking.prefixes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Unexpected Error Replies",
+      "metric.name": "redis.unexpected.error.replies",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Reads Processed",
+      "metric.name": "redis.reads.processed",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Writes Processed",
+      "metric.name": "redis.writes.processed",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "IO Threaded Reads Processed",
+      "metric.name": "redis.io.threaded.reads.processed",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "IO Threaded Writes Processed",
+      "metric.name": "redis.io.threaded.writes.processed",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Role",
+      "metric.name": "redis.replication.role",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Connected Slaves",
+      "metric.name": "redis.replication.connected.slaves",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Master Repl Offset",
+      "metric.name": "redis.replication.master.replication.offset",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Second Repl Offset",
+      "metric.name": "redis.replication.second.replication.offset",
+      "is.random": "yes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replication Backlog Active",
+      "metric.name": "redis.replication.active.backlog",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replication Backlog Size",
+      "metric.name": "redis.replication.backlog.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replication Backlog First Offset",
+      "metric.name": "redis.replication.backlog.first.byte.offset",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Replication Backlog Used Bytes",
+      "metric.name": "redis.replication.backlog.used.bytes",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Used Sys Sec",
+      "metric.name": "redis.system.cpu.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Used User Sec",
+      "metric.name": "redis.user.cpu.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Used Sys Children Sec",
+      "metric.name": "redis.system.children.cpu.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "CPU Used User Children Sec",
+      "metric.name": "redis.user.children.cpu.seconds",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Cluster Enabled",
+      "metric.name": "redis.cluster.enabled",
+      "metric.type": "Count"
+    }
+  ],
+  "redis.db": [
+    {
+      "instance.metric": "yes",
+      "dimension": "db",
+      "metric": "DB Keys",
+      "metric.name": "redis.db.keys",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "dimension": "db",
+      "metric": "DB Expires",
+      "metric.name": "redis.db.expires",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "dimension": "db",
+      "metric": "DB Avg TTL",
+      "metric.name": "redis.db.avg.ttl",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "dimension": "db",
+      "metric": "Redis DB",
+      "metric.name": "redis.db",
+      "metric.type": "Count"
+    }
+  ]
+}

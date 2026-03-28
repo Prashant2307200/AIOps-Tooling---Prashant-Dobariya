@@ -1,0 +1,77 @@
+{
+  "snmp.network.connection": [
+    {
+      "instance.metric": "no",
+      "metric": "Correlation metrics",
+      "metric.name": "correlation.metrics",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Connection TCP",
+      "metric.name": "network.connection.tcp.connections",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Connection UDP",
+      "metric.name": "network.connection.udp.connections",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Connection UDP Error segments",
+      "metric.name": "network.connection.udp.error.segments",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "no",
+      "metric": "Network Connection TCP Error segments",
+      "metric.name": "network.connection.tcp.error.segments",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Connection TCP Retransmitted",
+      "metric.name": "network.connection.tcp.retransmitted.segments"
+    }
+  ],
+  "network.connection": [
+    {
+      "instance.metric": "yes",
+      "metric": "Destination Ip",
+      "metric.name": "destination.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Destination Port",
+      "metric.name": "destination.port",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Connection Protocol",
+      "metric.name": "network.connection.protocol",
+      "metric.type": "Count"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Network Connection State",
+      "metric.name": "network.connection.state",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Source IP",
+      "metric.name": "source.ip",
+      "metric.type": "String"
+    },
+    {
+      "instance.metric": "yes",
+      "metric": "Source Port",
+      "metric.name": "source.port",
+      "metric.type": "Count"
+    }
+  ]
+}
