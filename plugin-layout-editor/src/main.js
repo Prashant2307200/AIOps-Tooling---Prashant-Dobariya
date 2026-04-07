@@ -15,7 +15,7 @@ import {
   getWidgetById,
   compressTemplateRows,
 } from './lib/state.js'
-import { findFreeSlot, validateLayoutDoc } from './lib/validate.js'
+import { DEFAULT_NEW_WIDGET_WIDTH, findFreeSlot, validateLayoutDoc } from './lib/validate.js'
 import {
   exportTemplatesArray,
   exportWidgetsArray,
@@ -198,7 +198,7 @@ function wireHandlers() {
     if (!file) return
     try {
       const { example } = await loadPaletteExample(file)
-      const slot = findFreeSlot(T['template.widgets'], 6, 3)
+      const slot = findFreeSlot(T['template.widgets'], DEFAULT_NEW_WIDGET_WIDTH, 3)
       const r = addWidgetToTemplate(L, T.id, example, slot)
       if (!r.ok) { alert(r.error); return }
       selectedIndex = T['template.widgets'].length - 1
@@ -216,7 +216,7 @@ function addFromCatalog(item) {
   const T = activeTemplate()
   if (!L || !T) return
   const wDef = item.factory(item.label)
-  const slot = findFreeSlot(T['template.widgets'], item.hint.w, item.hint.h)
+  const slot = findFreeSlot(T['template.widgets'], DEFAULT_NEW_WIDGET_WIDTH, item.hint.h)
   const r = addWidgetToTemplate(L, T.id, wDef, slot)
   if (!r.ok) { alert(r.error); return }
   selectedIndex = T['template.widgets'].length - 1

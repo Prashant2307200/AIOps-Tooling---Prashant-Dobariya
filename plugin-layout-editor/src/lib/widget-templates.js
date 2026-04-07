@@ -1,4 +1,4 @@
-function base(name, category, type, timeline = '-3h') {
+function base(name, category, type, timeline = 'today') {
   return {
     _type: '0',
     id: 0,
@@ -28,7 +28,7 @@ function correlatedPoint(name) {
 }
 
 export function createKpiGauge(name = 'KPI Gauge') {
-  const w = base(name, 'Grid', 'KPI Gauge')
+  const w = base(name, 'Grid', 'KPI Gauge', '-3h')
   w['visualization.properties'] = {
     gauge: {
       header: {
@@ -70,7 +70,7 @@ export function createMetroTile(name = 'MetroTile') {
 export function createLineChart(name = 'Line Chart') {
   const w = base(name, 'Chart', 'Line')
   w['visualization.properties'] = {
-    chart: { 'chart.legend': 'yes', 'chart.label': 'no', 'highchart.settings': {} },
+    chart: { 'chart.legend': 'no', 'chart.label': 'no', 'highchart.settings': {} },
   }
   return w
 }
@@ -78,7 +78,7 @@ export function createLineChart(name = 'Line Chart') {
 export function createAreaChart(name = 'Area Chart') {
   const w = base(name, 'Chart', 'Area')
   w['visualization.properties'] = {
-    chart: { 'chart.legend': 'yes', 'chart.label': 'no', 'highchart.settings': {} },
+    chart: { 'chart.legend': 'no', 'chart.label': 'no', 'highchart.settings': {} },
   }
   return w
 }
@@ -87,7 +87,7 @@ export function createVerticalBarChart(name = 'Vertical Bar Chart') {
   const w = base(name, 'Chart', 'VerticalBar')
   w['visualization.properties'] = {
     chart: {
-      'chart.legend': 'yes',
+      'chart.legend': 'no',
       'chart.label': 'yes',
       'rotation.angle': 0,
       'highchart.settings': {},
@@ -99,7 +99,7 @@ export function createVerticalBarChart(name = 'Vertical Bar Chart') {
 export function createHorizontalBarChart(name = 'Horizontal Bar Chart') {
   const w = base(name, 'Chart', 'HorizontalBar')
   w['visualization.properties'] = {
-    chart: { 'chart.legend': 'yes', 'chart.label': 'yes', 'highchart.settings': {} },
+    chart: { 'chart.legend': 'no', 'chart.label': 'yes', 'highchart.settings': {} },
   }
   return w
 }
@@ -108,7 +108,7 @@ export function createStackedAreaChart(name = 'Stacked Area Chart') {
   const w = base(name, 'Chart', 'StackedArea')
   w['visualization.properties'] = {
     chart: {
-      'chart.legend': 'yes',
+      'chart.legend': 'no',
       'chart.label': 'no',
       'rotation.angle': 0,
       'highchart.settings': {},
@@ -121,7 +121,7 @@ export function createStackedVerticalBarChart(name = 'Stacked Vertical Bar') {
   const w = base(name, 'Chart', 'StackedVerticalBar')
   w['visualization.properties'] = {
     chart: {
-      'chart.legend': 'yes',
+      'chart.legend': 'no',
       'chart.label': 'no',
       'rotation.angle': 0,
       'highchart.settings': {},
@@ -164,7 +164,7 @@ export function createTopNPie(name = 'TopN Pie') {
   w['visualization.result.by'] = []
   w['visualization.properties'] = {
     chart: {
-      'chart.legend': 'yes',
+      'chart.legend': 'no',
       'chart.label': 'yes',
       'highchart.settings': {},
       sorting: { limit: '5', order: 'desc', column: '' },
@@ -178,7 +178,7 @@ export function createTopNLine(name = 'TopN Line') {
   w['visualization.result.by'] = []
   w['visualization.properties'] = {
     chart: {
-      'chart.legend': 'yes',
+      'chart.legend': 'no',
       'chart.label': 'no',
       'highchart.settings': {},
       sorting: { limit: '5', order: 'desc', column: '' },
@@ -206,7 +206,7 @@ export function createTopNGrid(name = 'TopN Grid') {
 }
 
 export function createGrid(name = 'Grid') {
-  const w = base(name, 'Grid', 'Grid', 'today')
+  const w = base(name, 'Grid', 'Grid', '-3h')
   w['visualization.properties'] = {
     grid: {
       searchable: 'no',
@@ -278,18 +278,18 @@ export function createAvailabilityTimeSeries(name = 'Availability Statistics') {
 export const WIDGET_CATALOG = [
   { key: 'kpi-gauge', label: 'KPI Gauge', category: 'Grid', type: 'KPI Gauge', factory: createKpiGauge, hint: { w: 2, h: 2 } },
   { key: 'metrotile', label: 'MetroTile', category: 'Gauge', type: 'MetroTile', factory: createMetroTile, hint: { w: 2, h: 2 } },
-  { key: 'line-chart', label: 'Line Chart', category: 'Chart', type: 'Line', factory: createLineChart, hint: { w: 6, h: 3 } },
-  { key: 'area-chart', label: 'Area Chart', category: 'Chart', type: 'Area', factory: createAreaChart, hint: { w: 6, h: 3 } },
-  { key: 'vbar-chart', label: 'Vertical Bar', category: 'Chart', type: 'VerticalBar', factory: createVerticalBarChart, hint: { w: 6, h: 3 } },
-  { key: 'hbar-chart', label: 'Horizontal Bar', category: 'Chart', type: 'HorizontalBar', factory: createHorizontalBarChart, hint: { w: 6, h: 3 } },
-  { key: 'stacked-area', label: 'Stacked Area', category: 'Chart', type: 'StackedArea', factory: createStackedAreaChart, hint: { w: 6, h: 3 } },
-  { key: 'stacked-vbar', label: 'Stacked V-Bar', category: 'Chart', type: 'StackedVerticalBar', factory: createStackedVerticalBarChart, hint: { w: 6, h: 3 } },
-  { key: 'topn-vbar', label: 'TopN V-Bar', category: 'TopN', type: 'VerticalBar', factory: createTopNVerticalBar, hint: { w: 6, h: 4 } },
-  { key: 'topn-hbar', label: 'TopN H-Bar', category: 'TopN', type: 'HorizontalBar', factory: createTopNHorizontalBar, hint: { w: 6, h: 4 } },
-  { key: 'topn-pie', label: 'TopN Pie', category: 'TopN', type: 'Pie', factory: createTopNPie, hint: { w: 6, h: 4 } },
-  { key: 'topn-line', label: 'TopN Line', category: 'TopN', type: 'Line', factory: createTopNLine, hint: { w: 6, h: 4 } },
-  { key: 'topn-grid', label: 'TopN Grid', category: 'TopN', type: 'Grid', factory: createTopNGrid, hint: { w: 12, h: 6 } },
-  { key: 'grid', label: 'Grid Table', category: 'Grid', type: 'Grid', factory: createGrid, hint: { w: 12, h: 4 } },
+  { key: 'line-chart', label: 'Line Chart', category: 'Chart', type: 'Line', factory: createLineChart, hint: { w: 2, h: 3 } },
+  { key: 'area-chart', label: 'Area Chart', category: 'Chart', type: 'Area', factory: createAreaChart, hint: { w: 2, h: 3 } },
+  { key: 'vbar-chart', label: 'Vertical Bar', category: 'Chart', type: 'VerticalBar', factory: createVerticalBarChart, hint: { w: 2, h: 3 } },
+  { key: 'hbar-chart', label: 'Horizontal Bar', category: 'Chart', type: 'HorizontalBar', factory: createHorizontalBarChart, hint: { w: 2, h: 3 } },
+  { key: 'stacked-area', label: 'Stacked Area', category: 'Chart', type: 'StackedArea', factory: createStackedAreaChart, hint: { w: 2, h: 3 } },
+  { key: 'stacked-vbar', label: 'Stacked V-Bar', category: 'Chart', type: 'StackedVerticalBar', factory: createStackedVerticalBarChart, hint: { w: 2, h: 3 } },
+  { key: 'topn-vbar', label: 'TopN V-Bar', category: 'TopN', type: 'VerticalBar', factory: createTopNVerticalBar, hint: { w: 2, h: 3 } },
+  { key: 'topn-hbar', label: 'TopN H-Bar', category: 'TopN', type: 'HorizontalBar', factory: createTopNHorizontalBar, hint: { w: 2, h: 3 } },
+  { key: 'topn-pie', label: 'TopN Pie', category: 'TopN', type: 'Pie', factory: createTopNPie, hint: { w: 2, h: 3 } },
+  { key: 'topn-line', label: 'TopN Line', category: 'TopN', type: 'Line', factory: createTopNLine, hint: { w: 2, h: 3 } },
+  { key: 'topn-grid', label: 'TopN Grid', category: 'TopN', type: 'Grid', factory: createTopNGrid, hint: { w: 2, h: 4 } },
+  { key: 'grid', label: 'Grid Table', category: 'Grid', type: 'Grid', factory: createGrid, hint: { w: 2, h: 4 } },
   { key: 'monitor-avail', label: 'Monitor Availability', category: 'Custom', type: 'Monitor Availability', factory: createMonitorAvailability, hint: { w: 2, h: 3 } },
-  { key: 'avail-timeseries', label: 'Availability Time Series', category: 'Grid', type: 'Availability Time Series', factory: createAvailabilityTimeSeries, hint: { w: 6, h: 3 } },
+  { key: 'avail-timeseries', label: 'Availability Time Series', category: 'Grid', type: 'Availability Time Series', factory: createAvailabilityTimeSeries, hint: { w: 2, h: 3 } },
 ]

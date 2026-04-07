@@ -1,5 +1,10 @@
 import { deepClone, defaultStyle } from './util.js'
 import { findFreeSlot, placementCollides, validatePlacement } from './validate.js'
+import {
+  defaultTimeline,
+  defaultAggregatorForNewPoint,
+  syncChartLegendFromDataPointCount,
+} from './widget-defaults.js'
 
 export const STORAGE_KEY = 'plugin-layout-editor-v1'
 
@@ -104,6 +109,7 @@ export function addWidgetToTemplate(layout, templateId, widgetDef, placement) {
   w.id = id
   if (w._type == null) w._type = '0'
   ensureWidgetShape(w)
+  syncChartLegendFromDataPointCount(w)
   layout.widgets.push(w)
   const pl = {
     x: placement.x,
@@ -124,12 +130,31 @@ export function addWidgetToTemplate(layout, templateId, widgetDef, placement) {
     return { ok: false, error: 'placement overlaps existing widget' }
   }
   t['template.widgets'].push(pl)
+  normalizeRowHeights(t)
   return { ok: true, widgetId: id, placement: pl }
+}
+
+export function normalizeRowHeights(template) {
+  const pls = template['template.widgets']
+  if (!pls?.length) return
+  const byY = new Map()
+  for (const pl of pls) {
+    if (!byY.has(pl.y)) byY.set(pl.y, [])
+    byY.get(pl.y).push(pl)
+  }
+  for (const group of byY.values()) {
+    const maxH = Math.max(...group.map((p) => p.h))
+    for (const p of group) p.h = maxH
+  }
+}
+
+export function normalizeAllTemplateRows(layout) {
+  for (const t of layout.templates || []) normalizeRowHeights(t)
 }
 
 function ensureWidgetShape(w) {
   if (!w['visualization.timeline']) {
-    w['visualization.timeline'] = { 'relative.timeline': '-3h' }
+    w['visualization.timeline'] = { 'relative.timeline': defaultTimeline(w) }
   }
   if (!w['visualization.data.sources']?.length) {
     w['visualization.data.sources'] = [
@@ -140,13 +165,15 @@ function ensureWidgetShape(w) {
       },
     ]
   }
-  const src = w['visualization.data.sources'][0]
-  if (!src.filters) src.filters = { 'data.filter': {}, 'result.filter': {} }
-  if (!src['data.points']) src['data.points'] = []
-  for (const dp of src['data.points']) {
-    if (dp.entities == null) dp.entities = []
-    if (dp['entity.type'] == null) dp['entity.type'] = 'monitor'
-    if (dp.aggregator == null) dp.aggregator = 'last'
+  const defAgg = defaultAggregatorForNewPoint(w)
+  for (const src of w['visualization.data.sources']) {
+    if (!src.filters) src.filters = { 'data.filter': {}, 'result.filter': {} }
+    if (!src['data.points']) src['data.points'] = []
+    for (const dp of src['data.points']) {
+      if (dp.entities == null) dp.entities = []
+      if (dp['entity.type'] == null) dp['entity.type'] = 'monitor'
+      if (dp.aggregator == null) dp.aggregator = defAgg
+    }
   }
 }
 
@@ -161,6 +188,7 @@ export function updatePlacement(layout, templateId, placementIndex, patch) {
   const others = t['template.widgets'].filter((_, i) => i !== placementIndex)
   if (placementCollides(others, next)) return { ok: false, error: 'overlap' }
   Object.assign(pl, next)
+  normalizeRowHeights(t)
   return { ok: true }
 }
 
@@ -193,6 +221,7 @@ export function compressTemplateRows(layout, templateId) {
     pl.y = y
     placed.push({ x: pl.x, y: pl.y, w: pl.w, h: pl.h })
   }
+  normalizeRowHeights(t)
 }
 
 export function loadStore() {
@@ -201,6 +230,7 @@ export function loadStore() {
     if (!raw) return createEmptyStore()
     const data = JSON.parse(raw)
     if (!data.layouts) data.layouts = []
+    for (const L of data.layouts) normalizeAllTemplateRows(L)
     return data
   } catch {
     return createEmptyStore()

@@ -1,4 +1,5 @@
 export const ALLOWED_WIDTHS = [2, 3, 4, 6, 8, 10, 12]
+export const DEFAULT_NEW_WIDGET_WIDTH = 2
 export const MIN_HEIGHT = 1
 
 export function rectsOverlap(a, b) {

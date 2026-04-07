@@ -1,5 +1,6 @@
 import { AGGREGATORS, ENTITY_TYPES, SOURCE_TYPES, TIMELINE_PRESETS, FONT_SIZES, YES_NO, SORT_ORDERS, GRANULARITY_UNITS } from './enums.js'
 import { ICON_NAMES } from './icons.js'
+import { defaultAggregatorForNewPoint, syncChartLegendFromDataPointCount } from './widget-defaults.js'
 
 function esc(s) {
   return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
@@ -105,7 +106,7 @@ function renderPlacement(body, pl, widget, ctx) {
         <label class="insp-field"><span>x</span><input type="number" data-pl="x" min="0" max="11" value="${pl.x}" /></label>
         <label class="insp-field"><span>y</span><input type="number" data-pl="y" min="0" value="${pl.y}" /></label>
         <label class="insp-field"><span>w</span><select data-pl="w">${[2, 3, 4, 6, 8, 10, 12].map((v) => `<option value="${v}" ${pl.w === v ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-        <label class="insp-field"><span>h</span><input type="number" data-pl="h" min="1" value="${pl.h}" /></label>
+        <label class="insp-field"><span>h (row)</span><input type="number" data-pl="h" min="1" value="${pl.h}" title="Height for this grid row; all widgets in the same row stay aligned" /></label>
       </div>
     </div>
     <div class="insp-section">
@@ -128,7 +129,8 @@ function renderPlacement(body, pl, widget, ctx) {
         const r = ctx.onPlacementPatch(patch)
         if (!r.ok) { alert(r.error); rerender(body.closest('.insp-root')?.parentElement, ctx); return }
       } else { pl[t.dataset.pl] = v }
-      emit(ctx); return
+      emit(ctx)
+      return
     }
     if (t.dataset.w === 'name') widget['visualization.name'] = t.value
     if (t.dataset.w === 'desc') widget['visualization.description'] = t.value
@@ -399,6 +401,7 @@ function renderData(body, widget, ctx) {
       const cp = sources[si]?.['correlated.data.points']?.[ci]
       if (cp) cp['data.point'] = t.value
     }
+    syncChartLegendFromDataPointCount(widget)
     emit(ctx)
   })
   body.addEventListener('click', (e) => {
@@ -406,31 +409,42 @@ function renderData(body, widget, ctx) {
     const par = body.closest('.insp-root')?.parentElement
     if (t.dataset.add === 'src') {
       sources.push({ type: 'metric', filters: { 'data.filter': {}, 'result.filter': {} }, 'data.points': [], 'correlated.data.points': [] })
+      syncChartLegendFromDataPointCount(widget)
       rerender(par, ctx); emit(ctx)
     }
     if (t.dataset.add?.startsWith('dp-')) {
       const si = Number(t.dataset.add.split('-')[1])
-      sources[si]['data.points'].push({ 'data.point': '', aggregator: 'last', 'entity.type': 'monitor', entities: [] })
+      sources[si]['data.points'].push({
+        'data.point': '',
+        aggregator: defaultAggregatorForNewPoint(widget),
+        'entity.type': 'monitor',
+        entities: [],
+      })
+      syncChartLegendFromDataPointCount(widget)
       rerender(par, ctx); emit(ctx)
     }
     if (t.dataset.add?.startsWith('cdp-')) {
       const si = Number(t.dataset.add.split('-')[1])
       if (!sources[si]['correlated.data.points']) sources[si]['correlated.data.points'] = []
       sources[si]['correlated.data.points'].push({ type: 'metric', 'data.point': '' })
+      syncChartLegendFromDataPointCount(widget)
       rerender(par, ctx); emit(ctx)
     }
     if (t.dataset.rm?.startsWith('src-')) {
       sources.splice(Number(t.dataset.rm.split('-')[1]), 1)
+      syncChartLegendFromDataPointCount(widget)
       rerender(par, ctx); emit(ctx)
     }
     if (t.dataset.rm?.startsWith('dp-')) {
       const parts = t.dataset.rm.split('-')
       sources[Number(parts[1])]['data.points'].splice(Number(parts[2]), 1)
+      syncChartLegendFromDataPointCount(widget)
       rerender(par, ctx); emit(ctx)
     }
     if (t.dataset.rm?.startsWith('cdp-')) {
       const parts = t.dataset.rm.split('-')
       sources[Number(parts[1])]['correlated.data.points'].splice(Number(parts[2]), 1)
+      syncChartLegendFromDataPointCount(widget)
       rerender(par, ctx); emit(ctx)
     }
   })

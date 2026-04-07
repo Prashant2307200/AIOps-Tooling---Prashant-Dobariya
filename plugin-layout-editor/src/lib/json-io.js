@@ -1,4 +1,5 @@
 import { deepClone } from './util.js'
+import { normalizeAllTemplateRows } from './state.js'
 
 export function exportTemplatesArray(layout) {
   return deepClone(layout.templates)
@@ -62,4 +63,5 @@ export function applyTemplatesAndWidgets(layout, templates, widgets, options = {
   } else {
     syncCountersFromContent(layout)
   }
+  normalizeAllTemplateRows(layout)
 }
